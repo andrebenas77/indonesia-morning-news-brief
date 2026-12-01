@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-01",
+    "date_display": "Tuesday, 1 December 2026",
+    "generated_at": "08:10 WIB",
+    "top_headline": "Unilever Indonesia (UNVR) to sell entire food business — Bango, Royco — to McCormick for Rp20.5 trillion",
+    "counts": {
+      "top": 10,
+      "corporate": 8,
+      "bank_indonesia": 6,
+      "global": 4,
+      "merged": 71,
+      "cross_outlet_max": 5
+    }
+  },
+  {
     "date": "2026-11-30",
     "date_display": "Monday, 30 November 2026",
     "generated_at": "08:15 WIB",
