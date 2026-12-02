@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-02",
+    "date_display": "Wednesday, 2 December 2026",
+    "generated_at": "08:10 WIB",
+    "top_headline": "Rupiah nears record-low Rp18,400/USD as investors weigh Indonesia's fiscal risks",
+    "counts": {
+      "top": 10,
+      "corporate": 6,
+      "bank_indonesia": 6,
+      "global": 4,
+      "merged": 76,
+      "cross_outlet_max": 4
+    }
+  },
+  {
     "date": "2026-12-01",
     "date_display": "Tuesday, 1 December 2026",
     "generated_at": "08:10 WIB",
