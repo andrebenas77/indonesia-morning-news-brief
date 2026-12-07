@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-07",
+    "date_display": "Monday, 7 December 2026",
+    "generated_at": "08:30 WIB",
+    "top_headline": "IHSG Outlook for Monday as Investors Watch a Heavy Economic-Data Week",
+    "counts": {
+      "top": 10,
+      "corporate": 8,
+      "bank_indonesia": 6,
+      "global": 5,
+      "merged": 24,
+      "cross_outlet_max": 2
+    }
+  },
+  {
     "date": "2026-12-04",
     "date_display": "Friday, 4 December 2026",
     "generated_at": "08:10 WIB",
