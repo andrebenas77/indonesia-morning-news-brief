@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-08",
+    "date_display": "Tuesday, 8 December 2026",
+    "generated_at": "07:50 WIB",
+    "top_headline": "Rupiah hits record low of Rp18,400 as foreign investors pull Rp130 trillion YTD from Indonesian stocks",
+    "counts": {
+      "top": 10,
+      "corporate": 8,
+      "bank_indonesia": 6,
+      "global": 5,
+      "merged": 74,
+      "cross_outlet_max": 3
+    }
+  },
+  {
     "date": "2026-12-07",
     "date_display": "Monday, 7 December 2026",
     "generated_at": "08:30 WIB",
