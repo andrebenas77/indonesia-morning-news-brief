@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-09",
+    "date_display": "Wednesday, 9 December 2026",
+    "generated_at": "08:15 WIB",
+    "top_headline": "IHSG closes lower for a 5th straight session as daily turnover slumps to Rp5-6 trillion",
+    "counts": {
+      "top": 10,
+      "corporate": 6,
+      "bank_indonesia": 6,
+      "global": 4,
+      "merged": 68,
+      "cross_outlet_max": 5
+    }
+  },
+  {
     "date": "2026-12-08",
     "date_display": "Tuesday, 8 December 2026",
     "generated_at": "07:50 WIB",
