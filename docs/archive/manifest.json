@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-10",
+    "date_display": "Thursday, 10 December 2026",
+    "generated_at": "08:00 WIB",
+    "top_headline": "Fed hikes rate 25bps to 4.00-4.25%, signals two more hikes in 2027",
+    "counts": {
+      "top": 10,
+      "corporate": 8,
+      "bank_indonesia": 5,
+      "global": 4,
+      "merged": 47,
+      "cross_outlet_max": 3
+    }
+  },
+  {
     "date": "2026-12-09",
     "date_display": "Wednesday, 9 December 2026",
     "generated_at": "08:15 WIB",
