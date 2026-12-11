@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Indonesia Market Morning Brief — Friday, 11 December 2026</title>
+<!-- Machine-readable run date. The visible date is human-formatted ("Sunday, 16 August
+     2026") and the only ISO date elsewhere on the page belongs to the FLOW BOARD, which
+     is keyed to the trading session and legitimately lags the run date. Both the in-run
+     check in run_brief.sh and the remote watchdog in check_published.py read THIS tag —
+     without it they compare against the radar's date and cry wolf every single day. -->
+<meta name="brief-date" content="2026-12-11">
+<meta name="description" content="Daily ranked morning news brief for the Jakarta Stock Exchange (IHSG/JCI): top Indonesia market stories, corporate/emiten news, Bank Indonesia, and global markets.">
+<style>
+  :root{
+    --bg:#0d1117; --panel:#161b22; --panel-2:#1c2129; --border:#2a313c;
+    --text:#e6edf3; --muted:#9aa4b2; --faint:#6b7481;
+    --accent:#f2a900;        /* amber brand */
+    --accent-2:#4ea1ff;      /* link/interactive blue */
+    --danger:#f2545b; --ok:#3fb950;
+    --radius:12px; --maxw:1080px;
+    --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  }
+  @media (prefers-color-scheme: light){
+    :root{
+      --bg:#f5f6f8; --panel:#ffffff; --panel-2:#f0f2f5; --border:#e2e6eb;
+      --text:#12161c; --muted:#59616d; --faint:#8a929d;
+      --accent:#b8790a; --accent-2:#1565d8;
+    }
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{background:var(--bg);color:var(--text);font-family:var(--sans);line-height:1.5;
+    -webkit-font-smoothing:antialiased;font-size:15px}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 20px}
+
+  /* Top bar */
+  header.topbar{position:sticky;top:0;z-index:20;background:rgba(13,17,23,.86);
+    backdrop-filter:saturate(140%) blur(8px);border-bottom:1px solid var(--border)}
+  @media (prefers-color-scheme: light){header.topbar{background:rgba(245,246,248,.9)}}
+  .topbar .wrap{display:flex;align-items:center;gap:14px;height:56px}
+  .brand{display:flex;align-items:center;gap:9px;font-weight:700;letter-spacing:.2px}
+  .brand .dot{width:11px;height:11px;border-radius:50%;background:var(--accent);
+    box-shadow:0 0 0 3px rgba(242,169,0,.18)}
+  .brand small{font-weight:500;color:var(--muted)}
+  .nav{margin-left:auto;display:flex;gap:6px}
+  .nav a{padding:7px 12px;border-radius:8px;color:var(--muted);font-size:13.5px;font-weight:600}
+  .nav a:hover{background:var(--panel-2);color:var(--text)}
+
+  /* Masthead */
+  .masthead{padding:30px 0 8px}
+  .masthead h1{margin:0;font-size:27px;letter-spacing:-.4px;font-weight:800}
+  .masthead .sub{color:var(--muted);margin-top:6px;font-size:14px}
+  .meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+  .chip{font-size:12px;padding:4px 10px;border:1px solid var(--border);border-radius:999px;
+    color:var(--muted);background:var(--panel);display:inline-flex;align-items:center;gap:6px}
+  .chip .s-ok{color:var(--ok)} .chip .s-failed{color:var(--danger)}
+  .chip.dim{opacity:.75}
+
+  /* Sections */
+  main{padding:22px 0 8px}
+  section.block{margin:26px 0}
+  .block > h2{display:flex;align-items:center;gap:10px;margin:0 0 14px;font-size:13px;
+    text-transform:uppercase;letter-spacing:1.4px;color:var(--accent);font-weight:800}
+  .block > h2::after{content:"";flex:1;height:1px;background:var(--border)}
+  .block > h2 .count{color:var(--faint);font-weight:700;letter-spacing:.5px}
+
+  /* Story list */
+  .stories{display:flex;flex-direction:column;gap:1px;background:var(--border);
+    border:1px solid var(--border);border-radius:var(--radius);overflow:hidden}
+  .story{display:flex;gap:14px;padding:14px 16px;background:var(--panel);transition:background .12s}
+  .story:hover{background:var(--panel-2)}
+  .rank{flex:0 0 auto;width:26px;height:26px;border-radius:7px;background:var(--panel-2);
+    border:1px solid var(--border);color:var(--accent);font-weight:800;font-size:13px;
+    display:flex;align-items:center;justify-content:center;margin-top:1px}
+  .story .body{min-width:0;flex:1}
+  .story .hl{font-weight:650;font-size:15.5px;line-height:1.35}
+  .story .hl a:hover{color:var(--accent-2);text-decoration:underline}
+  .story .sum{color:var(--muted);font-size:13.5px;margin-top:3px}
+  .story .foot{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:8px;font-size:12px;color:var(--faint)}
+  .story .outlet{color:var(--text);font-weight:650}
+  .tag{font-size:11px;padding:2px 7px;border-radius:6px;background:var(--panel-2);
+    border:1px solid var(--border);color:var(--muted);text-transform:lowercase}
+  /* Dedup chips. Accent = a signal that lifted the story's rank; faint = one that
+     lowered it. Same geometry as .tag so the meta line stays visually even. */
+  .xo{font-size:11px;padding:2px 7px;border-radius:6px;background:var(--panel-2);
+    border:1px solid var(--border);color:var(--accent);font-weight:650}
+  .pop{font-size:11px;padding:2px 7px;border-radius:6px;background:var(--panel-2);
+    border:1px solid var(--border);color:var(--accent)}
+  .rep{font-size:11px;padding:2px 7px;border-radius:6px;background:var(--panel-2);
+    border:1px solid var(--border);color:var(--faint)}
+  .empty{padding:16px;background:var(--panel);border:1px dashed var(--border);border-radius:var(--radius);
+    color:var(--faint);font-size:13.5px}
+
+  /* Two-column on wide screens for the lower sections */
+  .cols{display:grid;grid-template-columns:1fr;gap:26px}
+  @media (min-width:820px){.cols{grid-template-columns:1fr 1fr}}
+
+  /* Where to Look Today — bucket cards */
+  .buckets{display:grid;grid-template-columns:1fr;gap:14px}
+  @media (min-width:820px){.buckets{grid-template-columns:1fr 1fr}}
+  .bucket{background:var(--panel);border:1px solid var(--border);border-radius:var(--radius);padding:14px 16px}
+  .bucket .bk-title{font-weight:750;font-size:14.5px;display:flex;align-items:center;gap:8px}
+  .bucket .bk-title .n{font-size:11px;color:var(--faint);font-weight:700}
+  .bucket .bk-desc{color:var(--muted);font-size:12.5px;margin-top:3px}
+  .bk-rows{margin-top:10px;display:flex;flex-direction:column;gap:1px;background:var(--border);
+    border:1px solid var(--border);border-radius:9px;overflow:hidden}
+  .bk-row{display:flex;align-items:baseline;gap:10px;padding:8px 10px;background:var(--panel-2);font-size:13px}
+  .bk-row .tk{font-weight:800;letter-spacing:.4px;min-width:54px}
+  .bk-row .val{font-variant-numeric:tabular-nums;font-weight:700;min-width:80px;text-align:right}
+  .val.pos{color:var(--ok)} .val.neg{color:var(--danger)}
+  .bk-row .why{color:var(--muted);font-size:12px;min-width:0}
+  .bk-empty{margin-top:10px;color:var(--faint);font-size:12.5px;padding:8px 10px;
+    border:1px dashed var(--border);border-radius:9px}
+
+  /* Net foreign flow board */
+  .flowgrid{display:grid;grid-template-columns:1fr;gap:14px}
+  @media (min-width:820px){.flowgrid{grid-template-columns:1fr 1fr}}
+  .flowcol{background:var(--panel);border:1px solid var(--border);border-radius:var(--radius);overflow:hidden}
+  .flowcol .fh{padding:10px 14px;font-size:12px;font-weight:800;text-transform:uppercase;
+    letter-spacing:1px;border-bottom:1px solid var(--border)}
+  .flowcol .fh.in{color:var(--ok)} .flowcol .fh.out{color:var(--danger)}
+  table.flow{width:100%;border-collapse:collapse;font-size:13px}
+  table.flow td{padding:7px 14px;border-top:1px solid var(--border);vertical-align:baseline}
+  table.flow tr:first-child td{border-top:none}
+  table.flow .tk{font-weight:800;letter-spacing:.4px;width:64px}
+  table.flow .num{text-align:right;font-variant-numeric:tabular-nums;font-weight:700;width:92px}
+  table.flow .meta{color:var(--faint);font-size:11.5px}
+  .method{margin-top:12px;color:var(--faint);font-size:12px;line-height:1.55;
+    border-left:2px solid var(--border);padding-left:10px}
+  .warn{margin-top:10px;padding:9px 12px;border:1px solid var(--border);
+    border-left:3px solid var(--accent);border-radius:8px;background:var(--panel);
+    color:var(--muted);font-size:12.5px}
+
+  footer{border-top:1px solid var(--border);margin-top:34px;padding:22px 0 44px;color:var(--faint);font-size:12.5px}
+  footer .disc{max-width:760px}
+  footer a{color:var(--accent-2)}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="../index.html"><span class="dot"></span>IDX Morning Brief <small>· Jakarta markets</small></a>
+    <nav class="nav">
+      <a href="../index.html">Today</a>
+      <a href="../archive.html">Archive</a>
+    </nav>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="masthead">
+    <h1>Indonesia Market Morning Brief</h1>
+    <div class="sub">Friday, 11 December 2026 · generated 07:49 WIB</div>
+    <div class="meta"><span class="chip"><span class="s-ok">&#9679;</span> Sectors API</span><span class="chip"><span class="s-ok">&#9679;</span> Kontan</span><span class="chip"><span class="s-ok">&#9679;</span> CNBC Indonesia</span><span class="chip"><span class="s-ok">&#9679;</span> Emitennews</span><span class="chip"><span class="s-ok">&#9679;</span> Bloomberg Technoz</span><span class="chip"><span class="s-ok">&#9679;</span> Bank Indonesia</span><span class="chip dim"><span class="s-failed">&#10005;</span> Foreign Flow (Sectors)</span></div>
+    <div class="meta">255 headlines merged into 194 stories; 61 duplicates collapsed; 5 carried over from earlier this week.</div>
+  </div>
+
+  <main>
+    <section class="block">
+      <h2>Where to Look Today <span class="count">0</span></h2>
+      <div class="empty">No flow data today. Run <code>scripts/fetch_flows.py</code> then <code>scripts/build_radar.py</code>.</div><div class="warn">Foreign-flow data unavailable — radar cannot be built. Run scripts/fetch_flows.py, or check SECTORS_API_KEY.</div>
+    </section>
+
+    <section class="block">
+      <h2>Net Foreign Flow <span class="count">2026-12-11</span></h2>
+      <div class="empty">No foreign-flow data for this session.</div>
+    </section>
+
+    <section class="block">
+      <h2>Top News <span class="count">10</span></h2>
+      <div class="stories"><article class="story"><div class="rank">1</div><div class="body"><div class="hl"><a href="https://investasi.kontan.co.id/news/fokus-investor-tertuju-pada-pemilihan-wapres-simak-proyeksi-ihsg-untuk-jumat-1112" target="_blank" rel="noopener">Investors Focus on VP Vote as IHSG Outlook for Friday Hinges on the Result</a></div><div class="sum">Indonesian investors are focused on Friday&#x27;s (11/12) vice-presidential selection, which market commentary flags as the main driver for IHSG&#x27;s direction today.</div><div class="foot"><span class="outlet">Kontan</span> <span aria-hidden="true">·</span> 07:00 <span aria-hidden="true">·</span> <span class="xo">2 outlets</span><span class="tag">ihsg</span><span class="tag">politics</span></div></div></article><article class="story"><div class="rank">2</div><div class="body"><div class="hl"><a href="https://www.bi.go.id/en/publikasi/ruang-media/news-release/Pages/sp_2826926.aspx" target="_blank" rel="noopener">Indonesia&#x27;s Net International Investment Liability Position Rose in Q3 2026</a></div><div class="sum">Bank Indonesia reported that Indonesia&#x27;s net international investment liability position increased in the third quarter of 2026.</div><div class="foot"><span class="outlet">Bank Indonesia</span> <span aria-hidden="true">·</span> 10 Dec<span class="tag">bi</span><span class="tag">macro</span></div></div></article><article class="story"><div class="rank">3</div><div class="body"><div class="hl"><a href="https://investasi.kontan.co.id/news/bren-siapkan-buyback-rp-2-triliun-seberapa-kuat-menahan-tekanan-saham" target="_blank" rel="noopener">Barito Renewables (BREN) Readies Rp2 Trillion Buyback to Support Share Price</a></div><div class="sum">Barito Renewables Energy (BREN) is preparing a share buyback of up to Rp2 trillion, running 10 December 2026 to 28 February 2027, to support its stock amid market volatility.</div><div class="foot"><span class="outlet">Kontan</span> <span aria-hidden="true">·</span> 16:49 <span aria-hidden="true">·</span> <span class="xo">4 outlets</span><span class="tag">BREN</span><span class="tag">buyback</span></div></div></article><article class="story"><div class="rank">4</div><div class="body"><div class="hl"><a href="https://investasi.kontan.co.id/news/bagikan-dividen-interim-kedua-2026-cek-profil-gems-lini-bisnis-dan-kinerja-terbaru" target="_blank" rel="noopener">Golden Energy Mines (GEMS) Declares Second Interim Dividend of US$100 Million</a></div><div class="sum">Golden Energy Mines (GEMS) approved a second FY2026 interim dividend of US$100 million (about Rp1.84 trillion), or US$0.017 per share, payable 30 December 2026.</div><div class="foot"><span class="outlet">Kontan</span> <span aria-hidden="true">·</span> 13:02 <span aria-hidden="true">·</span> <span class="xo">4 outlets</span><span class="tag">GEMS</span><span class="tag">dividend</span></div></div></article><article class="story"><div class="rank">5</div><div class="body"><div class="hl"><a href="https://www.cnbcindonesia.com/market/20261210154933-17-792986/ihsg-ditutup-menguat-095-ke-level-531236" target="_blank" rel="noopener">IHSG Closes Up 0.95% at 5,312.36</a></div><div class="sum">Indonesia&#x27;s benchmark IHSG index closed 0.95% higher at 5,312.36 on Thursday (10/12).</div><div class="foot"><span class="outlet">CNBC Indonesia</span> <span aria-hidden="true">·</span> 16:04 <span aria-hidden="true">·</span> <span class="xo">2 outlets</span><span class="tag">ihsg</span><span class="tag">market</span></div></div></article><article class="story"><div class="rank">6</div><div class="body"><div class="hl"><a href="https://www.bloombergtechnoz.com/detail-news/130327/sentimen-the-fed-bikin-rupiah-tertekan-yield-sbn-makin-menjulang" target="_blank" rel="noopener">Fed Rate Sentiment Pressures Rupiah, Pushes Government Bond Yields Higher</a></div><div class="sum">Sentiment around the Fed&#x27;s rate decision weighed on the rupiah and pushed Indonesian government bond (SBN) yields higher.</div><div class="foot"><span class="outlet">Bloomberg Technoz</span> <span aria-hidden="true">·</span> 16:00 <span aria-hidden="true">·</span> <span class="xo">2 outlets</span><span class="tag">fed</span><span class="tag">rupiah</span><span class="tag">sbn</span></div></div></article><article class="story"><div class="rank">7</div><div class="body"><div class="hl"><a href="https://market.bisnis.com/read/20261210/192/2028560/laba-krakatau-steel-kras-melonjak-246-berkat-diskon-utang-us128-juta" target="_blank" rel="noopener">Krakatau Steel (KRAS) Profit Jumps 246% on US$128 Million Debt Discount</a></div><div class="sum">Krakatau Steel (KRAS) reported a 246% jump in profit, driven by a US$128 million debt discount that was the primary boost to earnings.</div><div class="foot"><span class="outlet">Bisnis</span> <span aria-hidden="true">·</span> 17:43 <span aria-hidden="true">·</span> <span class="xo">2 outlets</span><span class="tag">KRAS</span><span class="tag">earnings</span></div></div></article><article class="story"><div class="rank">8</div><div class="body"><div class="hl"><a href="https://www.bloombergtechnoz.com/detail-news/130335/bei-kebut-reformasi-pasar-modal-antisipasi-keputusan-msci" target="_blank" rel="noopener">IDX Speeds Up Capital-Market Reforms Ahead of Possible MSCI Decision</a></div><div class="sum">Indonesia Stock Exchange (BEI) is accelerating capital-market reforms in anticipation of a possibly earlier MSCI reclassification decision.</div><div class="foot"><span class="outlet">Bloomberg Technoz</span> <span aria-hidden="true">·</span> 16:30 <span aria-hidden="true">·</span> <span class="xo">2 outlets</span><span class="tag">idx</span><span class="tag">msci</span><span class="tag">regulator</span></div></div></article><article class="story"><div class="rank">9</div><div class="body"><div class="hl"><a href="https://www.cnbcindonesia.com/market/20261210150431-17-792946/nilai-tukar-rupiah-ditutup-parkir-di-rp18360-us-" target="_blank" rel="noopener">Rupiah Closes Flat at Rp18,360/US$</a></div><div class="sum">The rupiah closed slightly weaker against the US dollar at Rp18,360 on Thursday (10/12).</div><div class="foot"><span class="outlet">CNBC Indonesia</span> <span aria-hidden="true">·</span> 15:07 <span aria-hidden="true">·</span> <span class="xo">2 outlets</span><span class="tag">rupiah</span><span class="tag">fx</span></div></div></article><article class="story"><div class="rank">10</div><div class="body"><div class="hl"><a href="https://emitennews.com/news/masih-minim-vktr-bakal-genjot-segmen-kendaraan-listrik-di-2027" target="_blank" rel="noopener">VKTR Targets Electric Vehicle Segment Growth for 2027</a></div><div class="sum">VKTR plans to grow its EV segment in 2027, as spare-parts and scrap-iron sales still drove 82% of revenue; 9M2026 net sales rose 48.6% YoY to about Rp1.06 trillion.</div><div class="foot"><span class="outlet">Emitennews</span> <span aria-hidden="true">·</span> 16:30 <span aria-hidden="true">·</span> <span class="xo">2 outlets</span> <span aria-hidden="true">·</span> <span class="pop">#2 most-read</span><span class="tag">VKTR</span></div></div></article></div>
+    </section>
+
+    <div class="cols">
+      <section class="block">
+        <h2>Corporate / Emiten <span class="count">8</span></h2>
+        <div class="stories"><article class="story"><div class="body"><div class="hl"><a href="https://emitennews.com/news/bisnis-gaya-hidup-erajaya-eraa-melesat-205-persen" target="_blank" rel="noopener">Erajaya&#x27;s (ERAA) Lifestyle Business Revenue Surges 205%</a></div><div class="sum">Erajaya Swasembada&#x27;s (ERAA) lifestyle business segment revenue surged 205% year on year.</div><div class="foot"><span class="outlet">Emitennews</span> <span aria-hidden="true">·</span> <span class="pop">#1 most-read</span><span class="tag">ERAA</span></div></div></article><article class="story"><div class="body"><div class="hl"><a href="https://investasi.kontan.co.id/news/harga-naik-354-saham-jasa-migas-batubara-ini-akan-stock-split-110" target="_blank" rel="noopener">Paragon Karya Perkasa (PKPK) Plans 1:10 Stock Split After 354% Share Surge</a></div><div class="sum">PKPK plans a 1:10 stock split to improve liquidity after its share price surged 354%, cutting par value from Rp200 to Rp20 and raising shares outstanding from 1.2bn to 12bn; shareholder approval sought at a 11 December 2026 EGM.</div><div class="foot"><span class="outlet">Kontan</span> <span aria-hidden="true">·</span> 08:08 <span aria-hidden="true">·</span> <span class="pop">#2 most-read</span><span class="tag">PKPK</span><span class="tag">stock-split</span></div></div></article><article class="story"><div class="body"><div class="hl"><a href="https://investor.id/market/465267/arus-kas-operasional-mine-melonjak-170-tembus-rp-730-miliar" target="_blank" rel="noopener">Sinar Terang Mandiri (MINE) Operating Cash Flow Jumps 170% to Rp730 Billion</a></div><div class="sum">MINE&#x27;s operating cash flow rose 170.4% YoY to Rp730.15 billion as of Q3 2026, supported by Rp2.04 trillion in customer receipts on revenue of Rp1.76 trillion.</div><div class="foot"><span class="outlet">Investor Daily</span> <span aria-hidden="true">·</span> 15:44<span class="tag">MINE</span></div></div></article><article class="story"><div class="body"><div class="hl"><a href="https://investor.id/market/465311/dividen-alamtri-resources-indonesia-adro" target="_blank" rel="noopener">Alamtri Resources (ADRO) Sets Interim Dividend at Rp223.52 Per Share</a></div><div class="sum">ADRO fixed its FY2026 interim dividend conversion at Rp223.52 per share, using BI&#x27;s 10 December middle rate, for a total of Rp6.43 trillion (US$350 million) across 28.8bn shares.</div><div class="foot"><span class="outlet">Investor Daily</span> <span aria-hidden="true">·</span> 19:38<span class="tag">ADRO</span><span class="tag">dividend</span></div></div></article><article class="story"><div class="body"><div class="hl"><a href="https://investasi.kontan.co.id/news/essa-targetkan-produksi-amonia-792000-ton-pada-2027-simak-prospeknya" target="_blank" rel="noopener">ESSA Industries Targets 792,000 Tons of Ammonia Production in 2027</a></div><div class="sum">ESSA set 2027 operating targets of 792,000 tons of ammonia and 795,000 tons of ammonia sales, plus 50,495 tons of LPG and 116,947 tons of condensate.</div><div class="foot"><span class="outlet">Kontan</span> <span aria-hidden="true">·</span> 19:31<span class="tag">ESSA</span></div></div></article><article class="story"><div class="body"><div class="hl"><a href="https://money.kompas.com/read/2026/12/10/192233726/laba-bersih-samator-indo-gas-agii-melonjak-79-persen-hingga-kuartal-iii-2026" target="_blank" rel="noopener">Samator Indo Gas (AGII) Posts 79% Net Profit Growth Through Q3 2026</a></div><div class="sum">AGII&#x27;s 9M2026 net profit rose 79% YoY to Rp114.3 billion on revenue up 7.5% to Rp2.37 trillion and EBITDA up 10.7% to Rp709.4 billion.</div><div class="foot"><span class="outlet">Kompas</span> <span aria-hidden="true">·</span> 19:22<span class="tag">AGII</span></div></div></article><article class="story"><div class="body"><div class="hl"><a href="https://investor.id/market/465305/emiten-grup-harita-cita-tebar-dividen-rp-116-per-saham" target="_blank" rel="noopener">Cita Mineral Investindo (CITA) to Pay Rp116 Per Share Interim Dividend</a></div><div class="sum">CITA will distribute an FY2026 interim dividend totaling Rp459.4 billion (Rp116/share), about 45.9% of nine-month net profit of Rp1 trillion.</div><div class="foot"><span class="outlet">Investor Daily</span> <span aria-hidden="true">·</span> 18:56<span class="tag">CITA</span><span class="tag">dividend</span></div></div></article><article class="story"><div class="body"><div class="hl"><a href="https://investor.id/market/465294/saham-bakrie-mulai-gencar-diakumulasi-peluang-cuan-96-" target="_blank" rel="noopener">Darma Henwa (DEWA) Secures Rp4.2 Trillion Coal Contracts from Bukit Asam</a></div><div class="sum">Bakrie Group-linked DEWA secured Rp4.2 trillion in contracts from PTBA: Rp3.66tn for overburden removal at Tanjung Enim (76 million bcm over 54 months) and Rp540.2bn for a coal handling terminal.</div><div class="foot"><span class="outlet">Investor Daily</span> <span aria-hidden="true">·</span> 17:36<span class="tag">DEWA</span><span class="tag">PTBA</span></div></div></article></div>
+      </section>
+      <section class="block">
+        <h2>Bank Indonesia Watch <span class="count">6</span></h2>
+        <div class="stories"><article class="story"><div class="body"><div class="hl"><a href="https://www.bi.go.id/en/publikasi/ruang-media/news-release/Pages/sp_2826926.aspx" target="_blank" rel="noopener">Indonesia&#x27;s Net International Investment Liability Position Rose in Q3 2026</a></div><div class="sum">BI reported Indonesia&#x27;s net liability international investment position increased in the third quarter of 2026.</div><div class="foot">10 December 2026</div></div></article><article class="story"><div class="body"><div class="hl"><a href="https://www.bi.go.id/en/publikasi/ruang-media/news-release/Pages/sp_2826826.aspx" target="_blank" rel="noopener">Retail Sales Survey: November 2026 Growth Expected to Continue</a></div><div class="sum">BI&#x27;s November 2026 Retail Sales Survey points to continued growth in retail sales.</div><div class="foot">9 December 2026</div></div></article><article class="story"><div class="body"><div class="hl"><a href="https://www.bi.go.id/en/publikasi/ruang-media/news-release/Pages/sp_2826726.aspx" target="_blank" rel="noopener">Consumer Survey: Consumer Confidence Held Steady in November 2026</a></div><div class="sum">BI&#x27;s November 2026 Consumer Survey shows consumer confidence was maintained.</div><div class="foot">8 December 2026</div></div></article><article class="story"><div class="body"><div class="hl"><a href="https://www.bi.go.id/en/publikasi/ruang-media/news-release/Pages/sp_2826426.aspx" target="_blank" rel="noopener">Official Reserve Assets Increased in November 2026</a></div><div class="sum">Indonesia&#x27;s official reserve assets rose in November 2026.</div><div class="foot">7 December 2026</div></div></article><article class="story"><div class="body"><div class="hl"><a href="https://www.bi.go.id/en/publikasi/ruang-media/news-release/Pages/sp_2826226.aspx" target="_blank" rel="noopener">November 2026 CPI Inflation Remains Under Control</a></div><div class="sum">BI reported that November 2026 CPI inflation stayed within the controlled range.</div><div class="foot">1 December 2026</div></div></article><article class="story"><div class="body"><div class="hl"><a href="https://www.bi.go.id/en/publikasi/ruang-media/news-release/Pages/sp_2826126.aspx" target="_blank" rel="noopener">Indonesia&#x27;s Trade Surplus Maintained</a></div><div class="sum">BI/trade data showed Indonesia&#x27;s trade balance remained in surplus.</div><div class="foot">1 December 2026</div></div></article></div>
+      </section>
+    </div>
+
+    <section class="block">
+      <h2>Global Markets <span class="count">4</span></h2>
+      <div class="stories"><article class="story"><div class="body"><div class="hl"><a href="https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html" target="_blank" rel="noopener">Fed Raises Rates 25bps to 4.00%-4.25% at Final 2026 Meeting</a></div><div class="sum">The FOMC voted 12-0 to raise the federal funds rate 25bps to 4.00-4.25% on 9 December, citing strong activity and still-elevated inflation; officials project the rate reaching 4.6% by end-2027.</div><div class="foot"><span class="outlet">CNBC</span><span class="tag">fed</span><span class="tag">fomc</span></div></div></article><article class="story"><div class="body"><div class="hl"><a href="https://www.cnbc.com/2026/12/10/10-year-yield-to-6percent-stubborn-inflation-keeps-rate-risk-elevated.html" target="_blank" rel="noopener">US 10-Year Treasury Yield Near 5.05% as Inflation Risk Stays Elevated</a></div><div class="sum">The US 10-year Treasury yield traded around 5.04-5.11% on 10-11 December, with some strategists flagging a risk of a move toward 6% if inflation stays sticky.</div><div class="foot"><span class="outlet">CNBC</span><span class="tag">ust10y</span><span class="tag">rates</span></div></div></article><article class="story"><div class="body"><div class="hl"><a href="https://www.tmgm.com/en/analysis/market-news/article/us-dollar-index-price-forecast-holds-gains-above-10450-bullish-vibe-remains-intact-202612100654" target="_blank" rel="noopener">Dollar Index Holds Above 104.50 After Fed Hike</a></div><div class="sum">The DXY traded near 104.65 in early 11 December trading, holding gains after the Fed&#x27;s rate hike, with US CPI data the next catalyst.</div><div class="foot"><span class="outlet">TMGM Market Analysis</span><span class="tag">dxy</span><span class="tag">dollar</span></div></div></article><article class="story"><div class="body"><div class="hl"><a href="https://247wallst.com/investing/2026/12/02/trump-just-targeted-14-trading-partners-with-new-tariffs-getting-rid-of-them-may-be-harder-than-wall-street-thinks/" target="_blank" rel="noopener">Trump Administration Targets 14 Trading Partners with New Tariffs</a></div><div class="sum">The Trump administration proposed new Section 301 tariffs on 14 trading partners over oversupply in sectors such as chemicals, a framework seen as more legally durable than the IEEPA tariffs the Supreme Court struck down.</div><div class="foot"><span class="outlet">24/7 Wall St.</span><span class="tag">trump</span><span class="tag">tariffs</span></div></div></article></div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="disc">Compiled from public sources for internal research use; not investment advice. Ranking is a transparent heuristic (most-read rails + cross-outlet coverage + Bank Indonesia priority), not view counts. Headlines link to the original publishers.</div>
+    <div style="margin-top:10px">IDX Morning Brief · Friday, 11 December 2026 · <a href="../archive.html">browse the archive</a></div>
+  </footer>
+</div>
+</body>
+</html>
