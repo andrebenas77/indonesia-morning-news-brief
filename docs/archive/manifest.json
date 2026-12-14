@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-14",
+    "date_display": "Monday, 14 December 2026",
+    "generated_at": "07:49 WIB",
+    "top_headline": "Global Index Providers Strip Indonesian Stocks From MSCI, S&P DJI, FTSE Russell, MarketVector",
+    "counts": {
+      "top": 10,
+      "corporate": 5,
+      "bank_indonesia": 6,
+      "global": 4,
+      "merged": 29,
+      "cross_outlet_max": 3
+    }
+  },
+  {
     "date": "2026-12-11",
     "date_display": "Friday, 11 December 2026",
     "generated_at": "07:49 WIB",
