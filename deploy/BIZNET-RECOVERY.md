@@ -71,9 +71,11 @@ cannot scroll or copy from. It runs over SSH in B0 instead.
 Success looks like a `CONSOLE WORK IS DONE` banner. Safe to re-run; every step is guarded.
 
 > **Why the user must exist first.** `deploy/setup.sh` installs the key for *whoever runs it* and
-> never creates users, while every systemd unit hardcodes `User=screener` and `/home/screener/...`.
-> Run setup.sh as root and the repo lands in `/root` while the timers look in `/home/screener` — a
-> mismatch you would only discover after everything else was done.
+> never creates users, and both repos' `setup.sh` render the systemd units for whoever runs them:
+> `User=`, `Group=` and every path come from `id -un`, `id -gn` and `$HOME` (the committed units
+> carry `@USER@`/`@GROUP@`/`@HOME@` placeholders). Run them as root and the jobs would run as root
+> out of `/root`, so the brief's `setup.sh` refuses root. Log in as the account A1 created and run
+> everything below as that account.
 
 ### A1b. If SSH still says `Permission denied (publickey)`
 
@@ -123,7 +125,7 @@ Once this answers, **close the console.** Everything below is normal SSH.
 ## Phase B — over SSH
 
 > **Never run `run_daily.sh` or `run_brief.sh` under `sudo`.** Both take `/tmp/idx-screener.lock`.
-> One sudo run leaves a root-owned lock the `screener` user can never open again; `exec 9>` on it
+> One sudo run leaves a root-owned lock the jobs' account can never open again; `exec 9>` on it
 > then fails immediately under `set -e`, *after* preflight, so no Telegram alert fires and the
 > failure is silent. Recovery: `sudo rm /tmp/idx-screener.lock`.
 
@@ -188,10 +190,14 @@ CLAUDE_CODE_OAUTH_TOKEN=sk-ant-oat01-REPLACE
 SECTORS_API_KEY=REPLACE
 TELEGRAM_BOT_TOKEN=REPLACE
 TELEGRAM_CHAT_ID=REPLACE
-SECTORS_CACHE_DIR=/home/screener/.sectors-cache
 EOF
+echo "SECTORS_CACHE_DIR=$HOME/.cache/sectors" | sudo tee -a /etc/idx-screener.env >/dev/null
 sudo chmod 600 /etc/idx-screener.env
 ```
+
+The keys go in through a quoted heredoc, so nothing in them is expanded. The cache line is
+appended separately so your shell writes out the real home of the account you are logged in as:
+systemd does not expand `$HOME` or `~` inside an `EnvironmentFile`.
 
 `SECTORS_API_KEY` **must** live here, not in `secrets/.env` — `sectors_client.py` reads it from the
 process environment and a systemd job starts with a near-empty one. Miss it and the Foreign column
@@ -203,8 +209,13 @@ it they each pay full credits.
 ### B4. Screener units
 
 ```bash
-sudo cp ~/idx-telegram-screener/deploy/idx-screener.{service,timer} ~/idx-telegram-screener/deploy/idx-bot.service /etc/systemd/system/ && sudo systemctl daemon-reload && sudo systemctl enable --now idx-screener.timer idx-bot.service && systemctl list-timers idx-screener.timer
+bash ~/idx-telegram-screener/deploy/setup.sh --units-only --enable
 ```
+
+This renders the screener's units for the account you are logged in as, installs them and enables
+the timers and `idx-bot.service` (it refuses to enable until `/etc/idx-screener.env` exists). **Do
+not `cp` the files in `deploy/` into `/etc/systemd/system`**: they carry `@USER@`/`@HOME@`
+placeholders, not a real account.
 
 **At this point the screener is restored.** Verify before moving on:
 
@@ -234,16 +245,20 @@ repo, and symlinks it into `~/.claude/skills/` — that symlink is what makes th
 `/indonesia-morning-news-brief` skill resolvable. Its absence is why the screener's first VPS run
 once exited 0 having done nothing.
 
+It also renders `idx-brief` and its watchdog for the account you are logged in as and installs
+them, but does not enable them; C5 does that once the env file exists. It refuses to run as root.
+
 ### C2. Brief env file
 
 ```bash
 sudo tee /etc/idx-brief.env >/dev/null <<'EOF'
 DEEPSEEK_API_KEY=REPLACE
-SECTORS_CACHE_DIR=/home/screener/.sectors-cache
-IDX_SCREENER_DIR=/home/screener/idx-telegram-screener
 EOF
+printf 'SECTORS_CACHE_DIR=%s\nIDX_SCREENER_DIR=%s\n' "$HOME/.cache/sectors" "$HOME/idx-telegram-screener" | sudo tee -a /etc/idx-brief.env >/dev/null
 sudo chmod 600 /etc/idx-brief.env
 ```
+
+`SECTORS_CACHE_DIR` must be the same line as in B3, or the two skills stop sharing one day-cache.
 
 `IDX_SCREENER_DIR` replaces three hard-coded Windows paths. Without it the ticker universe and the
 radar chatter buckets both go silently empty — warnings only, no error.
@@ -294,8 +309,13 @@ notification path is proven too.
 ### C5. Install the timers
 
 ```bash
-sudo cp ~/indonesia-morning-news-brief/deploy/idx-brief.{service,timer} ~/indonesia-morning-news-brief/deploy/idx-brief-watchdog.{service,timer} /etc/systemd/system/ && sudo systemctl daemon-reload && sudo systemctl enable --now idx-brief.timer idx-brief-watchdog.timer && systemctl list-timers 'idx-*'
+bash ~/indonesia-morning-news-brief/deploy/setup.sh --units-only --enable && systemctl list-timers 'idx-*'
 ```
+
+Re-renders the units for the account you are logged in as, installs them and enables
+`idx-brief.timer` and `idx-brief-watchdog.timer`. It refuses to enable until both
+`/etc/idx-screener.env` and `/etc/idx-brief.env` exist. Never `cp` the files in `deploy/` by hand:
+they carry `@USER@`/`@HOME@` placeholders.
 
 Expect three timers: screener 07:00, brief 07:45, watchdog 09:30 — all Mon–Fri Asia/Jakarta.
 
@@ -328,6 +348,6 @@ task.** Until then the PC remains the fallback.
 | A1 `adduser` | Yes — errors harmlessly if the user exists |
 | A3 / C1 `setup.sh` | Yes — every step checks before acting |
 | B3 / C2 `tee` env files | Yes, but **overwrites** — re-paste all keys |
-| B4 / C5 unit install | Yes |
+| B4 / C5 `setup.sh --units-only --enable` | Yes — re-renders and re-installs every time |
 | B2 `tg_login.py` | Yes, creates a fresh session |
 | C3 `ssh-keygen` | **No** — prompts to overwrite; the old deploy key stops working |

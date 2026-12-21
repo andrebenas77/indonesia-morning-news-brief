@@ -6,15 +6,14 @@ Wants=network-online.target
 
 [Service]
 Type=oneshot
-# The account really in use on the VPS is andrebenas77, not a dedicated
-# "screener" user. VPS-SETUP.md describes creating one, but the box was built
-# with the Biznet default account and root's authorized_keys carries the stock
-# forced-command banner redirecting to it. Matching reality here rather than
-# the doc: a User= that does not exist fails the unit at start with a bare
-# 217/USER and no useful message.
-User=andrebenas77
-Group=andrebenas77
-WorkingDirectory=/home/andrebenas77/indonesia-morning-news-brief
+# User, Group and the paths below are rendered by deploy/setup.sh (render_units.py)
+# for the account that installs them. Never cp this file into /etc/systemd/system by
+# hand: a User= that does not exist fails the unit at start with a bare 217/USER and
+# no useful message. andrev2 ran these as andrebenas77, a box built from the Biznet
+# default account; the committed file used to pin that name.
+User=@USER@
+Group=@GROUP@
+WorkingDirectory=@HOME@/indonesia-morning-news-brief
 
 # Two files: the screener's carries the Claude token, Sectors key and Telegram
 # credentials; the brief's adds DeepSeek and the shared-cache pointers.
@@ -22,13 +21,13 @@ EnvironmentFile=/etc/idx-screener.env
 EnvironmentFile=/etc/idx-brief.env
 
 # The native installer puts claude in ~/.local/bin, which is not on systemd's PATH.
-Environment=PATH=/home/andrebenas77/.local/bin:/usr/local/bin:/usr/bin:/bin
+Environment=PATH=@HOME@/.local/bin:/usr/local/bin:/usr/bin:/bin
 Environment=TZ=Asia/Jakarta
 Environment=PYTHONIOENCODING=utf-8
 # Standing authorisation for the unattended run: publish without asking.
 Environment=BRIEF_UNATTENDED=1
 
-ExecStart=/bin/bash /home/andrebenas77/indonesia-morning-news-brief/scripts/run_brief.sh --trigger timer
+ExecStart=/bin/bash @HOME@/indonesia-morning-news-brief/scripts/run_brief.sh --trigger timer
 
 TimeoutStartSec=25min
 

@@ -20,11 +20,30 @@ detects and skips all of that.
 
 ## Install
 
+Log in as the account the jobs should run as, the one that owns `~/idx-telegram-screener`
+(not root; `setup.sh` refuses root), and run:
+
 ```bash
 curl -sL https://raw.githubusercontent.com/andrebenas77/indonesia-morning-news-brief/main/deploy/setup.sh | bash
 ```
 
-Then the three manual steps it prints: deploy key, `/etc/idx-brief.env`, timers.
+`setup.sh` renders the systemd units for that account and installs them: the committed
+`deploy/*.service` files carry `@USER@`, `@GROUP@` and `@HOME@` placeholders, and
+`deploy/render_units.py` fills them in from `id -un`, `id -gn` and `$HOME`. The units
+used to pin one account name (first `screener`, then `andrebenas77`), and a unit whose
+`User=` does not exist fails at start with a bare `217/USER`. **Never `cp` the files in
+`deploy/` into `/etc/systemd/system` by hand.**
+
+Then the three manual steps it prints, with this box's real paths filled in: deploy key,
+`/etc/idx-brief.env`, and switching the timers on once both env files exist:
+
+```bash
+bash ~/indonesia-morning-news-brief/deploy/setup.sh --units-only --enable
+```
+
+`--units-only` re-renders and re-installs the units and nothing else; run it after any
+`git pull` that changes `deploy/`. `--enable` refuses to enable anything until
+`/etc/idx-screener.env` and `/etc/idx-brief.env` both exist.
 
 ## Schedule and the shared lock
 
@@ -60,16 +79,20 @@ CLAUDE_CODE_OAUTH_TOKEN=sk-ant-oat01-…
 SECTORS_API_KEY=…
 TELEGRAM_BOT_TOKEN=…
 TELEGRAM_CHAT_ID=…
-SECTORS_CACHE_DIR=/home/screener/.cache/sectors     # add this
+SECTORS_CACHE_DIR=/home/<user>/.cache/sectors     # add this
 ```
 
 `/etc/idx-brief.env` (new, root:root 600):
 
 ```
 DEEPSEEK_API_KEY=sk-…
-SECTORS_CACHE_DIR=/home/screener/.cache/sectors
-IDX_SCREENER_DIR=/home/screener/idx-telegram-screener
+SECTORS_CACHE_DIR=/home/<user>/.cache/sectors
+IDX_SCREENER_DIR=/home/<user>/idx-telegram-screener
 ```
+
+`/home/<user>` is the home of the account the units were rendered for. Write it out in
+full: systemd does not expand `$HOME` or `~` inside an `EnvironmentFile`. The
+`setup.sh` banner prints these lines with the real path already in place.
 
 Both are listed as `EnvironmentFile=` without a `-` prefix, so a missing file fails the
 unit loudly rather than starting a run that cannot work.
@@ -112,7 +135,8 @@ sudo systemctl start idx-screener.service      # then immediately:
 The brief should log that it is waiting, then proceed once the screener finishes — not
 run concurrently.
 
-**4. Live run**:
+**4. Live run** (the units must be installed and enabled first: `setup.sh --units-only
+--enable`, above):
 
 ```bash
 sudo systemctl start idx-brief.service

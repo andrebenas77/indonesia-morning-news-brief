@@ -6,18 +6,20 @@ Wants=network-online.target
 
 [Service]
 Type=oneshot
-User=andrebenas77
-Group=andrebenas77
-WorkingDirectory=/home/andrebenas77/indonesia-morning-news-brief
+# Rendered by deploy/setup.sh (render_units.py) for the installing account, like
+# idx-brief.service. Never cp this file into /etc/systemd/system by hand.
+User=@USER@
+Group=@GROUP@
+WorkingDirectory=@HOME@/indonesia-morning-news-brief
 
 # Needs only the Telegram credentials to raise the alarm.
 EnvironmentFile=/etc/idx-screener.env
-Environment=PATH=/home/andrebenas77/.local/bin:/usr/local/bin:/usr/bin:/bin
+Environment=PATH=@HOME@/.local/bin:/usr/local/bin:/usr/bin:/bin
 Environment=TZ=Asia/Jakarta
 
 # The only check that catches "the timer never fired at all" — an in-run
 # verification cannot detect a run that never started, by construction.
-ExecStart=/usr/bin/python3 /home/andrebenas77/indonesia-morning-news-brief/scripts/check_published.py --notify
+ExecStart=/usr/bin/python3 @HOME@/indonesia-morning-news-brief/scripts/check_published.py --notify
 
 TimeoutStartSec=5min
 NoNewPrivileges=true
