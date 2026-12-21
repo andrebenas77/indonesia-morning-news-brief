@@ -1,0 +1,1095 @@
+{
+ "/brokers/top/?cohort=all&date=2026-12-18&metric=net&n_brokers=15&origin=foreign": {
+  "date": "2026-12-18",
+  "results": [
+   {
+    "broker_code": "RX"
+   },
+   {
+    "broker_code": "AK"
+   },
+   {
+    "broker_code": "YU"
+   },
+   {
+    "broker_code": "BB"
+   },
+   {
+    "broker_code": "ZP"
+   },
+   {
+    "broker_code": "TP"
+   },
+   {
+    "broker_code": "KZ"
+   },
+   {
+    "broker_code": "BK"
+   },
+   {
+    "broker_code": "YP"
+   },
+   {
+    "broker_code": "DP"
+   },
+   {
+    "broker_code": "AI"
+   },
+   {
+    "broker_code": "BQ"
+   },
+   {
+    "broker_code": "HD"
+   },
+   {
+    "broker_code": "XA"
+   },
+   {
+    "broker_code": "DR"
+   }
+  ]
+ },
+ "/broker-activity/RX/top/?end=2026-12-18&n_brokers=90&start=2026-12-18": {
+  "top_accumulations": [
+   {
+    "symbol": "TLKM.JK",
+    "net_idr": 54109038000
+   },
+   {
+    "symbol": "BMRI.JK",
+    "net_idr": 53757826000
+   },
+   {
+    "symbol": "BBRI.JK",
+    "net_idr": 46524494000
+   }
+  ],
+  "top_distributions": [
+   {
+    "symbol": "BBCA.JK",
+    "net_idr": -103004887500
+   },
+   {
+    "symbol": "KLBF.JK",
+    "net_idr": -1831140500
+   },
+   {
+    "symbol": "NCKL.JK",
+    "net_idr": -1670590500
+   }
+  ]
+ },
+ "/broker-activity/AK/top/?end=2026-12-18&n_brokers=90&start=2026-12-18": {
+  "top_accumulations": [
+   {
+    "symbol": "BBRI.JK",
+    "net_idr": 152666717000
+   },
+   {
+    "symbol": "BMRI.JK",
+    "net_idr": 108978550000
+   },
+   {
+    "symbol": "KLBF.JK",
+    "net_idr": 11907590000
+   }
+  ],
+  "top_distributions": [
+   {
+    "symbol": "AMMN.JK",
+    "net_idr": -100200439000
+   },
+   {
+    "symbol": "BBCA.JK",
+    "net_idr": -14338602500
+   },
+   {
+    "symbol": "TLKM.JK",
+    "net_idr": -9642380000
+   },
+   {
+    "symbol": "NCKL.JK",
+    "net_idr": -1045388500
+   }
+  ]
+ },
+ "/broker-activity/YU/top/?end=2026-12-18&n_brokers=90&start=2026-12-18": {
+  "top_accumulations": [
+   {
+    "symbol": "BBCA.JK",
+    "net_idr": 130870260000
+   },
+   {
+    "symbol": "AMMN.JK",
+    "net_idr": 109721207000
+   }
+  ],
+  "top_distributions": [
+   {
+    "symbol": "BBRI.JK",
+    "net_idr": -135406652000
+   },
+   {
+    "symbol": "BMRI.JK",
+    "net_idr": -90327329000
+   },
+   {
+    "symbol": "TLKM.JK",
+    "net_idr": -84961949000
+   },
+   {
+    "symbol": "NCKL.JK",
+    "net_idr": -2710089500
+   },
+   {
+    "symbol": "KLBF.JK",
+    "net_idr": -806958000
+   }
+  ]
+ },
+ "/broker-activity/BB/top/?end=2026-12-18&n_brokers=90&start=2026-12-18": {
+  "top_accumulations": [
+   {
+    "symbol": "AMMN.JK",
+    "net_idr": 58123788000
+   },
+   {
+    "symbol": "TLKM.JK",
+    "net_idr": 25403314000
+   },
+   {
+    "symbol": "BMRI.JK",
+    "net_idr": 19850302000
+   },
+   {
+    "symbol": "BBRI.JK",
+    "net_idr": 1204273000
+   }
+  ],
+  "top_distributions": [
+   {
+    "symbol": "BBCA.JK",
+    "net_idr": -8001660000
+   },
+   {
+    "symbol": "KLBF.JK",
+    "net_idr": -1115262500
+   }
+  ]
+ },
+ "/broker-activity/ZP/top/?end=2026-12-18&n_brokers=90&start=2026-12-18": {
+  "top_accumulations": [
+   {
+    "symbol": "BBCA.JK",
+    "net_idr": 315643100000
+   },
+   {
+    "symbol": "TLKM.JK",
+    "net_idr": 84183484000
+   },
+   {
+    "symbol": "BMRI.JK",
+    "net_idr": 60594437000
+   },
+   {
+    "symbol": "BBRI.JK",
+    "net_idr": 21385611000
+   },
+   {
+    "symbol": "CITA.JK",
+    "net_idr": 28462000
+   }
+  ],
+  "top_distributions": [
+   {
+    "symbol": "AMMN.JK",
+    "net_idr": -12608156000
+   },
+   {
+    "symbol": "NCKL.JK",
+    "net_idr": -9335208000
+   },
+   {
+    "symbol": "KLBF.JK",
+    "net_idr": -3163856500
+   }
+  ]
+ },
+ "/broker-activity/TP/top/?end=2026-12-18&n_brokers=90&start=2026-12-18": {
+  "top_accumulations": [],
+  "top_distributions": [
+   {
+    "symbol": "BBRI.JK",
+    "net_idr": -16019002000
+   },
+   {
+    "symbol": "BMRI.JK",
+    "net_idr": -8327075000
+   },
+   {
+    "symbol": "NCKL.JK",
+    "net_idr": -5998532500
+   },
+   {
+    "symbol": "BBCA.JK",
+    "net_idr": -4939740000
+   },
+   {
+    "symbol": "KLBF.JK",
+    "net_idr": -123985500
+   },
+   {
+    "symbol": "AMMN.JK",
+    "net_idr": -89711000
+   },
+   {
+    "symbol": "TLKM.JK",
+    "net_idr": -67717000
+   }
+  ]
+ },
+ "/broker-activity/KZ/top/?end=2026-12-18&n_brokers=90&start=2026-12-18": {
+  "top_accumulations": [
+   {
+    "symbol": "BBRI.JK",
+    "net_idr": 49001263000
+   },
+   {
+    "symbol": "BBCA.JK",
+    "net_idr": 38112537500
+   },
+   {
+    "symbol": "KLBF.JK",
+    "net_idr": 8924706000
+   },
+   {
+    "symbol": "AMMN.JK",
+    "net_idr": 1432878000
+   },
+   {
+    "symbol": "TLKM.JK",
+    "net_idr": 1213662000
+   }
+  ],
+  "top_distributions": [
+   {
+    "symbol": "BMRI.JK",
+    "net_idr": -20354541000
+   }
+  ]
+ },
+ "/broker-activity/BK/top/?end=2026-12-18&n_brokers=90&start=2026-12-18": {
+  "top_accumulations": [
+   {
+    "symbol": "BBRI.JK",
+    "net_idr": 6806569000
+   },
+   {
+    "symbol": "NCKL.JK",
+    "net_idr": 2172246000
+   }
+  ],
+  "top_distributions": [
+   {
+    "symbol": "TLKM.JK",
+    "net_idr": -36218669000
+   },
+   {
+    "symbol": "BMRI.JK",
+    "net_idr": -28562098000
+   },
+   {
+    "symbol": "AMMN.JK",
+    "net_idr": -22915233000
+   },
+   {
+    "symbol": "BBCA.JK",
+    "net_idr": -8969790000
+   },
+   {
+    "symbol": "KLBF.JK",
+    "net_idr": -3741900500
+   }
+  ]
+ },
+ "/foreign-flow/BBCA/?end=2026-12-18&start=2026-12-04": {
+  "symbol": "BBCA.JK",
+  "start": "2026-12-04",
+  "end": "2026-12-18",
+  "data": [
+   {
+    "date": "2026-12-04",
+    "net_foreign_inflow": 328660697500,
+    "foreign_buy_idr": 765832007500,
+    "foreign_sell_idr": 437171310000,
+    "foreign_share": 0.6722
+   },
+   {
+    "date": "2026-12-07",
+    "net_foreign_inflow": -55553940000,
+    "foreign_buy_idr": 245403555000,
+    "foreign_sell_idr": 300957495000,
+    "foreign_share": 0.5658
+   },
+   {
+    "date": "2026-12-08",
+    "net_foreign_inflow": 167570940000,
+    "foreign_buy_idr": 384815110000,
+    "foreign_sell_idr": 217244170000,
+    "foreign_share": 0.6582
+   },
+   {
+    "date": "2026-12-09",
+    "net_foreign_inflow": -51965312500,
+    "foreign_buy_idr": 306538585000,
+    "foreign_sell_idr": 358503897500,
+    "foreign_share": 0.5614
+   },
+   {
+    "date": "2026-12-10",
+    "net_foreign_inflow": 224085987500,
+    "foreign_buy_idr": 454182872500,
+    "foreign_sell_idr": 230096885000,
+    "foreign_share": 0.6109
+   },
+   {
+    "date": "2026-12-11",
+    "net_foreign_inflow": 53462775000,
+    "foreign_buy_idr": 318859930000,
+    "foreign_sell_idr": 265397155000,
+    "foreign_share": 0.6016
+   },
+   {
+    "date": "2026-12-14",
+    "net_foreign_inflow": -91943432500,
+    "foreign_buy_idr": 275398480000,
+    "foreign_sell_idr": 367341912500,
+    "foreign_share": 0.6259
+   },
+   {
+    "date": "2026-12-15",
+    "net_foreign_inflow": 63428440000,
+    "foreign_buy_idr": 565301457500,
+    "foreign_sell_idr": 501873017500,
+    "foreign_share": 0.6395
+   },
+   {
+    "date": "2026-12-16",
+    "net_foreign_inflow": 17354442500,
+    "foreign_buy_idr": 374241132500,
+    "foreign_sell_idr": 356886690000,
+    "foreign_share": 0.6809
+   },
+   {
+    "date": "2026-12-17",
+    "net_foreign_inflow": -34782322500,
+    "foreign_buy_idr": 424639227500,
+    "foreign_sell_idr": 459421550000,
+    "foreign_share": 0.7327
+   },
+   {
+    "date": "2026-12-18",
+    "net_foreign_inflow": 0,
+    "foreign_buy_idr": 0,
+    "foreign_sell_idr": 0,
+    "foreign_share": 0.0
+   }
+  ]
+ },
+ "/foreign-flow/BBRI/?end=2026-12-18&start=2026-12-04": {
+  "symbol": "BBRI.JK",
+  "start": "2026-12-04",
+  "end": "2026-12-18",
+  "data": [
+   {
+    "date": "2026-12-04",
+    "net_foreign_inflow": 138952464000,
+    "foreign_buy_idr": 294379643000,
+    "foreign_sell_idr": 155427179000,
+    "foreign_share": 0.5418
+   },
+   {
+    "date": "2026-12-07",
+    "net_foreign_inflow": -23101484000,
+    "foreign_buy_idr": 161576156000,
+    "foreign_sell_idr": 184677640000,
+    "foreign_share": 0.5278
+   },
+   {
+    "date": "2026-12-08",
+    "net_foreign_inflow": -163355600000,
+    "foreign_buy_idr": 126085581000,
+    "foreign_sell_idr": 289441181000,
+    "foreign_share": 0.4801
+   },
+   {
+    "date": "2026-12-09",
+    "net_foreign_inflow": 10198358000,
+    "foreign_buy_idr": 194260016000,
+    "foreign_sell_idr": 184061658000,
+    "foreign_share": 0.4981
+   },
+   {
+    "date": "2026-12-10",
+    "net_foreign_inflow": -60967304000,
+    "foreign_buy_idr": 115799766000,
+    "foreign_sell_idr": 176767070000,
+    "foreign_share": 0.4555
+   },
+   {
+    "date": "2026-12-11",
+    "net_foreign_inflow": -276316263000,
+    "foreign_buy_idr": 106764328000,
+    "foreign_sell_idr": 383080591000,
+    "foreign_share": 0.377
+   },
+   {
+    "date": "2026-12-14",
+    "net_foreign_inflow": -87234290000,
+    "foreign_buy_idr": 205437577000,
+    "foreign_sell_idr": 292671867000,
+    "foreign_share": 0.506
+   },
+   {
+    "date": "2026-12-15",
+    "net_foreign_inflow": -13322230000,
+    "foreign_buy_idr": 533099730000,
+    "foreign_sell_idr": 546421960000,
+    "foreign_share": 0.5558
+   },
+   {
+    "date": "2026-12-16",
+    "net_foreign_inflow": -119749680000,
+    "foreign_buy_idr": 235629287000,
+    "foreign_sell_idr": 355378967000,
+    "foreign_share": 0.5791
+   },
+   {
+    "date": "2026-12-17",
+    "net_foreign_inflow": -116678312000,
+    "foreign_buy_idr": 222100446000,
+    "foreign_sell_idr": 338778758000,
+    "foreign_share": 0.5839
+   },
+   {
+    "date": "2026-12-18",
+    "net_foreign_inflow": 0,
+    "foreign_buy_idr": 0,
+    "foreign_sell_idr": 0,
+    "foreign_share": 0.0
+   }
+  ]
+ },
+ "/foreign-flow/BMRI/?end=2026-12-18&start=2026-12-04": {
+  "symbol": "BMRI.JK",
+  "start": "2026-12-04",
+  "end": "2026-12-18",
+  "data": [
+   {
+    "date": "2026-12-04",
+    "net_foreign_inflow": -73946415000,
+    "foreign_buy_idr": 144422712000,
+    "foreign_sell_idr": 218369127000,
+    "foreign_share": 0.6027
+   },
+   {
+    "date": "2026-12-07",
+    "net_foreign_inflow": -35407674000,
+    "foreign_buy_idr": 100245425000,
+    "foreign_sell_idr": 135653099000,
+    "foreign_share": 0.5076
+   },
+   {
+    "date": "2026-12-08",
+    "net_foreign_inflow": -49926229000,
+    "foreign_buy_idr": 161046312000,
+    "foreign_sell_idr": 210972541000,
+    "foreign_share": 0.5357
+   },
+   {
+    "date": "2026-12-09",
+    "net_foreign_inflow": -5654763000,
+    "foreign_buy_idr": 203931561000,
+    "foreign_sell_idr": 209586324000,
+    "foreign_share": 0.6504
+   },
+   {
+    "date": "2026-12-10",
+    "net_foreign_inflow": -210625419000,
+    "foreign_buy_idr": 158812178000,
+    "foreign_sell_idr": 369437597000,
+    "foreign_share": 0.5649
+   },
+   {
+    "date": "2026-12-11",
+    "net_foreign_inflow": -302330682000,
+    "foreign_buy_idr": 199470886000,
+    "foreign_sell_idr": 501801568000,
+    "foreign_share": 0.5182
+   },
+   {
+    "date": "2026-12-14",
+    "net_foreign_inflow": -5443738000,
+    "foreign_buy_idr": 203610129000,
+    "foreign_sell_idr": 209053867000,
+    "foreign_share": 0.6069
+   },
+   {
+    "date": "2026-12-15",
+    "net_foreign_inflow": 51173667000,
+    "foreign_buy_idr": 392636085000,
+    "foreign_sell_idr": 341462418000,
+    "foreign_share": 0.65
+   },
+   {
+    "date": "2026-12-16",
+    "net_foreign_inflow": -8045012000,
+    "foreign_buy_idr": 251390932000,
+    "foreign_sell_idr": 259435944000,
+    "foreign_share": 0.762
+   },
+   {
+    "date": "2026-12-17",
+    "net_foreign_inflow": -26204673000,
+    "foreign_buy_idr": 188948973000,
+    "foreign_sell_idr": 215153646000,
+    "foreign_share": 0.7004
+   },
+   {
+    "date": "2026-12-18",
+    "net_foreign_inflow": 0,
+    "foreign_buy_idr": 0,
+    "foreign_sell_idr": 0,
+    "foreign_share": 0.0
+   }
+  ]
+ },
+ "/foreign-flow/TLKM/?end=2026-12-18&start=2026-12-04": {
+  "symbol": "TLKM.JK",
+  "start": "2026-12-04",
+  "end": "2026-12-18",
+  "data": [
+   {
+    "date": "2026-12-04",
+    "net_foreign_inflow": 92378057000,
+    "foreign_buy_idr": 185832868000,
+    "foreign_sell_idr": 93454811000,
+    "foreign_share": 0.6368
+   },
+   {
+    "date": "2026-12-07",
+    "net_foreign_inflow": -11976239000,
+    "foreign_buy_idr": 54650689000,
+    "foreign_sell_idr": 66626928000,
+    "foreign_share": 0.4631
+   },
+   {
+    "date": "2026-12-08",
+    "net_foreign_inflow": 34875417000,
+    "foreign_buy_idr": 172975500000,
+    "foreign_sell_idr": 138100083000,
+    "foreign_share": 0.7153
+   },
+   {
+    "date": "2026-12-09",
+    "net_foreign_inflow": 79000156000,
+    "foreign_buy_idr": 175615808000,
+    "foreign_sell_idr": 96615652000,
+    "foreign_share": 0.5945
+   },
+   {
+    "date": "2026-12-10",
+    "net_foreign_inflow": 22853129000,
+    "foreign_buy_idr": 106294695000,
+    "foreign_sell_idr": 83441566000,
+    "foreign_share": 0.7032
+   },
+   {
+    "date": "2026-12-11",
+    "net_foreign_inflow": 26080486000,
+    "foreign_buy_idr": 93646406000,
+    "foreign_sell_idr": 67565920000,
+    "foreign_share": 0.6073
+   },
+   {
+    "date": "2026-12-14",
+    "net_foreign_inflow": 86428203000,
+    "foreign_buy_idr": 281322049000,
+    "foreign_sell_idr": 194893846000,
+    "foreign_share": 0.671
+   },
+   {
+    "date": "2026-12-15",
+    "net_foreign_inflow": 14397262000,
+    "foreign_buy_idr": 321747931000,
+    "foreign_sell_idr": 307350669000,
+    "foreign_share": 0.7432
+   },
+   {
+    "date": "2026-12-16",
+    "net_foreign_inflow": -35441651000,
+    "foreign_buy_idr": 181112991000,
+    "foreign_sell_idr": 216554642000,
+    "foreign_share": 0.8035
+   },
+   {
+    "date": "2026-12-17",
+    "net_foreign_inflow": 30180920000,
+    "foreign_buy_idr": 223981985000,
+    "foreign_sell_idr": 193801065000,
+    "foreign_share": 0.7031
+   },
+   {
+    "date": "2026-12-18",
+    "net_foreign_inflow": 0,
+    "foreign_buy_idr": 0,
+    "foreign_sell_idr": 0,
+    "foreign_share": 0.0
+   }
+  ]
+ },
+ "/foreign-flow/DSSA/?end=2026-12-18&start=2026-12-04": {
+  "symbol": "DSSA.JK",
+  "start": "2026-12-04",
+  "end": "2026-12-18",
+  "data": [
+   {
+    "date": "2026-12-04",
+    "net_foreign_inflow": -1812478000,
+    "foreign_buy_idr": 1113430500,
+    "foreign_sell_idr": 2925908500,
+    "foreign_share": 0.1438
+   },
+   {
+    "date": "2026-12-07",
+    "net_foreign_inflow": -3329580500,
+    "foreign_buy_idr": 1852774500,
+    "foreign_sell_idr": 5182355000,
+    "foreign_share": 0.1363
+   },
+   {
+    "date": "2026-12-08",
+    "net_foreign_inflow": 351769500,
+    "foreign_buy_idr": 1857026500,
+    "foreign_sell_idr": 1505257000,
+    "foreign_share": 0.1292
+   },
+   {
+    "date": "2026-12-09",
+    "net_foreign_inflow": 0,
+    "foreign_buy_idr": 0,
+    "foreign_sell_idr": 0,
+    "foreign_share": 0.0
+   },
+   {
+    "date": "2026-12-10",
+    "net_foreign_inflow": -754182500,
+    "foreign_buy_idr": 819811000,
+    "foreign_sell_idr": 1573993500,
+    "foreign_share": 0.1317
+   },
+   {
+    "date": "2026-12-11",
+    "net_foreign_inflow": 0,
+    "foreign_buy_idr": 0,
+    "foreign_sell_idr": 0,
+    "foreign_share": 0.0
+   },
+   {
+    "date": "2026-12-14",
+    "net_foreign_inflow": 988337500,
+    "foreign_buy_idr": 3035231000,
+    "foreign_sell_idr": 2046893500,
+    "foreign_share": 0.1549
+   },
+   {
+    "date": "2026-12-15",
+    "net_foreign_inflow": -9580664500,
+    "foreign_buy_idr": 5989348500,
+    "foreign_sell_idr": 15570013000,
+    "foreign_share": 0.3618
+   },
+   {
+    "date": "2026-12-16",
+    "net_foreign_inflow": -6812048900,
+    "foreign_buy_idr": 4747680700,
+    "foreign_sell_idr": 11559729600,
+    "foreign_share": 0.4488
+   },
+   {
+    "date": "2026-12-17",
+    "net_foreign_inflow": 1958689200,
+    "foreign_buy_idr": 8077424100,
+    "foreign_sell_idr": 6118734900,
+    "foreign_share": 0.2703
+   },
+   {
+    "date": "2026-12-18",
+    "net_foreign_inflow": 0,
+    "foreign_buy_idr": 0,
+    "foreign_sell_idr": 0,
+    "foreign_share": 0.0
+   }
+  ]
+ },
+ "/foreign-flow/AMMN/?end=2026-12-18&start=2026-12-04": {
+  "symbol": "AMMN.JK",
+  "start": "2026-12-04",
+  "end": "2026-12-18",
+  "data": [
+   {
+    "date": "2026-12-04",
+    "net_foreign_inflow": -72515958000,
+    "foreign_buy_idr": 48037425000,
+    "foreign_sell_idr": 120553383000,
+    "foreign_share": 0.436
+   },
+   {
+    "date": "2026-12-07",
+    "net_foreign_inflow": 11716437000,
+    "foreign_buy_idr": 54205122000,
+    "foreign_sell_idr": 42488685000,
+    "foreign_share": 0.3148
+   },
+   {
+    "date": "2026-12-08",
+    "net_foreign_inflow": 0,
+    "foreign_buy_idr": 0,
+    "foreign_sell_idr": 0,
+    "foreign_share": 0.0
+   },
+   {
+    "date": "2026-12-09",
+    "net_foreign_inflow": 24701790000,
+    "foreign_buy_idr": 47132452000,
+    "foreign_sell_idr": 22430662000,
+    "foreign_share": 0.4178
+   },
+   {
+    "date": "2026-12-10",
+    "net_foreign_inflow": 0,
+    "foreign_buy_idr": 0,
+    "foreign_sell_idr": 0,
+    "foreign_share": 0.0
+   },
+   {
+    "date": "2026-12-11",
+    "net_foreign_inflow": -20439466000,
+    "foreign_buy_idr": 22286973000,
+    "foreign_sell_idr": 42726439000,
+    "foreign_share": 0.3335
+   },
+   {
+    "date": "2026-12-14",
+    "net_foreign_inflow": 23830089000,
+    "foreign_buy_idr": 57124490000,
+    "foreign_sell_idr": 33294401000,
+    "foreign_share": 0.4008
+   },
+   {
+    "date": "2026-12-15",
+    "net_foreign_inflow": 9703225000,
+    "foreign_buy_idr": 79195594000,
+    "foreign_sell_idr": 69492369000,
+    "foreign_share": 0.5146
+   },
+   {
+    "date": "2026-12-16",
+    "net_foreign_inflow": 19541556000,
+    "foreign_buy_idr": 85301206000,
+    "foreign_sell_idr": 65759650000,
+    "foreign_share": 0.6449
+   },
+   {
+    "date": "2026-12-17",
+    "net_foreign_inflow": 8030295000,
+    "foreign_buy_idr": 67682761000,
+    "foreign_sell_idr": 59652466000,
+    "foreign_share": 0.6009
+   },
+   {
+    "date": "2026-12-18",
+    "net_foreign_inflow": 25166063000,
+    "foreign_buy_idr": 225261629000,
+    "foreign_sell_idr": 200095566000,
+    "foreign_share": 0.7503
+   }
+  ]
+ },
+ "/foreign-flow/NCKL/?end=2026-12-18&start=2026-12-04": {
+  "symbol": "NCKL.JK",
+  "start": "2026-12-04",
+  "end": "2026-12-18",
+  "data": [
+   {
+    "date": "2026-12-04",
+    "net_foreign_inflow": -7265572000,
+    "foreign_buy_idr": 2385779500,
+    "foreign_sell_idr": 9651351500,
+    "foreign_share": 0.3801
+   },
+   {
+    "date": "2026-12-07",
+    "net_foreign_inflow": -4111031500,
+    "foreign_buy_idr": 3319001000,
+    "foreign_sell_idr": 7430032500,
+    "foreign_share": 0.372
+   },
+   {
+    "date": "2026-12-08",
+    "net_foreign_inflow": -12596896500,
+    "foreign_buy_idr": 2590419000,
+    "foreign_sell_idr": 15187315500,
+    "foreign_share": 0.3493
+   },
+   {
+    "date": "2026-12-09",
+    "net_foreign_inflow": -6005574500,
+    "foreign_buy_idr": 1252667000,
+    "foreign_sell_idr": 7258241500,
+    "foreign_share": 0.3142
+   },
+   {
+    "date": "2026-12-10",
+    "net_foreign_inflow": -3746831500,
+    "foreign_buy_idr": 638932000,
+    "foreign_sell_idr": 4385763500,
+    "foreign_share": 0.2419
+   },
+   {
+    "date": "2026-12-11",
+    "net_foreign_inflow": -11272525500,
+    "foreign_buy_idr": 2301336500,
+    "foreign_sell_idr": 13573862000,
+    "foreign_share": 0.3302
+   },
+   {
+    "date": "2026-12-14",
+    "net_foreign_inflow": -9138023500,
+    "foreign_buy_idr": 911243500,
+    "foreign_sell_idr": 10049267000,
+    "foreign_share": 0.3073
+   },
+   {
+    "date": "2026-12-15",
+    "net_foreign_inflow": -11186221500,
+    "foreign_buy_idr": 5096907000,
+    "foreign_sell_idr": 16283128500,
+    "foreign_share": 0.4367
+   },
+   {
+    "date": "2026-12-16",
+    "net_foreign_inflow": -3435277500,
+    "foreign_buy_idr": 338841500,
+    "foreign_sell_idr": 3774119000,
+    "foreign_share": 0.2369
+   },
+   {
+    "date": "2026-12-17",
+    "net_foreign_inflow": -3641780500,
+    "foreign_buy_idr": 1317814000,
+    "foreign_sell_idr": 4959594500,
+    "foreign_share": 0.2708
+   },
+   {
+    "date": "2026-12-18",
+    "net_foreign_inflow": -15889063500,
+    "foreign_buy_idr": 12088678500,
+    "foreign_sell_idr": 27977742000,
+    "foreign_share": 0.5848
+   }
+  ]
+ },
+ "/foreign-flow/KLBF/?end=2026-12-18&start=2026-12-04": {
+  "symbol": "KLBF.JK",
+  "start": "2026-12-04",
+  "end": "2026-12-18",
+  "data": [
+   {
+    "date": "2026-12-04",
+    "net_foreign_inflow": -5536000,
+    "foreign_buy_idr": 8403055500,
+    "foreign_sell_idr": 8408591500,
+    "foreign_share": 0.424
+   },
+   {
+    "date": "2026-12-07",
+    "net_foreign_inflow": 0,
+    "foreign_buy_idr": 0,
+    "foreign_sell_idr": 0,
+    "foreign_share": 0.0
+   },
+   {
+    "date": "2026-12-08",
+    "net_foreign_inflow": 685511500,
+    "foreign_buy_idr": 4966097000,
+    "foreign_sell_idr": 4280585500,
+    "foreign_share": 0.4679
+   },
+   {
+    "date": "2026-12-09",
+    "net_foreign_inflow": 1133834500,
+    "foreign_buy_idr": 4968089500,
+    "foreign_sell_idr": 3834255000,
+    "foreign_share": 0.5641
+   },
+   {
+    "date": "2026-12-10",
+    "net_foreign_inflow": 0,
+    "foreign_buy_idr": 0,
+    "foreign_sell_idr": 0,
+    "foreign_share": 0.0
+   },
+   {
+    "date": "2026-12-11",
+    "net_foreign_inflow": 4894759000,
+    "foreign_buy_idr": 13051021000,
+    "foreign_sell_idr": 8156262000,
+    "foreign_share": 0.5078
+   },
+   {
+    "date": "2026-12-14",
+    "net_foreign_inflow": 9311285000,
+    "foreign_buy_idr": 22810465000,
+    "foreign_sell_idr": 13499180000,
+    "foreign_share": 0.5452
+   },
+   {
+    "date": "2026-12-15",
+    "net_foreign_inflow": -4848881500,
+    "foreign_buy_idr": 12873991500,
+    "foreign_sell_idr": 17722873000,
+    "foreign_share": 0.5773
+   },
+   {
+    "date": "2026-12-16",
+    "net_foreign_inflow": -1343696000,
+    "foreign_buy_idr": 9995682500,
+    "foreign_sell_idr": 11339378500,
+    "foreign_share": 0.5296
+   },
+   {
+    "date": "2026-12-17",
+    "net_foreign_inflow": -557184000,
+    "foreign_buy_idr": 13764955500,
+    "foreign_sell_idr": 14322139500,
+    "foreign_share": 0.7218
+   },
+   {
+    "date": "2026-12-18",
+    "net_foreign_inflow": 15341775000,
+    "foreign_buy_idr": 40024995000,
+    "foreign_sell_idr": 24683220000,
+    "foreign_share": 0.753
+   }
+  ]
+ },
+ "/foreign-flow/CITA/?end=2026-12-18&start=2026-12-04": {
+  "symbol": "CITA.JK",
+  "start": "2026-12-04",
+  "end": "2026-12-18",
+  "data": [
+   {
+    "date": "2026-12-04",
+    "net_foreign_inflow": -45749000,
+    "foreign_buy_idr": 0,
+    "foreign_sell_idr": 45749000,
+    "foreign_share": 0.3003
+   },
+   {
+    "date": "2026-12-07",
+    "net_foreign_inflow": -3350000,
+    "foreign_buy_idr": 278000,
+    "foreign_sell_idr": 3628000,
+    "foreign_share": 0.0375
+   },
+   {
+    "date": "2026-12-08",
+    "net_foreign_inflow": -2800000,
+    "foreign_buy_idr": 0,
+    "foreign_sell_idr": 2800000,
+    "foreign_share": 0.0197
+   },
+   {
+    "date": "2026-12-09",
+    "net_foreign_inflow": -10506000,
+    "foreign_buy_idr": 0,
+    "foreign_sell_idr": 10506000,
+    "foreign_share": 0.0347
+   },
+   {
+    "date": "2026-12-10",
+    "net_foreign_inflow": 0,
+    "foreign_buy_idr": 0,
+    "foreign_sell_idr": 0,
+    "foreign_share": 0.0
+   },
+   {
+    "date": "2026-12-11",
+    "net_foreign_inflow": -47526000,
+    "foreign_buy_idr": 10824000,
+    "foreign_sell_idr": 58350000,
+    "foreign_share": 0.0659
+   },
+   {
+    "date": "2026-12-14",
+    "net_foreign_inflow": -123629000,
+    "foreign_buy_idr": 6624000,
+    "foreign_sell_idr": 130253000,
+    "foreign_share": 0.1938
+   },
+   {
+    "date": "2026-12-15",
+    "net_foreign_inflow": -27526000,
+    "foreign_buy_idr": 20093000,
+    "foreign_sell_idr": 47619000,
+    "foreign_share": 0.103
+   },
+   {
+    "date": "2026-12-16",
+    "net_foreign_inflow": -19229000,
+    "foreign_buy_idr": 0,
+    "foreign_sell_idr": 19229000,
+    "foreign_share": 0.0417
+   },
+   {
+    "date": "2026-12-17",
+    "net_foreign_inflow": -135151000,
+    "foreign_buy_idr": 0,
+    "foreign_sell_idr": 135151000,
+    "foreign_share": 0.2127
+   },
+   {
+    "date": "2026-12-18",
+    "net_foreign_inflow": -4005000,
+    "foreign_buy_idr": 43492000,
+    "foreign_sell_idr": 47497000,
+    "foreign_share": 0.0499
+   }
+  ]
+ },
+ "/broker-summary/BBCA/top/?cohort=institutional&end=2026-12-18&n_brokers=90&origin=all&start=2026-12-18": {
+  "top_buyers": [],
+  "top_sellers": []
+ },
+ "/broker-summary/BBCA/top/?cohort=retail&end=2026-12-18&n_brokers=90&origin=all&start=2026-12-18": {
+  "top_buyers": [],
+  "top_sellers": []
+ },
+ "/broker-summary/BBRI/top/?cohort=institutional&end=2026-12-18&n_brokers=90&origin=all&start=2026-12-18": {
+  "top_buyers": [],
+  "top_sellers": []
+ },
+ "/broker-summary/BBRI/top/?cohort=retail&end=2026-12-18&n_brokers=90&origin=all&start=2026-12-18": {
+  "top_buyers": [],
+  "top_sellers": []
+ },
+ "/broker-summary/BMRI/top/?cohort=institutional&end=2026-12-18&n_brokers=90&origin=all&start=2026-12-18": {
+  "top_buyers": [],
+  "top_sellers": []
+ },
+ "/broker-summary/BMRI/top/?cohort=retail&end=2026-12-18&n_brokers=90&origin=all&start=2026-12-18": {
+  "top_buyers": [],
+  "top_sellers": []
+ }
+}

@@ -50,6 +50,7 @@ assets/template.html# modern-dark, self-contained HTML shell with {{placeholders
 scripts/build_html.py
 examples/           # good-output.html + good-data.json, and bad-output.md (anti-patterns)
 evals/              # 4 scenario tests + a shared grading rubric
+tests/              # unit + regression tests, no network: py -3.12 -m unittest discover -s tests -v
 docs/               # published site (GitHub Pages serves this folder)
 build/              # working data.json (git-ignored)
 ```

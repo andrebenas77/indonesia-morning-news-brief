@@ -162,7 +162,14 @@ def main() -> int:
         "unverified_candidates": flows["market"].get("unverified_candidates", []),
         "notes": flows.get("notes", []),
         "sign_flips": flows.get("sign_flips", []),
+        "data_gaps": flows.get("data_gaps", []),
     }
+    if flows.get("data_gaps"):
+        out["warnings"].append(
+            "Foreign-flow data gap: Sectors returned exactly 0 for "
+            + ", ".join(g["symbol"] for g in flows["data_gaps"])
+            + f" on {flows.get('date')}; they are missing from the board and the "
+              "buckets below, not flat.")
     if not news or not news.get("available"):
         out["warnings"].append("Sectors news unavailable — news-linked buckets are empty.")
     if chatter_sessions and chatter_sessions < 3:
@@ -205,7 +212,7 @@ def main() -> int:
 
     for sym, e in tickers.items():
         net = e.get("latest_net")
-        if net is None:
+        if net is None or e.get("data_gap"):
             continue
         nc = news_counts.get(sym, 0)
         ch = chatter.get(sym, {})

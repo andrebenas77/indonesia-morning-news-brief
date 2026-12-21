@@ -65,6 +65,20 @@ TIERS = {
 TREND_LOOKBACK_DAYS = 14   # calendar days -> ~9 sessions
 TREND_SESSIONS = 3         # consecutive-session test used by the signals
 
+# DATA GAPS
+# /foreign-flow/ sometimes returns an all-zero row (net, foreign buy and foreign sell all
+# exactly 0) for a name that plainly traded. Observed on 2026-12-18 for BBCA, BBRI, BMRI,
+# TLKM and DSSA: the sampled foreign brokers alone netted Rp95-345bn in the three banks
+# that session, and IDX data reported by Kontan had foreigners net buying BBCA
+# Rp389.85bn. Read as a measurement, that zero sat opposite a positive Stage 1 figure and
+# produced a false "Stage 1 pointed the wrong way" note.
+#
+# So an exact zero counts as MISSING DATA, never as flat, when the name normally carries
+# foreign turnover (median gross foreign value of its other non-zero sessions in the
+# window) or Stage 1 saw foreign brokers move it that session. A thin name with no
+# foreign trades and no Stage 1 activity keeps its honest zero.
+GAP_MIN_TURNOVER_IDR = 1_000_000_000   # Rp1bn
+
 
 def parse_tickers(raw: str | None) -> list[str]:
     if not raw:
@@ -143,6 +157,86 @@ def trend_stats(rows: list[dict]):
         "sum_3": round(sum(tail)),
         "sessions": [{"date": d, "net": round(v)} for d, v in series[-6:]],
     }
+
+
+def _num(row: dict, key: str) -> float:
+    return float(row.get(key) or 0)
+
+
+def is_zero_row(row: dict) -> bool:
+    """Net, foreign buy and foreign sell all exactly 0 (missing fields count as 0)."""
+    return all(_num(row, k) == 0
+               for k in ("net_foreign_inflow", "foreign_buy_idr", "foreign_sell_idr"))
+
+
+def typical_turnover(rows: list[dict]) -> float:
+    """Median gross foreign value (buy + sell) over the window's non-zero sessions.
+
+    The latest session is excluded (it is the one under test), and so are other
+    all-zero rows, which may be gaps themselves.
+    """
+    gross = sorted(_num(r, "foreign_buy_idr") + _num(r, "foreign_sell_idr")
+                   for r in rows[:-1] if r.get("date") and not is_zero_row(r))
+    if not gross:
+        return 0.0
+    mid = len(gross) // 2
+    return gross[mid] if len(gross) % 2 else (gross[mid - 1] + gross[mid]) / 2
+
+
+def detect_data_gap(rows: list[dict], derived: float | None) -> dict | None:
+    """Return why the latest session is a data gap, or None if it is a real reading.
+
+    See DATA GAPS above. `derived` is the Stage 1 net for the same session, if any.
+    """
+    rows = [r for r in rows if r.get("date")]
+    if not rows or not is_zero_row(rows[-1]):
+        return None
+    usual = typical_turnover(rows)
+    stage1 = abs(derived) if derived is not None else 0.0
+    if usual < GAP_MIN_TURNOVER_IDR and stage1 < GAP_MIN_TURNOVER_IDR:
+        return None
+    return {"date": rows[-1]["date"],
+            "typical_turnover_idr": round(usual),
+            "derived_net_idr": round(derived) if derived is not None else None}
+
+
+def build_board(tickers: dict, agg: dict) -> tuple[list[dict], list[dict], list[dict]]:
+    """Board rows from exact measurements only, plus the audit of Stage 1 against them.
+
+    Returns (board_rows, sign_flips, data_gaps). A sign flip needs two non-zero readings
+    of opposite sign. A data-gap name is left off the board and out of the flip audit:
+    an exact zero that is really missing data says nothing about direction.
+    """
+    board_rows, sign_flips, data_gaps = [], [], []
+    for sym, entry in tickers.items():
+        if not entry.get("exact") or entry.get("latest_net") is None:
+            continue
+        actual = entry["latest_net"]
+        derived = round(agg[sym]) if sym in agg else None
+        if entry.get("data_gap"):
+            data_gaps.append({"symbol": sym, **entry["data_gap"]})
+            continue
+        if derived and actual and (derived > 0) != (actual > 0):
+            sign_flips.append({"symbol": sym, "derived": derived, "exact": actual})
+        board_rows.append({
+            "symbol": sym,
+            "net_idr": actual,
+            "derived_net_idr": derived,
+            "run_sessions": entry.get("run_sessions"),
+            "run_direction": entry.get("run_direction"),
+            "sum_3": entry.get("sum_3"),
+            "in_priority": entry.get("in_priority", False),
+            "exact": True,
+        })
+    return board_rows, sign_flips, data_gaps
+
+
+def data_gap_note(data_gaps: list[dict], session: str) -> str:
+    names = ", ".join(g["symbol"] for g in data_gaps)
+    return (f"Data gap: Sectors /foreign-flow/ returned exactly 0 (no foreign buys or "
+            f"sells) for {names} on {session}, though these names normally trade with "
+            f"foreigners. Read as missing data, not as flat or a sign flip, and left off "
+            f"the board.")
 
 
 def cohort_net(payload: dict | None):
@@ -229,32 +323,20 @@ def main() -> int:
     for sym in shortlist:
         flow = c.foreign_flow(sym, start=start, end=session)
         entry = {"symbol": sym, "in_priority": sym in priority}
-        stats = trend_stats((flow or {}).get("data") or [])
+        rows = (flow or {}).get("data") or []
+        stats = trend_stats(rows)
         if stats:
             entry.update(stats)
             entry["exact"] = True
+            gap = detect_data_gap(rows, agg.get(sym))
+            if gap:
+                entry["data_gap"] = gap
         out["tickers"][sym] = entry
 
     # Build the published board from exact measurements only, and audit Stage 1 against
-    # them. A sign flip means the derived board would have pointed the wrong way.
-    board_rows, sign_flips = [], []
-    for sym, entry in out["tickers"].items():
-        if not entry.get("exact") or entry.get("latest_net") is None:
-            continue
-        actual = entry["latest_net"]
-        derived = round(agg[sym]) if sym in agg else None
-        if derived is not None and (derived > 0) != (actual > 0):
-            sign_flips.append({"symbol": sym, "derived": derived, "exact": actual})
-        board_rows.append({
-            "symbol": sym,
-            "net_idr": actual,
-            "derived_net_idr": derived,
-            "run_sessions": entry.get("run_sessions"),
-            "run_direction": entry.get("run_direction"),
-            "sum_3": entry.get("sum_3"),
-            "in_priority": entry.get("in_priority", False),
-            "exact": True,
-        })
+    # them. A sign flip means the derived board would have pointed the wrong way; a data
+    # gap means there was no measurement to point anywhere (see DATA GAPS).
+    board_rows, sign_flips, data_gaps = build_board(out["tickers"], agg)
 
     out["market"]["top_inflow"] = sorted(
         [r for r in board_rows if r["net_idr"] > 0],
@@ -263,10 +345,13 @@ def main() -> int:
         [r for r in board_rows if r["net_idr"] < 0], key=lambda r: r["net_idr"])[:10]
 
     out["sign_flips"] = sign_flips
+    out["data_gaps"] = data_gaps
     out["notes"].append(
         f"Board built from {len(board_rows)} exactly-measured tickers "
         f"({len(out['market']['top_inflow'])} inflow / "
         f"{len(out['market']['top_outflow'])} outflow).")
+    if data_gaps:
+        out["notes"].append(data_gap_note(data_gaps, session))
     if sign_flips:
         out["notes"].append(
             "Stage 1 pointed the wrong way on " +
@@ -301,6 +386,9 @@ def write(out: dict, args, c: SectorsClient) -> int:
     print(f"[flows] wrote {path}")
     print(f"[flows] session={out.get('date')} tier={out['tier']} "
           f"available={out['available']} credits={c.credits} cache_hits={c.cache_hits}")
+    if out.get("data_gaps"):
+        print(f"[flows] DATA GAP: exact 0 on traded names, left off the board: "
+              f"{', '.join(g['symbol'] for g in out['data_gaps'])}")
     if out["errors"]:
         print(f"[flows] {len(out['errors'])} error(s): {out['errors'][:3]}", file=sys.stderr)
     c.report()
