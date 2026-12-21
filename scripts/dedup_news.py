@@ -442,11 +442,14 @@ def fp_key(title: str) -> str:
     return "|".join(sorted(fingerprint(title)))[:200]
 
 
-def commit_store(date: str, retain_days: int) -> int:
+def commit_store(date: str, retain_days: int, delta_path: Path | None = None) -> int:
     """Merge the pending delta. Called only after the publish is verified — writing it
     at cluster time would suppress tomorrow a story that today never actually shipped
-    (which is exactly what happened for twelve days in August 2026)."""
-    delta = load_json(BUILD / f"store-delta-{date}.json")
+    (which is exactly what happened for twelve days in August 2026).
+
+    `delta_path` defaults to this run's build/store-delta-<date>.json. seed_store.py
+    passes a delta selected from a brief that was built and shipped elsewhere."""
+    delta = load_json(delta_path or BUILD / f"store-delta-{date}.json")
     if not delta.get("entries"):
         print(f"[dedup] no store delta for {date} — nothing to commit")
         return 0
