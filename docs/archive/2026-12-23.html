@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Indonesia Market Morning Brief — Wednesday, 23 December 2026</title>
+<!-- Machine-readable run date. The visible date is human-formatted ("Sunday, 16 August
+     2026") and the only ISO date elsewhere on the page belongs to the FLOW BOARD, which
+     is keyed to the trading session and legitimately lags the run date. Both the in-run
+     check in run_brief.sh and the remote watchdog in check_published.py read THIS tag —
+     without it they compare against the radar's date and cry wolf every single day. -->
+<meta name="brief-date" content="2026-12-23">
+<meta name="description" content="Daily ranked morning news brief for the Jakarta Stock Exchange (IHSG/JCI): top Indonesia market stories, corporate/emiten news, Bank Indonesia, and global markets.">
+<style>
+  :root{
+    --bg:#0d1117; --panel:#161b22; --panel-2:#1c2129; --border:#2a313c;
+    --text:#e6edf3; --muted:#9aa4b2; --faint:#6b7481;
+    --accent:#f2a900;        /* amber brand */
+    --accent-2:#4ea1ff;      /* link/interactive blue */
+    --danger:#f2545b; --ok:#3fb950;
+    --radius:12px; --maxw:1080px;
+    --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  }
+  @media (prefers-color-scheme: light){
+    :root{
+      --bg:#f5f6f8; --panel:#ffffff; --panel-2:#f0f2f5; --border:#e2e6eb;
+      --text:#12161c; --muted:#59616d; --faint:#8a929d;
+      --accent:#b8790a; --accent-2:#1565d8;
+    }
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{background:var(--bg);color:var(--text);font-family:var(--sans);line-height:1.5;
+    -webkit-font-smoothing:antialiased;font-size:15px}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 20px}
+
+  /* Top bar */
+  header.topbar{position:sticky;top:0;z-index:20;background:rgba(13,17,23,.86);
+    backdrop-filter:saturate(140%) blur(8px);border-bottom:1px solid var(--border)}
+  @media (prefers-color-scheme: light){header.topbar{background:rgba(245,246,248,.9)}}
+  .topbar .wrap{display:flex;align-items:center;gap:14px;height:56px}
+  .brand{display:flex;align-items:center;gap:9px;font-weight:700;letter-spacing:.2px}
+  .brand .dot{width:11px;height:11px;border-radius:50%;background:var(--accent);
+    box-shadow:0 0 0 3px rgba(242,169,0,.18)}
+  .brand small{font-weight:500;color:var(--muted)}
+  .nav{margin-left:auto;display:flex;gap:6px}
+  .nav a{padding:7px 12px;border-radius:8px;color:var(--muted);font-size:13.5px;font-weight:600}
+  .nav a:hover{background:var(--panel-2);color:var(--text)}
+
+  /* Masthead */
+  .masthead{padding:30px 0 8px}
+  .masthead h1{margin:0;font-size:27px;letter-spacing:-.4px;font-weight:800}
+  .masthead .sub{color:var(--muted);margin-top:6px;font-size:14px}
+  .meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+  .chip{font-size:12px;padding:4px 10px;border:1px solid var(--border);border-radius:999px;
+    color:var(--muted);background:var(--panel);display:inline-flex;align-items:center;gap:6px}
+  .chip .s-ok{color:var(--ok)} .chip .s-failed{color:var(--danger)}
+  .chip.dim{opacity:.75}
+
+  /* Sections */
+  main{padding:22px 0 8px}
+  section.block{margin:26px 0}
+  .block > h2{display:flex;align-items:center;gap:10px;margin:0 0 14px;font-size:13px;
+    text-transform:uppercase;letter-spacing:1.4px;color:var(--accent);font-weight:800}
+  .block > h2::after{content:"";flex:1;height:1px;background:var(--border)}
+  .block > h2 .count{color:var(--faint);font-weight:700;letter-spacing:.5px}
+
+  /* Story list */
+  .stories{display:flex;flex-direction:column;gap:1px;background:var(--border);
+    border:1px solid var(--border);border-radius:var(--radius);overflow:hidden}
+  .story{display:flex;gap:14px;padding:14px 16px;background:var(--panel);transition:background .12s}
+  .story:hover{background:var(--panel-2)}
+  .rank{flex:0 0 auto;width:26px;height:26px;border-radius:7px;background:var(--panel-2);
+    border:1px solid var(--border);color:var(--accent);font-weight:800;font-size:13px;
+    display:flex;align-items:center;justify-content:center;margin-top:1px}
+  .story .body{min-width:0;flex:1}
+  .story .hl{font-weight:650;font-size:15.5px;line-height:1.35}
+  .story .hl a:hover{color:var(--accent-2);text-decoration:underline}
+  .story .sum{color:var(--muted);font-size:13.5px;margin-top:3px}
+  .story .foot{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:8px;font-size:12px;color:var(--faint)}
+  .story .outlet{color:var(--text);font-weight:650}
+  .tag{font-size:11px;padding:2px 7px;border-radius:6px;background:var(--panel-2);
+    border:1px solid var(--border);color:var(--muted);text-transform:lowercase}
+  /* Dedup chips. Accent = a signal that lifted the story's rank; faint = one that
+     lowered it. Same geometry as .tag so the meta line stays visually even. */
+  .xo{font-size:11px;padding:2px 7px;border-radius:6px;background:var(--panel-2);
+    border:1px solid var(--border);color:var(--accent);font-weight:650}
+  .pop{font-size:11px;padding:2px 7px;border-radius:6px;background:var(--panel-2);
+    border:1px solid var(--border);color:var(--accent)}
+  .rep{font-size:11px;padding:2px 7px;border-radius:6px;background:var(--panel-2);
+    border:1px solid var(--border);color:var(--faint)}
+  .empty{padding:16px;background:var(--panel);border:1px dashed var(--border);border-radius:var(--radius);
+    color:var(--faint);font-size:13.5px}
+
+  /* Two-column on wide screens for the lower sections */
+  .cols{display:grid;grid-template-columns:1fr;gap:26px}
+  @media (min-width:820px){.cols{grid-template-columns:1fr 1fr}}
+
+  /* Where to Look Today — bucket cards */
+  .buckets{display:grid;grid-template-columns:1fr;gap:14px}
+  @media (min-width:820px){.buckets{grid-template-columns:1fr 1fr}}
+  .bucket{background:var(--panel);border:1px solid var(--border);border-radius:var(--radius);padding:14px 16px}
+  .bucket .bk-title{font-weight:750;font-size:14.5px;display:flex;align-items:center;gap:8px}
+  .bucket .bk-title .n{font-size:11px;color:var(--faint);font-weight:700}
+  .bucket .bk-desc{color:var(--muted);font-size:12.5px;margin-top:3px}
+  .bk-rows{margin-top:10px;display:flex;flex-direction:column;gap:1px;background:var(--border);
+    border:1px solid var(--border);border-radius:9px;overflow:hidden}
+  .bk-row{display:flex;align-items:baseline;gap:10px;padding:8px 10px;background:var(--panel-2);font-size:13px}
+  .bk-row .tk{font-weight:800;letter-spacing:.4px;min-width:54px}
+  .bk-row .val{font-variant-numeric:tabular-nums;font-weight:700;min-width:80px;text-align:right}
+  .val.pos{color:var(--ok)} .val.neg{color:var(--danger)}
+  .bk-row .why{color:var(--muted);font-size:12px;min-width:0}
+  .bk-empty{margin-top:10px;color:var(--faint);font-size:12.5px;padding:8px 10px;
+    border:1px dashed var(--border);border-radius:9px}
+
+  /* Net foreign flow board */
+  .flowgrid{display:grid;grid-template-columns:1fr;gap:14px}
+  @media (min-width:820px){.flowgrid{grid-template-columns:1fr 1fr}}
+  .flowcol{background:var(--panel);border:1px solid var(--border);border-radius:var(--radius);overflow:hidden}
+  .flowcol .fh{padding:10px 14px;font-size:12px;font-weight:800;text-transform:uppercase;
+    letter-spacing:1px;border-bottom:1px solid var(--border)}
+  .flowcol .fh.in{color:var(--ok)} .flowcol .fh.out{color:var(--danger)}
+  table.flow{width:100%;border-collapse:collapse;font-size:13px}
+  table.flow td{padding:7px 14px;border-top:1px solid var(--border);vertical-align:baseline}
+  table.flow tr:first-child td{border-top:none}
+  table.flow .tk{font-weight:800;letter-spacing:.4px;width:64px}
+  table.flow .num{text-align:right;font-variant-numeric:tabular-nums;font-weight:700;width:92px}
+  table.flow .meta{color:var(--faint);font-size:11.5px}
+  .method{margin-top:12px;color:var(--faint);font-size:12px;line-height:1.55;
+    border-left:2px solid var(--border);padding-left:10px}
+  .warn{margin-top:10px;padding:9px 12px;border:1px solid var(--border);
+    border-left:3px solid var(--accent);border-radius:8px;background:var(--panel);
+    color:var(--muted);font-size:12.5px}
+
+  footer{border-top:1px solid var(--border);margin-top:34px;padding:22px 0 44px;color:var(--faint);font-size:12.5px}
+  footer .disc{max-width:760px}
+  footer a{color:var(--accent-2)}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="../index.html"><span class="dot"></span>IDX Morning Brief <small>· Jakarta markets</small></a>
+    <nav class="nav">
+      <a href="../index.html">Today</a>
+      <a href="../archive.html">Archive</a>
+    </nav>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="masthead">
+    <h1>Indonesia Market Morning Brief</h1>
+    <div class="sub">Wednesday, 23 December 2026 · generated 07:48 WIB</div>
+    <div class="meta"><span class="chip"><span class="s-ok">&#9679;</span> Kontan</span><span class="chip dim"><span class="s-failed">&#10005;</span> Kontan RSS</span><span class="chip"><span class="s-ok">&#9679;</span> CNBC Indonesia</span><span class="chip"><span class="s-ok">&#9679;</span> Emitennews</span><span class="chip"><span class="s-ok">&#9679;</span> Bloomberg Technoz</span><span class="chip"><span class="s-ok">&#9679;</span> Bank Indonesia</span></div>
+    <div class="meta">258 headlines merged into 210 stories; 48 duplicates collapsed.</div>
+  </div>
+
+  <main>
+    <section class="block">
+      <h2>Where to Look Today <span class="count">14</span></h2>
+      <div class="buckets"><div class="bucket"><div class="bk-title">Flow confirms the news<span class="n">6 of 8</span></div><div class="bk-desc">In the news and foreign money moving in the same direction.</div><div class="bk-rows"><div class="bk-row"><span class="tk">BBCA</span><span class="val pos">+97.7bn</span><span class="why">1 story · foreign +97.7bn</span></div><div class="bk-row"><span class="tk">BMRI</span><span class="val pos">+29.8bn</span><span class="why">10 stories · foreign +29.8bn</span></div><div class="bk-row"><span class="tk">TLKM</span><span class="val pos">+9.0bn</span><span class="why">5 stories · foreign +9.0bn</span></div><div class="bk-row"><span class="tk">DEWA</span><span class="val pos">+6.1bn</span><span class="why">1 story · foreign +6.1bn</span></div><div class="bk-row"><span class="tk">AADI</span><span class="val pos">+4.9bn</span><span class="why">4 stories · foreign +4.9bn</span></div><div class="bk-row"><span class="tk">PACK</span><span class="val pos">+2.3bn</span><span class="why">6 stories · foreign +2.3bn</span></div></div></div><div class="bucket"><div class="bk-title">Flow contradicts the news<span class="n">6 of 9</span></div><div class="bk-desc">In the news but foreigners net sellers — possible sell-the-news fade.</div><div class="bk-rows"><div class="bk-row"><span class="tk">BBRI</span><span class="val neg">-82.8bn</span><span class="why">6 stories but foreign -82.8bn</span></div><div class="bk-row"><span class="tk">TPIA</span><span class="val neg">-6.0bn</span><span class="why">3 stories but foreign -6.0bn</span></div><div class="bk-row"><span class="tk">PTBA</span><span class="val neg">-4.3bn</span><span class="why">5 stories but foreign -4.3bn · 3 sessions out</span></div><div class="bk-row"><span class="tk">UNVR</span><span class="val neg">-2.6bn</span><span class="why">2 stories but foreign -2.6bn · 6 sessions out</span></div><div class="bk-row"><span class="tk">ECII</span><span class="val neg">-82m</span><span class="why">2 stories but foreign -82m</span></div><div class="bk-row"><span class="tk">LPIN</span><span class="val neg">-13m</span><span class="why">3 stories but foreign -13m</span></div></div></div><div class="bucket"><div class="bk-title">Crowded but being distributed</div><div class="bk-desc">Loud on Telegram while foreign/institutional money exits.</div><div class="bk-rows"><div class="bk-row"><span class="tk">BBRI</span><span class="val neg">-82.8bn</span><span class="why">chatter #4 · foreign -82.8bn · inst -47.5bn · retail +12.0bn</span></div><div class="bk-row"><span class="tk">TPIA</span><span class="val neg">-6.0bn</span><span class="why">chatter #11 · foreign -6.0bn</span></div></div></div><div class="bucket"><div class="bk-title">Quiet accumulation</div><div class="bk-desc">Sustained foreign buying with little or no chatter — contrarian watchlist.</div><div class="bk-empty">Nothing in this bucket today.</div></div></div>
+    </section>
+
+    <section class="block">
+      <h2>Net Foreign Flow <span class="count">2026-12-22</span></h2>
+      <div class="flowgrid"><div class="flowcol"><div class="fh in">Top net foreign inflow</div><table class="flow"><tr><td class="tk">BBCA</td><td class="num pos">+97.7bn</td><td class="meta">2 sessions in · in the news</td></tr><tr><td class="tk">BMRI</td><td class="num pos">+29.8bn</td><td class="meta">2 sessions in · in the news</td></tr><tr><td class="tk">TLKM</td><td class="num pos">+9.0bn</td><td class="meta">2 sessions in · in the news</td></tr><tr><td class="tk">DEWA</td><td class="num pos">+6.1bn</td><td class="meta">1 session in · in the news</td></tr><tr><td class="tk">AADI</td><td class="num pos">+4.9bn</td><td class="meta">1 session in · in the news</td></tr><tr><td class="tk">PACK</td><td class="num pos">+2.3bn</td><td class="meta">1 session in · in the news</td></tr><tr><td class="tk">SRTG</td><td class="num pos">+1.2bn</td><td class="meta">1 session in · in the news</td></tr><tr><td class="tk">GDST</td><td class="num pos">+18m</td><td class="meta">2 sessions in · in the news</td></tr></table></div><div class="flowcol"><div class="fh out">Top net foreign outflow</div><table class="flow"><tr><td class="tk">BBRI</td><td class="num neg">-82.8bn</td><td class="meta">2 sessions out · in the news</td></tr><tr><td class="tk">TPIA</td><td class="num neg">-6.0bn</td><td class="meta">2 sessions out · in the news</td></tr><tr><td class="tk">PTBA</td><td class="num neg">-4.3bn</td><td class="meta">3 sessions out · in the news</td></tr><tr><td class="tk">UNVR</td><td class="num neg">-2.6bn</td><td class="meta">6 sessions out · in the news</td></tr><tr><td class="tk">ECII</td><td class="num neg">-82m</td><td class="meta">2 sessions out · in the news</td></tr><tr><td class="tk">LPIN</td><td class="num neg">-13m</td><td class="meta">2 sessions out · in the news</td></tr><tr><td class="tk">AMAR</td><td class="num neg">-9m</td><td class="meta">3 sessions out · in the news</td></tr><tr><td class="tk">IPCM</td><td class="num neg">-509,000</td><td class="meta">6 sessions out · in the news</td></tr><tr><td class="tk">KAQI</td><td class="num neg">-192,000</td><td class="meta">1 session out · in the news</td></tr></table></div></div><div class="method">Candidates derived from the top 8 foreign brokers by |net| for 2026-12-22 (up to 90 names each), then measured exactly via /foreign-flow/. Only exactly-measured tickers appear on the board.<br>Board built from 17 exactly-measured tickers (8 inflow / 9 outflow).<br>Stage 1 pointed the wrong way on AADI, PACK, LPIN, ECII - derived ranking is a candidate generator, never a measurement.<br>Unverified candidates (derived only, not measured): BREN, BRPT, GOTO, TINS, INKP, BRIS, BUMI, ESSA.</div>
+    </section>
+
+    <section class="block">
+      <h2>Top News <span class="count">10</span></h2>
+      <div class="stories"><article class="story"><div class="rank">1</div><div class="body"><div class="hl"><a href="https://nasional.kontan.co.id/news/bank-indonesia-siap-borong-sbn-pada-2027-ini-skema-pembeliannya?source=home_popular" target="_blank" rel="noopener">Finance Ministry and BI agree 2027 government bond purchase and debt-switch scheme</a></div><div class="sum">The Finance Ministry and Bank Indonesia agreed on how government bonds (SBN) will be issued and bought in 2027, at market prices and including bilateral debt switches.</div><div class="foot"><span class="outlet">Kontan</span> <span aria-hidden="true">·</span> <span class="xo">3 outlets</span> <span aria-hidden="true">·</span> <span class="pop">#9 most-read</span><span class="tag">bank-indonesia</span><span class="tag">sbn</span><span class="tag">popular</span></div></div></article><article class="story"><div class="rank">2</div><div class="body"><div class="hl"><a href="https://www.bloombergtechnoz.com/detail-news/131407/saham-batu-bara-cpo-tertekan-usai-pungutan-ekspor-dsi-beredar" target="_blank" rel="noopener">DSI sets 0.5% export levy from January 2027; coal and CPO stocks weaken</a></div><div class="sum">Danantara Sumberdaya Indonesia set fees of Rp2.5mn per contract upload plus 0.5% of export value on its single-door mechanism from 1 January 2027; Kadin asked the government to review them.</div><div class="foot"><span class="outlet">Bloomberg Technoz</span> <span aria-hidden="true">·</span> 14:49 <span aria-hidden="true">·</span> <span class="xo">3 outlets</span> <span aria-hidden="true">·</span> <span class="pop">#1 most-read</span><span class="tag">popular</span><span class="tag">commodities</span><span class="tag">ptba</span></div></div></article><article class="story"><div class="rank">3</div><div class="body"><div class="hl"><a href="https://www.bloombergtechnoz.com/detail-news/131416/saham-sbn-banyak-dilepas-rupiah-lemas" target="_blank" rel="noopener">Rupiah hits record low as stocks and government bonds sell off</a></div><div class="sum">The rupiah touched an all-time intraday low of Rp18,445/US$ and closed at Rp18,438, while the one-year government bond yield rose 11bp.</div><div class="foot"><span class="outlet">Bloomberg Technoz</span> <span aria-hidden="true">·</span> 15:57 <span aria-hidden="true">·</span> <span class="xo">2 outlets</span><span class="tag">rupiah</span><span class="tag">bank-indonesia</span><span class="tag">bonds</span></div></div></article><article class="story"><div class="rank">4</div><div class="body"><div class="hl"><a href="https://www.cnbcindonesia.com/market/20261222160336-17-796410/ihsg-ditutup-melemah-010-ke-level-518645" target="_blank" rel="noopener">IHSG closes 0.10% lower at 5,186</a></div><div class="sum">The Jakarta Composite Index slipped 0.10% to 5,186.45 on 22 December.</div><div class="foot"><span class="outlet">CNBC Indonesia</span> <span aria-hidden="true">·</span> 16:05 <span aria-hidden="true">·</span> <span class="xo">3 outlets</span> <span aria-hidden="true">·</span> <span class="pop">#13 most-read</span><span class="tag">market</span><span class="tag">ihsg</span><span class="tag">popular</span></div></div></article><article class="story"><div class="rank">5</div><div class="body"><div class="hl"><a href="https://www.bloombergtechnoz.com/detail-news/131448/prabowo-ancam-himbara-yang-hanya-beri-kredit-ke-orang-kaya" target="_blank" rel="noopener">Prabowo warns state-bank directors against lending mainly to the wealthy</a></div><div class="sum">President Prabowo told Himbara state-bank directors to serve the wider public rather than the wealthy, with Bloomberg Technoz reporting a threat of dismissal.</div><div class="foot"><span class="outlet">Bloomberg Technoz</span> <span aria-hidden="true">·</span> 20:35 <span aria-hidden="true">·</span> <span class="xo">2 outlets</span><span class="tag">policy</span><span class="tag">bbri</span><span class="tag">bmri</span></div></div></article><article class="story"><div class="rank">6</div><div class="body"><div class="hl"><a href="https://www.cnbcindonesia.com/market/20261223064259-17-796559/asing-lepas-saham-saham-blue-chip-kala-ihsg-lemah-ini-daftarnya" target="_blank" rel="noopener">Foreign investors net sell Rp491bn, led by BREN and BBRI</a></div><div class="sum">Foreigners were net sellers of Rp490.88bn on 22 December, with the largest selling in BREN and BBRI.</div><div class="foot"><span class="outlet">CNBC Indonesia</span> <span aria-hidden="true">·</span> 07:10 <span aria-hidden="true">·</span> <span class="xo">2 outlets</span> <span aria-hidden="true">·</span> <span class="pop">#12 most-read</span><span class="tag">flows</span><span class="tag">bbri</span><span class="tag">bren</span><span class="tag">popular</span></div></div></article><article class="story"><div class="rank">7</div><div class="body"><div class="hl"><a href="https://investasi.kontan.co.id/news/abadi-nusantara-pack-bakal-gelar-rights-issue-cermati-prospek-serta-risikonya" target="_blank" rel="noopener">PACK plans up to Rp8.17 trillion rights issue to fund nickel mining acquisition</a></div><div class="sum">PACK plans to issue up to 54.52bn new shares at Rp150 each, about 61.46% of post-issue capital, to fund an acquisition and repay debt.</div><div class="foot"><span class="outlet">Kontan</span> <span aria-hidden="true">·</span> 16:59 <span aria-hidden="true">·</span> <span class="xo">4 outlets</span> <span aria-hidden="true">·</span> <span class="pop">#18 most-read</span><span class="tag">pack</span><span class="tag">rights-issue</span><span class="tag">popular</span></div></div></article><article class="story"><div class="rank">8</div><div class="body"><div class="hl"><a href="https://www.cnbcindonesia.com/market/20261221225830-17-796166/dicoret-dari-indeks-ftse-russell-begini-nasib-14-saham-ri" target="_blank" rel="noopener">FTSE Russell and S&amp;P DJI remove 14 Indonesian stocks over share concentration</a></div><div class="sum">The index providers removed 14 Indonesian stocks effective 21 December after they failed eligibility criteria including high shareholding concentration.</div><div class="foot"><span class="outlet">CNBC Indonesia</span> <span aria-hidden="true">·</span> 07:17<span class="tag">index</span><span class="tag">flows</span></div></div></article><article class="story"><div class="rank">9</div><div class="body"><div class="hl"><a href="https://www.bloombergtechnoz.com/detail-news/131370/yield-sbn-1-tahun-melejit-ke-7-78-tertinggi-dalam-11-tahun" target="_blank" rel="noopener">One-year government bond yield jumps to 7.78%, highest in 11 years</a></div><div class="sum">A bond-market sell-off pushed the one-year SBN yield to 7.78%, its highest in 11 years.</div><div class="foot"><span class="outlet">Bloomberg Technoz</span> <span aria-hidden="true">·</span> 13:43<span class="tag">bonds</span><span class="tag">rates</span></div></div></article><article class="story"><div class="rank">10</div><div class="body"><div class="hl"><a href="https://keuangan.kontan.co.id/news/biaya-dana-dan-pencadangan-menekan-efisiensi-bank-ini-yang-paling-terpukul" target="_blank" rel="noopener">Funding costs and provisions squeeze bank efficiency; CIMB Niaga hit hardest</a></div><div class="sum">Higher funding costs and provisions pressured most of the six largest banks in 2026; CIMB Niaga&#x27;s January-November net profit fell to Rp4.31tn from Rp6.15tn.</div><div class="foot"><span class="outlet">Kontan</span> <span aria-hidden="true">·</span> 17:48 <span aria-hidden="true">·</span> <span class="xo">2 outlets</span><span class="tag">banks</span><span class="tag">bnga</span></div></div></article></div>
+    </section>
+
+    <div class="cols">
+      <section class="block">
+        <h2>Corporate / Emiten <span class="count">8</span></h2>
+        <div class="stories"><article class="story"><div class="body"><div class="hl"><a href="https://investasi.kontan.co.id/news/divestasi-entitas-usaha-lagi-begini-prospek-telkom-tlkm" target="_blank" rel="noopener">Telkomsigma completes Rp304.9bn sale of 70% Collega stake</a></div><div class="sum">Telkom&#x27;s unit sold its entire 70% stake in Collega Inti Pratama to Vela Software&#x27;s Indonesian entity.</div><div class="foot"><span class="outlet">Kontan</span> <span aria-hidden="true">·</span> 16:23 <span aria-hidden="true">·</span> <span class="xo">4 outlets</span><span class="tag">tlkm</span></div></div></article><article class="story"><div class="body"><div class="hl"><a href="https://investasi.kontan.co.id/news/laba-bank-mandiri-bmri-tumbuh-1583-hingga-november-2026-ini-prospek-tahun-depan" target="_blank" rel="noopener">Bank Mandiri bank-only net profit up 15.83% to Rp51.14tn through November</a></div><div class="sum">BMRI reported January-November 2026 bank-only net profit of Rp51.14tn, up 15.83% year on year.</div><div class="foot"><span class="outlet">Kontan</span> <span aria-hidden="true">·</span> 15:22<span class="tag">bmri</span></div></div></article><article class="story"><div class="body"><div class="hl"><a href="https://investasi.kontan.co.id/news/jual-bisnis-makanan-ke-mccormick-unilever-unvr-gelar-rupslb-januari-2027" target="_blank" rel="noopener">Unilever Indonesia to seek approval to sell food business to McCormick unit</a></div><div class="sum">UNVR will ask shareholders on 29 January 2027 to approve the sale of its food business to McCormick Foods Indonesia.</div><div class="foot"><span class="outlet">Kontan</span> <span aria-hidden="true">·</span> 19:15<span class="tag">unvr</span></div></div></article><article class="story"><div class="body"><div class="hl"><a href="https://investasi.kontan.co.id/news/jasa-marga-jsmr-gabung-anak-usaha-nilai-transaksi-rp-417-triliun" target="_blank" rel="noopener">Jasa Marga merges two subsidiaries into Jasamarga Transjawa Tol</a></div><div class="sum">JSMR folded two units into Jasamarga Transjawa Tol in a transaction of about Rp4.17tn.</div><div class="foot"><span class="outlet">Kontan</span> <span aria-hidden="true">·</span> 15:49 <span aria-hidden="true">·</span> <span class="xo">2 outlets</span><span class="tag">jsmr</span></div></div></article><article class="story"><div class="body"><div class="hl"><a href="https://emitennews.com/news/wika-gagal-bayar-kupon-pefindo-pangkas-peringkat-ke-idd" target="_blank" rel="noopener">PEFINDO cuts WIKA bond to idD after delayed coupon</a></div><div class="sum">PEFINDO downgraded a WIKA bond to idD after the coupon due 18 December was delayed.</div><div class="foot"><span class="outlet">Emitennews</span> <span aria-hidden="true">·</span> 08:18<span class="tag">wika</span></div></div></article><article class="story"><div class="body"><div class="hl"><a href="https://emitennews.com/news/adcp-gagal-bayar-rp157-miliar-cgif-jadi-penjamin" target="_blank" rel="noopener">Adhi Commuter Properti fails to repay Rp15.7bn bond principal</a></div><div class="sum">ADCP missed principal on a bond due 8 December, with CGIF acting as guarantor.</div><div class="foot"><span class="outlet">Emitennews</span> <span aria-hidden="true">·</span> 09:40<span class="tag">adcp</span><span class="tag">adhi</span></div></div></article><article class="story"><div class="body"><div class="hl"><a href="https://keuangan.kontan.co.id/news/bank-ina-perdana-kantongi-dana-rp-750-miliar-lewat-private-placement" target="_blank" rel="noopener">Bank Ina raises Rp750bn through private placement</a></div><div class="sum">BINA issued 217.4mn new shares at Rp3,450 each to strengthen core capital.</div><div class="foot"><span class="outlet">Kontan</span> <span aria-hidden="true">·</span> 20:30<span class="tag">bina</span></div></div></article><article class="story"><div class="body"><div class="hl"><a href="https://www.cnbcindonesia.com/market/20261223060714-17-796553/bei-sanksi-dan-denda-3-sekuritas-ini-kasusnya" target="_blank" rel="noopener">IDX sanctions and fines three brokerages</a></div><div class="sum">The exchange sanctioned three securities firms, including fines totalling Rp1.225bn, over internal control failures.</div><div class="foot"><span class="outlet">CNBC Indonesia</span> <span aria-hidden="true">·</span> 06:20<span class="tag">regulator</span></div></div></article></div>
+      </section>
+      <section class="block">
+        <h2>Bank Indonesia Watch <span class="count">6</span></h2>
+        <div class="stories"><article class="story"><div class="body"><div class="hl"><a href="https://www.bi.go.id/en/publikasi/ruang-media/news-release/Pages/sp_2827526.aspx" target="_blank" rel="noopener">R&amp;I affirms Indonesia&#x27;s rating at BBB+ with stable outlook</a></div><div class="sum">R&amp;I kept Indonesia&#x27;s sovereign rating at BBB+ with a stable outlook.</div><div class="foot">21 December 2026</div></div></article><article class="story"><div class="body"><div class="hl"><a href="https://www.bi.go.id/en/publikasi/ruang-media/news-release/Pages/sp_2827426.aspx" target="_blank" rel="noopener">BI and HKMA announce framework for rupiah–offshore renminbi transactions</a></div><div class="sum">The two authorities held a high-level meeting and announced implementation of a framework promoting bilateral rupiah and CNH transactions.</div><div class="foot">21 December 2026</div></div></article><article class="story"><div class="body"><div class="hl"><a href="https://www.bi.go.id/en/publikasi/ruang-media/news-release/Pages/sp_2827126.aspx" target="_blank" rel="noopener">BI-Rate raised 25bp to 6.25%</a></div><div class="sum">Bank Indonesia raised its policy rate by 25bp to 6.25%, citing stability and support for growth.</div><div class="foot">16 December 2026</div></div></article><article class="story"><div class="body"><div class="hl"><a href="https://www.bi.go.id/en/publikasi/ruang-media/news-release/Pages/sp_2827026.aspx" target="_blank" rel="noopener">Indonesia&#x27;s external debt maintained in October 2026</a></div><div class="sum">BI reported external debt for October 2026 as maintained.</div><div class="foot">15 December 2026</div></div></article><article class="story"><div class="body"><div class="hl"><a href="https://www.bi.go.id/en/publikasi/ruang-media/news-release/Pages/sp_2826926.aspx" target="_blank" rel="noopener">Net international investment liability increased in Q3 2026</a></div><div class="sum">Indonesia&#x27;s net international investment liability position rose in Q3 2026.</div><div class="foot">10 December 2026</div></div></article><article class="story"><div class="body"><div class="hl"><a href="https://www.bi.go.id/en/publikasi/ruang-media/news-release/Pages/sp_2826826.aspx" target="_blank" rel="noopener">November retail sales expected to maintain growth</a></div><div class="sum">BI&#x27;s retail sales survey expects growth to be maintained in November 2026.</div><div class="foot">9 December 2026</div></div></article></div>
+      </section>
+    </div>
+
+    <section class="block">
+      <h2>Global Markets <span class="count">5</span></h2>
+      <div class="stories"><article class="story"><div class="body"><div class="hl"><a href="https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html" target="_blank" rel="noopener">S&amp;P 500 and Nasdaq fall as Nvidia leads chip stocks lower</a></div><div class="sum">The S&amp;P 500 fell 0.4% and the Nasdaq 1.1% after S&amp;P cut Nvidia&#x27;s credit rating and Congress passed a chip export bill that China criticised.</div><div class="foot"><span class="outlet">Yahoo Finance</span><span class="tag">equities</span><span class="tag">china</span></div></div></article><article class="story"><div class="body"><div class="hl"><a href="https://ic.com/blog/europe-fundamental-forecast-22-december-2026-ic" target="_blank" rel="noopener">Dollar index holds near 21-month high</a></div><div class="sum">The DXY traded around 106.18 in Asian hours on 22 December, holding near a 21-month high.</div><div class="foot"><span class="outlet">IC Markets</span><span class="tag">dxy</span></div></div></article><article class="story"><div class="body"><div class="hl"><a href="https://finance.yahoo.com/economy/policy/article/feds-bowman-says-any-energy-pullback-ai-slowdown-could-shift-rate-path-next-year-154946420.html" target="_blank" rel="noopener">Fed&#x27;s Bowman says energy pullback or AI slowdown could shift rate path</a></div><div class="sum">Governor Bowman said inflation is running hotter than expected, but lower energy prices or weaker AI investment could change the 2027 rate outlook (remarks of 16 December).</div><div class="foot"><span class="outlet">Yahoo Finance</span><span class="tag">fed</span></div></div></article><article class="story"><div class="body"><div class="hl"><a href="https://wearesavers.com/world/us/2026/12/22/treasury-yields-steady-10-year-above-5-percent" target="_blank" rel="noopener">Treasury yields hold steady with 10-year just above 5%</a></div><div class="sum">The US 10-year yield stayed just above 5% ahead of expected further Fed rate hikes and inflation data.</div><div class="foot"><span class="outlet">WeAreSavers</span><span class="tag">ust</span></div></div></article><article class="story"><div class="body"><div class="hl"><a href="https://internasional.kontan.co.id/news/donald-trump-tetapkan-tarif-impor-batubara-antrasit-100-berlaku-januari-2027?source=home_popular" target="_blank" rel="noopener">Trump sets 100% import tariff on anthracite coal from January 2027</a></div><div class="sum">The US announced a 100% tariff on imported anthracite coal effective January 2027.</div><div class="foot"><span class="outlet">Kontan</span> <span aria-hidden="true">·</span> <span class="pop">#5 most-read</span><span class="tag">tariffs</span><span class="tag">coal</span></div></div></article></div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="disc">Compiled from public sources for internal research use; not investment advice. Ranking is a transparent heuristic (most-read rails + cross-outlet coverage + Bank Indonesia priority), not view counts. Headlines link to the original publishers.</div>
+    <div style="margin-top:10px">IDX Morning Brief · Wednesday, 23 December 2026 · <a href="../archive.html">browse the archive</a></div>
+  </footer>
+</div>
+</body>
+</html>
