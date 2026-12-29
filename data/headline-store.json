@@ -1,451 +1,6 @@
 {
   "version": 1,
   "entries": {
-    "2026|concentration|december|effective|from|ftse|high|indexes|indonesian|remove|russell|shareholding|stocks": {
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
-      "seen_dates": [
-        "2026-12-21"
-      ],
-      "title": "FTSE Russell and S&P DJI Remove Indonesian High Shareholding Concentration Stocks from Indexes Effective December 21, 2026",
-      "url": "https://www.cnbcindonesia.com/market/20261220222040-17-795798/ftse-russell-dan-sp-dji-depak-saham-hsc-ri-berlaku-mulai-hari-ini",
-      "outlets": [
-        "Bloomberg Technoz",
-        "CNBC Indonesia",
-        "Kompas"
-      ],
-      "tickers": [
-        "BRIS",
-        "CLEO",
-        "IMAS",
-        "MAPI",
-        "MAYA",
-        "MLBI",
-        "MTEL",
-        "SAME",
-        "SSMS",
-        "STAA",
-        "TBIG",
-        "TKIM",
-        "TMAS",
-        "TSPC"
-      ]
-    },
-    "hilang|mulai|terstruktur|waran": {
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
-      "seen_dates": [
-        "2026-12-21"
-      ],
-      "title": "Mulai Hari Ini 41 Waran Terstruktur Hilang dari Bursa",
-      "url": "https://www.cnbcindonesia.com/market/20261221070702-17-795825/mulai-hari-ini-41-waran-terstruktur-hilang-dari-bursa",
-      "outlets": [
-        "CNBC Indonesia"
-      ],
-      "tickers": []
-    },
-    "ihsg|libur|nasib|natal|pekan|pendek|ramalan": {
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
-      "seen_dates": [
-        "2026-12-21"
-      ],
-      "title": "Simak Ramalan Nasib IHSG di Pekan Pendek Libur Natal",
-      "url": "https://www.bloombergtechnoz.com/detail-news/131193/simak-ramalan-nasib-ihsg-di-pekan-pendek-libur-natal",
-      "outlets": [
-        "Bloomberg Technoz",
-        "Kontan"
-      ],
-      "tickers": []
-    },
-    "2026|akhir|menguat|pekan|proyeksi|senin": {
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
-      "seen_dates": [
-        "2026-12-21"
-      ],
-      "title": "Rupiah Menguat ke Rp 18.413 di Akhir Pekan, Ini Proyeksi untuk Senin (21/12/2026)",
-      "url": "https://investasi.kontan.co.id/news/rupiah-menguat-ke-rp-18413-di-akhir-pekan-ini-proyeksi-untuk-senin-21122026",
-      "outlets": [
-        "Kontan"
-      ],
-      "tickers": []
-    },
-    "asing|dana|kabur|lepas|selama|sepekan|triliun": {
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
-      "seen_dates": [
-        "2026-12-21"
-      ],
-      "title": "Dana Asing Kabur Rp3,9 Triliun Selama Sepekan, Lepas 10 Saham Ini",
-      "url": "https://www.cnbcindonesia.com/market/20261221062840-17-795808/dana-asing-kabur-rp39-triliun-selama-sepekan-lepas-10-saham-ini",
-      "outlets": [
-        "CNBC Indonesia"
-      ],
-      "tickers": []
-    },
-    "asia|bunga|inflasi|kenaikan|menguat|potensi|suku|waspadai": {
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
-      "seen_dates": [
-        "2026-12-21"
-      ],
-      "title": "Bursa Asia Menguat, Waspadai Inflasi AS dan Potensi Kenaikan Suku Bunga The Fed",
-      "url": "https://investasi.kontan.co.id/news/bursa-asia-menguat-waspadai-inflasi-as-dan-potensi-kenaikan-suku-bunga-the-fed",
-      "outlets": [
-        "Kontan"
-      ],
-      "tickers": []
-    },
-    "pekan|pendek|perdagangan|prospek": {
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
-      "seen_dates": [
-        "2026-12-21"
-      ],
-      "title": "Prospek Rupiah di Pekan Perdagangan yang Pendek",
-      "url": "https://www.bloombergtechnoz.com/detail-news/131222/prospek-rupiah-di-pekan-perdagangan-yang-pendek",
-      "outlets": [
-        "Bloomberg Technoz"
-      ],
-      "tickers": []
-    },
-    "2026|bmri|danareksa|december|monday|recommends|sekuritas|stocks|tlkm|tpia": {
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
-      "seen_dates": [
-        "2026-12-21"
-      ],
-      "title": "BRI Danareksa Sekuritas Recommends TLKM, BMRI, and TPIA Stocks for Monday, December 21, 2026",
-      "url": "https://investor.id/market/466616/peluang-cuan-senin-21-desember-2026-dari-saham-tlkm-bmri-dan-tpia",
-      "outlets": [
-        "Investor Daily",
-        "Kontan"
-      ],
-      "tickers": [
-        "BBRI",
-        "BMRI",
-        "COIN",
-        "TLKM",
-        "TPIA"
-      ]
-    },
-    "china|data|ekonomi|kalender|perhatian": {
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
-      "seen_dates": [
-        "2026-12-21"
-      ],
-      "title": "Kalender Ekonomi: PCE AS, BoJ, dan Data China Jadi Perhatian",
-      "url": "https://www.bloombergtechnoz.com/detail-news/131210/kalender-ekonomi-pce-as-boj-dan-data-china-jadi-perhatian",
-      "outlets": [
-        "Bloomberg Technoz"
-      ],
-      "tickers": []
-    },
-    "aturan|china|chip|ekspor|kontrol|senat|setuju|tertuju": {
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
-      "seen_dates": [
-        "2026-12-21"
-      ],
-      "title": "Senat AS Setuju Aturan Kontrol Ekspor Chip AI, Tertuju Pada China",
-      "url": "https://www.bloombergtechnoz.com/detail-news/131204/senat-as-setuju-aturan-kontrol-ekspor-chip-ai-tertuju-pada-china",
-      "outlets": [
-        "Bloomberg Technoz"
-      ],
-      "tickers": []
-    },
-    "2026|bbri|bmri|december|dividend|including|late|reaching|stocks|with|yields": {
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
-      "seen_dates": [
-        "2026-12-21"
-      ],
-      "title": "8 Stocks Go Cum Dividend in Late December 2026, Including BBRI and BMRI, with Yields Reaching 11.4%",
-      "url": "https://investasi.kontan.co.id/news/8-saham-cum-dividen-akhir-desember-2026-ada-bbri-dan-bmri-yield-tembus-114",
-      "outlets": [
-        "Emitennews",
-        "Kompas",
-        "Kontan"
-      ],
-      "tickers": [
-        "AMAR",
-        "BBRI",
-        "BMRI",
-        "GDST",
-        "IPCM",
-        "LPIN",
-        "RDTX",
-        "SRTG"
-      ]
-    },
-    "2026|arci|december|dividend|includes|interim|late|towr|wave": {
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
-      "seen_dates": [
-        "2026-12-21"
-      ],
-      "title": "Interim Dividend Wave in Late December 2026 Includes TOWR and ARCI",
-      "url": "https://www.bloombergtechnoz.com/detail-news/131148/gelombang-dividen-interim-akhir-desember-2026-ada-towr-arci",
-      "outlets": [
-        "Bloomberg Technoz"
-      ],
-      "tickers": [
-        "ARCI",
-        "BAIK",
-        "BLES",
-        "BSBK",
-        "CFIN",
-        "SKRN",
-        "TOWR",
-        "VAST"
-      ]
-    },
-    "ancam|energi|global|iran|konflik|menguat|minyak|pasokan": {
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
-      "seen_dates": [
-        "2026-12-21"
-      ],
-      "title": "Harga Minyak Menguat, Konflik Iran Ancam Pasokan Energi Global",
-      "url": "https://www.bloombergtechnoz.com/detail-news/131214/harga-minyak-menguat-konflik-iran-ancam-pasokan-energi-global",
-      "outlets": [
-        "Bloomberg Technoz"
-      ],
-      "tickers": []
-    },
-    "amerika|investigasi|kasus|lama|menyangkut|otoritas|tegaskan|telkom": {
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
-      "seen_dates": [
-        "2026-12-21"
-      ],
-      "title": "Telkom Tegaskan Investigasi Otoritas Bursa Amerika (SEC) Menyangkut Kasus Lama",
-      "url": "https://investasi.kontan.co.id/news/telkom-tegaskan-investigasi-otoritas-bursa-amerika-sec-menyangkut-kasus-lama",
-      "outlets": [
-        "Kontan"
-      ],
-      "tickers": [
-        "TLKM"
-      ]
-    },
-    "analyst|antm|hike|hrum|inco|mbma|nckl|nickel|picks|prompts|royalty|stock": {
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
-      "seen_dates": [
-        "2026-12-21"
-      ],
-      "title": "Nickel Royalty Hike to 14%-19% Prompts Analyst Stock Picks for ANTM, INCO, NCKL, MBMA, and HRUM",
-      "url": "https://investasi.kontan.co.id/news/royalti-nikel-naik-hingga-19-ini-rekomendasi-saham-pilihan-analis",
-      "outlets": [
-        "Kontan"
-      ],
-      "tickers": [
-        "ANTM",
-        "HRUM",
-        "INCO",
-        "MBMA",
-        "NCKL"
-      ]
-    },
-    "2027|bara|batu|dibatasi|ekspor|margin|rkab|ruang|susut|tambang": {
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
-      "seen_dates": [
-        "2026-12-21"
-      ],
-      "title": "RKAB Batu Bara 2027 Dibatasi, Ruang Ekspor & Margin Tambang Susut",
-      "url": "https://www.bloombergtechnoz.com/detail-news/131149/rkab-batu-bara-2027-dibatasi-ruang-ekspor-margin-tambang-susut",
-      "outlets": [
-        "Bloomberg Technoz"
-      ],
-      "tickers": []
-    },
-    "agreement|amended|ceiling|indonesia|percent|reciprocal|secures|states|tariff|trade|united|with": {
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
-      "seen_dates": [
-        "2026-12-21"
-      ],
-      "title": "Indonesia Secures 18 Percent Tariff Ceiling in Amended Reciprocal Trade Agreement with the United States",
-      "url": "https://money.kompas.com/read/2026/12/19/070001626/dari-ancaman-32-persen-jadi-18-persen-ini-hasil-negosiasi-dagang-ri-as",
-      "outlets": [
-        "Kompas"
-      ],
-      "tickers": []
-    },
-    "acquisition|billion|capital|enters|grahaprima|gtra|injection|investor|japanese|rp340|suzuyo": {
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
-      "seen_dates": [
-        "2026-12-21"
-      ],
-      "title": "Japanese Investor Suzuyo & Co., Ltd Enters Grahaprima (GTRA) via Rp340 Billion Acquisition and Capital Injection",
-      "url": "https://emitennews.com/news/investor-jepang-masuk-saham-gtra-berayun-kencang",
-      "outlets": [
-        "Emitennews"
-      ],
-      "tickers": [
-        "GTRA"
-      ]
-    },
-    "announces|issue|kota|propertindo|rights|rp52|share|trillion": {
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
-      "seen_dates": [
-        "2026-12-21"
-      ],
-      "title": "PT DMS Propertindo Tbk (KOTA) Announces Rp5.12 Trillion Rights Issue at Rp52 per Share",
-      "url": "https://emitennews.com/news/rights-issue-jumba-kota-rp51-triliun-harga-rp52-per-saham-minat",
-      "outlets": [
-        "Emitennews"
-      ],
-      "tickers": [
-        "KOTA"
-      ]
-    },
-    "acset|acst|buys|from|indonusa|liquidity|receivables|subsidiary|support|tractors|trillion|united|untr": {
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
-      "seen_dates": [
-        "2026-12-21"
-      ],
-      "title": "PT United Tractors Tbk (UNTR) Buys Rp1.21 Trillion of Receivables from Subsidiary PT Acset Indonusa Tbk (ACST) to Support Liquidity",
-      "url": "https://investor.id/market/466492/untr-turun-tangan-topang-likuiditas-acset-acst",
-      "outlets": [
-        "Investor Daily"
-      ],
-      "tickers": [
-        "ACST",
-        "UNTR"
-      ]
-    },
-    "abadi|acquisition|coco|interfood|metaside|momogi|murni|nusantara|owner|preference|redesigns|sari|shares|structure|wahana": {
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
-      "seen_dates": [
-        "2026-12-21"
-      ],
-      "title": "PT Wahana Interfood Nusantara Tbk (COCO) Redesigns Acquisition Structure of Momogi Owner PT Sari Murni Abadi via Metaside Preference Shares",
-      "url": "https://investor.id/market/466555/rancang-ulang-akuisisi-momogi",
-      "outlets": [
-        "Investor Daily"
-      ],
-      "tickers": [
-        "COCO"
-      ]
-    },
-    "abadi|acquisition|approve|bukit|hijau|investama|istindo|makmur|million|miner|nickel|nikeltama|nusantara|pack|shareholders": {
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
-      "seen_dates": [
-        "2026-12-21"
-      ],
-      "title": "PT Abadi Nusantara Hijau Investama Tbk (PACK) Shareholders Approve US$79 Million Acquisition of Nickel Miner PT Bukit Makmur Istindo Nikeltama",
-      "url": "https://www.bloombergtechnoz.com/detail-news/131147/lampu-hijau-grup-haji-isam-pack-akuisisi-tambang-nikel-bumanik",
-      "outlets": [
-        "Bloomberg Technoz"
-      ],
-      "tickers": [
-        "PACK"
-      ]
-    },
-    "2026|bumi|debt|probes|resources|september|surge|through": {
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
-      "seen_dates": [
-        "2026-12-21"
-      ],
-      "title": "IDX Probes Debt Surge at PT Bumi Resources Tbk (BUMI) Through September 2026",
-      "url": "https://www.bloombergtechnoz.com/detail-news/131132/bei-telusuri-lonjakan-utang-emiten-grup-bakrie-bumi",
-      "outlets": [
-        "Bloomberg Technoz"
-      ],
-      "tickers": [
-        "BRMS",
-        "BUMI"
-      ]
-    },
-    "float|free|mepet|tenggat|terlebar": {
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
-      "seen_dates": [
-        "2026-12-21"
-      ],
-      "title": "20 Emiten dengan Gap Free Float Terlebar Saat Tenggat Mepet",
-      "url": "https://www.bloombergtechnoz.com/detail-news/131178/20-emiten-dengan-gap-free-float-terlebar-saat-tenggat-mepet",
-      "outlets": [
-        "Bloomberg Technoz"
-      ],
-      "tickers": []
-    },
-    "ajaib|buka|kena|layanan|nasabah|sanksi|sekuritas|suara": {
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
-      "seen_dates": [
-        "2026-12-21"
-      ],
-      "title": "Ajaib Sekuritas Buka Suara Soal Layanan Nasabah Usai Kena Sanksi BEI",
-      "url": "https://www.cnbcindonesia.com/market/20261221055042-17-795802/ajaib-sekuritas-buka-suara-soal-layanan-nasabah-usai-kena-sanksi-bei",
-      "outlets": [
-        "CNBC Indonesia"
-      ],
-      "tickers": []
-    },
-    "bank|incentives|indonesia|injects|liquidity|prepares|pressure|trillion|under": {
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
-      "seen_dates": [
-        "2026-12-21"
-      ],
-      "title": "Rupiah Under Pressure, Bank Indonesia Prepares Incentives and Injects Rp 180 Trillion in Liquidity",
-      "url": "https://money.kompas.com/read/2026/12/20/091900926/rupiah-tertekan-bi-siapkan-insentif-dan-kucurkan-likuiditas-rp-180-t",
-      "outlets": [
-        "Kompas"
-      ],
-      "tickers": []
-    },
-    "ancam|dagang|defisit|korsel|pasukan|tarik|terkait|trump": {
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
-      "seen_dates": [
-        "2026-12-21"
-      ],
-      "title": "Trump Ancam Tarik Pasukan dari Korsel Terkait Defisit Dagang",
-      "url": "https://www.bloombergtechnoz.com/detail-news/131134/trump-ancam-tarik-pasukan-dari-korsel-terkait-defisit-dagang",
-      "outlets": [
-        "Bloomberg Technoz"
-      ],
-      "tickers": []
-    },
-    "2027|china|fiskal|kebijakan|proaktif|terapkan": {
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
-      "seen_dates": [
-        "2026-12-21"
-      ],
-      "title": "China akan Terapkan Kebijakan Fiskal yang Lebih Proaktif 2027",
-      "url": "https://www.bloombergtechnoz.com/detail-news/131191/china-akan-terapkan-kebijakan-fiskal-yang-lebih-proaktif-2027",
-      "outlets": [
-        "Bloomberg Technoz"
-      ],
-      "tickers": []
-    },
-    "boncos|cuan|depan|emas|panen|ramalan|tahun": {
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
-      "seen_dates": [
-        "2026-12-21"
-      ],
-      "title": "Ramalan Harga Emas Tahun Depan, Bisa Boncos atau Panen Cuan?",
-      "url": "https://www.cnbcindonesia.com/market/20261220161251-17-795759/ramalan-harga-emas-tahun-depan-bisa-boncos-atau-panen-cuan",
-      "outlets": [
-        "Bloomberg Technoz",
-        "CNBC Indonesia"
-      ],
-      "tickers": []
-    },
     "buys|intan|perdana|permai|puri|sentul|shares|sukses": {
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-23",
@@ -7749,9 +7304,10 @@
     },
     "berinvestasi|berutang|generasi|sambil": {
       "first_seen": "2026-12-28",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "seen_dates": [
-        "2026-12-28"
+        "2026-12-28",
+        "2026-12-29"
       ],
       "title": "Generasi yang Berinvestasi Sambil Berutang",
       "url": "https://emitennews.com/news/generasi-yang-berinvestasi-sambil-berutang",
@@ -7762,9 +7318,10 @@
     },
     "2026|ilusi|investasi|likuiditas|merah|rapor|ritel": {
       "first_seen": "2026-12-28",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "seen_dates": [
-        "2026-12-28"
+        "2026-12-28",
+        "2026-12-29"
       ],
       "title": "Ilusi Likuiditas dan Rapor Merah Investasi Ritel 2026",
       "url": "https://emitennews.com/news/ilusi-likuiditas-dan-rapor-merah-investasi-ritel-2026",
@@ -7788,9 +7345,10 @@
     },
     "algoritma|gorengan|ketika|mengawasi|mulai": {
       "first_seen": "2026-12-28",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "seen_dates": [
-        "2026-12-28"
+        "2026-12-28",
+        "2026-12-29"
       ],
       "title": "Ketika Algoritma Mulai Mengawasi Saham Gorengan",
       "url": "https://emitennews.com/news/ketika-algoritma-mulai-mengawasi-saham-gorengan",
@@ -8508,9 +8066,10 @@
     },
     "2026|ihsg|pekan|target|terakhir": {
       "first_seen": "2026-12-28",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "seen_dates": [
-        "2026-12-28"
+        "2026-12-28",
+        "2026-12-29"
       ],
       "title": "Target IHSG di Pekan Terakhir 2026",
       "url": "https://www.bloombergtechnoz.com/detail-news/131710/target-ihsg-di-pekan-terakhir-2026",
@@ -8521,9 +8080,10 @@
     },
     "akhir|ekonomi|jelang|kalender|sinyal|tahun|tunggu": {
       "first_seen": "2026-12-28",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "seen_dates": [
-        "2026-12-28"
+        "2026-12-28",
+        "2026-12-29"
       ],
       "title": "Kalender Ekonomi: Pasar Tunggu Sinyal The Fed Jelang Akhir Tahun",
       "url": "https://www.bloombergtechnoz.com/detail-news/131708/kalender-ekonomi-pasar-tunggu-sinyal-the-fed-jelang-akhir-tahun",
@@ -8534,9 +8094,10 @@
     },
     "bunuh|hizbullah|israel|ketegangan|komandan|memanas|tengah|timur": {
       "first_seen": "2026-12-28",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "seen_dates": [
-        "2026-12-28"
+        "2026-12-28",
+        "2026-12-29"
       ],
       "title": "Israel Bunuh Komandan Hizbullah, Ketegangan Timur Tengah Memanas",
       "url": "https://www.bloombergtechnoz.com/detail-news/131712/israel-bunuh-komandan-hizbullah-ketegangan-timur-tengah-memanas",
@@ -8547,9 +8108,10 @@
     },
     "avengers|doomsday|kembali|libur|natal|office|puncaki|selama": {
       "first_seen": "2026-12-28",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "seen_dates": [
-        "2026-12-28"
+        "2026-12-28",
+        "2026-12-29"
       ],
       "title": "Avengers: Doomsday Kembali Puncaki Box Office Selama Libur Natal",
       "url": "https://www.bloombergtechnoz.com/detail-news/131714/avengers-doomsday-kembali-puncaki-box-office-selama-libur-natal",
@@ -8575,9 +8137,10 @@
     },
     "2026|beli|emas|jual|penghujung|prediksi|saatnya": {
       "first_seen": "2026-12-28",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "seen_dates": [
-        "2026-12-28"
+        "2026-12-28",
+        "2026-12-29"
       ],
       "title": "Prediksi Harga Emas di Penghujung 2026, Saatnya Jual atau Beli?",
       "url": "https://www.bloombergtechnoz.com/detail-news/131711/prediksi-harga-emas-di-penghujung-2026-saatnya-jual-atau-beli",
@@ -8588,22 +8151,25 @@
     },
     "asia|china|diprediksi|investor|melemah|sentimen|waspada": {
       "first_seen": "2026-12-28",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "seen_dates": [
-        "2026-12-28"
+        "2026-12-28",
+        "2026-12-29"
       ],
       "title": "Investor Waspada Sentimen AS-China, Bursa Asia Diprediksi Melemah",
       "url": "https://www.bloombergtechnoz.com/detail-news/131715/investor-waspada-sentimen-as-china-bursa-asia-diprediksi-melemah",
       "outlets": [
-        "Bloomberg Technoz"
+        "Bloomberg Technoz",
+        "CNBC Indonesia"
       ],
       "tickers": []
     },
     "bisnis|dibatasi|indonesia|nasional|reasuransi": {
       "first_seen": "2026-12-28",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "seen_dates": [
-        "2026-12-28"
+        "2026-12-28",
+        "2026-12-29"
       ],
       "title": "Bisnis Dibatasi OJK, Ada Apa dengan PT Reasuransi Nasional Indonesia?",
       "url": "https://www.cnbcindonesia.com/market/20261227232243-17-797552/bisnis-dibatasi-ojk-ada-apa-dengan-pt-reasuransi-nasional-indonesia",
@@ -8614,12 +8180,2049 @@
     },
     "asing|diborong|lepas|ramai|triliun": {
       "first_seen": "2026-12-28",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "seen_dates": [
-        "2026-12-28"
+        "2026-12-28",
+        "2026-12-29"
       ],
       "title": "10 Saham Ini Ramai Diborong saat Asing Lepas Rp1,8 Triliun",
       "url": "https://www.cnbcindonesia.com/market/20261228064357-17-797560/10-saham-ini-ramai-diborong-saat-asing-lepas-rp18-triliun",
+      "outlets": [
+        "CNBC Indonesia"
+      ],
+      "tickers": []
+    },
+    "asset|bank|bmri|dividend|interim|mandiri|performance|quality|raises|solid|trillion": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "PT Bank Mandiri Tbk (BMRI) Raises Interim Dividend 95% to Rp 18.20 Trillion on Solid Performance and Asset Quality",
+      "url": "https://investasi.kontan.co.id/news/bank-mandiri-bmri-naikkan-dividen-interim-95-kinerja-dan-kualitas-aset-terjaga",
+      "outlets": [
+        "Investor Daily",
+        "Kompas",
+        "Kontan"
+      ],
+      "tickers": [
+        "BMRI"
+      ]
+    },
+    "fundamentals|momentum|petrosea|ptro|shares|strong|surge": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "PT Petrosea Tbk (PTRO) Shares Surge 7.2% on Strong Momentum and Fundamentals",
+      "url": "https://investor.id/market/467460/momentum-besar-saham-emiten-prajogo-pangestu",
+      "outlets": [
+        "Investor Daily"
+      ],
+      "tickers": [
+        "PTRO"
+      ]
+    },
+    "below|citing|cnma|falling|msci|nusantara|price|raya|responds|sejahtera|stock|uncertainty": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "PT Nusantara Sejahtera Raya Tbk (CNMA) Responds to Stock Price Falling Far Below IPO Price, Citing MSCI Uncertainty",
+      "url": "https://www.bloombergtechnoz.com/detail-news/131782/harga-jauh-di-bawah-ipo-cnma-singgung-soal-msci",
+      "outlets": [
+        "Bloomberg Technoz"
+      ],
+      "tickers": [
+        "CNMA"
+      ]
+    },
+    "2026|asbi|assets|asuransi|bintang|november|records|through|trillion": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "PT Asuransi Bintang Tbk (ASBI) Records Rp 1.02 Trillion in Assets Through November 2026",
+      "url": "https://keuangan.kontan.co.id/news/asuransi-bintang-asbi-catat-aset-rp-102-triliun-hingga-november-2026",
+      "outlets": [
+        "Kontan"
+      ],
+      "tickers": [
+        "ASBI"
+      ]
+    },
+    "analysts|avia|avian|business|dextone|diversification|expands|increasing|positive|prospects|stake": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "PT Avia Avian Tbk (AVIA) Expands Business Diversification by Increasing Stake in Dextone, Analysts See Positive Prospects",
+      "url": "https://investasi.kontan.co.id/news/avian-brands-perluas-diversifikasi-bisnis-simak-prospek-sahamnya",
+      "outlets": [
+        "Kontan"
+      ],
+      "tickers": [
+        "AVIA"
+      ]
+    },
+    "aadi|adaro|adro|alamtri|analysts|andalan|asam|bukit|coal|could|door|erode|export|fees|indonesia|issuer|margins|ptba|recommend|resources|single": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "Single-Door Export Fees Could Erode Coal Issuer Margins; Analysts Recommend PT Bukit Asam Tbk (PTBA), PT Adaro Andalan Indonesia Tbk (AADI), and PT Alamtri Resources Indonesia Tbk (ADRO)",
+      "url": "https://investasi.kontan.co.id/news/biaya-ekspor-satu-pintu-berpotensi-gerus-margin-emiten-batubara-cek-rekomendasinya",
+      "outlets": [
+        "Kontan"
+      ],
+      "tickers": [
+        "AADI",
+        "ADRO",
+        "PTBA"
+      ]
+    },
+    "ahead|ihsg|pressured|projections|remains|sentiments|tuesday|year": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "IHSG Remains Pressured Ahead of Year-End: Sentiments and Projections for Tuesday (29/12)",
+      "url": "https://investasi.kontan.co.id/news/ihsg-masih-tertekan-jelang-akhir-tahun-simak-sentimen-dan-proyeksi-selasa-2912",
+      "outlets": [
+        "Kompas",
+        "Kontan"
+      ],
+      "tickers": [
+        "BBRI",
+        "BMRI",
+        "JSMR",
+        "PTRO",
+        "SIDO"
+      ]
+    },
+    "2027|concerns|dollar|fiscal|focus|geopolitical|hits|outlook|tensions|time|weigh|with": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "Rupiah Hits All-Time Low at Rp 18,457 per US Dollar as Geopolitical Tensions and Fiscal Concerns Weigh, With 2027 Outlook in Focus",
+      "url": "https://investasi.kontan.co.id/news/rupiah-cetak-rekor-terlemah-ini-penyebab-dan-proyeksinya-pada-2027",
+      "outlets": [
+        "Bloomberg Technoz",
+        "Kontan"
+      ],
+      "tickers": []
+    },
+    "2027|after|asia|energy|extraordinary|fails|general|january|meeting|placement|postpones|private|quorum|reach|terregra|tgra": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "PT Terregra Asia Energy Tbk (TGRA) Postpones Private Placement to January 2027 After Extraordinary General Meeting Fails to Reach Quorum",
+      "url": "https://emitennews.com/news/private-placement-tgra-terhambat-restu-rupslb-ditunda-ke-januari-2027",
+      "outlets": [
+        "Emitennews"
+      ],
+      "tickers": [
+        "TGRA"
+      ]
+    },
+    "accelerate|foreign|fund|global|interest|looms|markets|outflows|over|pressure|rate|stock": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "Global Interest Rate Pressure Looms Over Stock Markets as Foreign Fund Outflows Accelerate",
+      "url": "https://investasi.kontan.co.id/news/tekanan-suku-bunga-global-membayangi-pasar-saham-dana-asing-keluar-makin-deras",
+      "outlets": [
+        "Kontan"
+      ],
+      "tickers": [
+        "AMMN",
+        "BBCA",
+        "ITMG",
+        "MIKA"
+      ]
+    },
+    "2026|enterprises|indonesian|major|mergers|owned|restructuring|state|throughout|undergo": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "Indonesian State-Owned Enterprises Undergo Major Mergers and Restructuring Throughout 2026",
+      "url": "https://www.cnbcindonesia.com/market/20261227212318-17-797538/sejumlah-bumn-digabung-sepanjang-2026-ini-daftarnya",
+      "outlets": [
+        "CNBC Indonesia"
+      ],
+      "tickers": [
+        "ADHI",
+        "GIAA",
+        "PTPP",
+        "WIKA",
+        "WSKT"
+      ]
+    },
+    "2026|banks|indonesia|korean|mixed|october|owned|performance|show|south|through": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "South Korean-Owned Banks in Indonesia Show Mixed Performance Through October 2026",
+      "url": "https://keuangan.kontan.co.id/news/kinerja-bank-asal-korea-selatan-bervariasi-hingga-oktober-2026",
+      "outlets": [
+        "Kontan"
+      ],
+      "tickers": [
+        "BBKP",
+        "SDRA"
+      ]
+    },
+    "2027|approval|determine|price|prospects|rkab|stock|timah|tins": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "Tin Price and 2027 RKAB Approval to Determine PT Timah Tbk (TINS) Stock Prospects in 2027",
+      "url": "https://investasi.kontan.co.id/news/harga-timah-dan-persetujuan-rkab-jadi-penentu-prospek-saham-tins-pada-2027",
+      "outlets": [
+        "Kontan"
+      ],
+      "tickers": [
+        "TINS"
+      ]
+    },
+    "adhi|asset|backed|bank|danantara|facility|guarantee|karya|management|secures|trillion": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "PT Adhi Karya Tbk (ADHI) Secures Rp1 Trillion Bank Guarantee Facility Backed by Danantara Asset Management",
+      "url": "https://www.bloombergtechnoz.com/detail-news/131743/dam-jamin-fasilitas-bank-garansi-himbara-rp1-triliun-untuk-adhi",
+      "outlets": [
+        "Bloomberg Technoz",
+        "CNBC Indonesia",
+        "CNN Indonesia"
+      ],
+      "tickers": [
+        "ADHI"
+      ]
+    },
+    "2026|across|coal|equipment|gold|heavy|january|nickel|november|performance|reveals|sales|tractors|united|untr": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "PT United Tractors Tbk (UNTR) Reveals January-November 2026 Performance Across Heavy Equipment, Coal, Gold, and Nickel Sales",
+      "url": "https://investor.id/market/467420/masuk-pusaran-dana-triliunan-emiten-ungkap-kinerja",
+      "outlets": [
+        "Investor Daily"
+      ],
+      "tickers": [
+        "UNTR"
+      ]
+    },
+    "accumulate|ahead|bbca|bbri|foreign|investors|selling|while|year": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "Foreign Investors Accumulate BBCA While Selling BBRI Ahead of Year-End",
+      "url": "https://investor.id/market/467412/asing-borong-bbca-tetapi-lepas-bbri",
+      "outlets": [
+        "Investor Daily"
+      ],
+      "tickers": [
+        "BBCA",
+        "BBRI",
+        "BMRI"
+      ]
+    },
+    "2026|among|barito|lq45|pacific|pangestu|performers|plunge|prajogo|stocks|worst": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "LQ45 Stocks Plunge in 2026: Prajogo Pangestu's Barito Pacific Among Worst Performers",
+      "url": "https://www.bloombergtechnoz.com/detail-news/131736/saham-lq45-berguguran-di-2026-saham-prajogo-pangestu-terboncos",
+      "outlets": [
+        "Bloomberg Technoz"
+      ],
+      "tickers": [
+        "BRPT",
+        "EMTK",
+        "WIFI"
+      ]
+    },
+    "approximately|billion|biru|energi|hold|maharaksa|oasa|placement|private|raising": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "PT Maharaksa Biru Energi Tbk (OASA) to Hold Private Placement Raising Approximately Rp 16 Billion",
+      "url": "https://investor.id/market/467402/oasaprivate-placementincar-dana-rp-16-miliar",
+      "outlets": [
+        "Investor Daily"
+      ],
+      "tickers": [
+        "OASA"
+      ]
+    },
+    "2026|aces|consolidating|final|ihsg|indo|premier|ptro|recommends|seen|sekuritas|trading|week|wiim": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "IHSG Seen Consolidating in Final Trading Week of 2026 as PT Indo Premier Sekuritas Recommends WIIM, ACES, and PTRO",
+      "url": "https://investasi.kontan.co.id/news/ihsg-berpotensi-bergerak-konsolidasi-di-akhir-tahun-simak-rekomendasi-saham-berikut",
+      "outlets": [
+        "Kontan"
+      ],
+      "tickers": [
+        "ACES",
+        "PTRO",
+        "WIIM"
+      ]
+    },
+    "2026|asia|bank|bbca|central|dump|foreign|indonesian|investors|rp133|stocks|trillion": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "Foreign Investors Dump Rp133.3 Trillion in Indonesian Stocks in 2026, Led by PT Bank Central Asia Tbk (BBCA)",
+      "url": "https://www.bloombergtechnoz.com/detail-news/131733/daftar-10-saham-paling-gencar-diobral-investor-asing-2026",
+      "outlets": [
+        "Bloomberg Technoz"
+      ],
+      "tickers": [
+        "BBCA",
+        "BBRI",
+        "BMRI"
+      ]
+    },
+    "bank|bbri|date|dividend|indonesia|interim|persero|rakyat|rp21|sets|this|trillion|week": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "PT Bank Rakyat Indonesia (Persero) Tbk (BBRI) Sets Cum Dividend Date This Week for Rp21 Trillion Interim Dividend",
+      "url": "https://finansial.bisnis.com/read/20261228/90/2032438/dividen-rp21-triliun-bri-bbri-cum-date-pekan-ini-sudah-punya",
+      "outlets": [
+        "Bisnis"
+      ],
+      "tickers": [
+        "BBRI"
+      ]
+    },
+    "2026|aadi|divestments|from|indonesian|issuers|kaleidoscope|series|tlkm|unvr": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "Kaleidoscope 2026: A Series of Divestments by Indonesian Issuers, from UNVR and AADI to TLKM",
+      "url": "https://market.bisnis.com/read/20261228/192/2032413/kaleidoskop-2026-deretan-aksi-divestasi-emiten-dari-unvr-aadi-hingga-tlkm",
+      "outlets": [
+        "Bisnis"
+      ],
+      "tickers": [
+        "AADI",
+        "ADHI",
+        "APLN",
+        "ASBI",
+        "BUMI",
+        "CRSN",
+        "JPFA",
+        "MGLV",
+        "PGJO",
+        "POLU",
+        "POOL",
+        "PTPP",
+        "SINI",
+        "TGKA",
+        "TLKM",
+        "UNVR",
+        "WIFI"
+      ]
+    },
+    "date|dividends|enter|seven|stocks|this|week|yields": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "Seven Stocks Enter Cum Date for Dividends This Week, Yields Up to 13.82%",
+      "url": "https://investor.id/market/467385/7-saham-cum-date-dividen-pekan-ini-yield-hingga-13",
+      "outlets": [
+        "CNBC Indonesia",
+        "Investor Daily"
+      ],
+      "tickers": [
+        "AMAR",
+        "BBRI",
+        "BMRI",
+        "GDST",
+        "IPCM",
+        "LPIN",
+        "SRTG"
+      ]
+    },
+    "2026|beyond|conglomerate|corrections|investors|look|names|sharp|stocks|suffer": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "Conglomerate Stocks Suffer Sharp Corrections in 2026 as Investors Look Beyond Big Names",
+      "url": "https://investasi.kontan.co.id/news/saham-konglomerasi-babak-belur-di-2026-investor-tak-lagi-silau-nama-besar",
+      "outlets": [
+        "Kontan"
+      ],
+      "tickers": [
+        "AADI",
+        "AALI",
+        "ADRO",
+        "BBCA",
+        "BREN",
+        "BRMS",
+        "BRPT",
+        "BUMI",
+        "BYAN",
+        "CUAN",
+        "DSSA",
+        "INDF",
+        "LSIP",
+        "SMAR",
+        "TOWR"
+      ]
+    },
+    "bangun|delisting|djarum|group|ibst|inti|plan|private|proceeds|sejahtera|with": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "Djarum Group's PT Inti Bangun Sejahtera Tbk (IBST) Proceeds with Delisting and Go Private Plan",
+      "url": "https://investor.id/market/467378/perusahaan-grup-djarum-cabut-dari-bursa",
+      "outlets": [
+        "Investor Daily"
+      ],
+      "tickers": [
+        "IBST"
+      ]
+    },
+    "capital|danusa|inject|into|nusantara|pamapersada|tambang|tractors|trillion|united|untr": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "United Tractors (UNTR) and Pamapersada Nusantara Inject Rp8.84 Trillion Capital into Danusa Tambang Nusantara",
+      "url": "https://emitennews.com/news/bersama-pama-untr-injeksi-modal-danusa-tambang-rp884-triliun",
+      "outlets": [
+        "Emitennews"
+      ],
+      "tickers": [
+        "UNTR"
+      ]
+    },
+    "2026|collective|cumulative|fines|firms|impose|issuers|reaching|sanctions|securities|trillion|with": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "OJK and IDX Impose Collective Sanctions on Issuers and Securities Firms in 2026, with Cumulative Fines Reaching Rp2.61 Trillion",
+      "url": "https://www.cnbcindonesia.com/market/20261227231522-17-797551/emiten-sekuritas-kena-sanksi-berjamaah-di-2026-denda-triliunan",
+      "outlets": [
+        "CNBC Indonesia"
+      ],
+      "tickers": [
+        "ADCP",
+        "ADHI",
+        "AKKU",
+        "ASLI",
+        "BOGA",
+        "BREN",
+        "CHEM",
+        "CUAN",
+        "DOOH",
+        "DSSA",
+        "EPMT",
+        "GOOD",
+        "HOMI",
+        "ISSP",
+        "KBAG",
+        "KLBF",
+        "LMAS",
+        "LUCY",
+        "MARK",
+        "PANR",
+        "POLL",
+        "RONY",
+        "SAMF",
+        "SMDM",
+        "SMGR",
+        "TECH",
+        "WMUU"
+      ]
+    },
+    "christmas|edges|ihsg|picks|post|selections|stock|watch": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "Post-Christmas Stock Picks: 5 Selections to Watch as IHSG Edges Up 0.05%",
+      "url": "https://www.cnbcindonesia.com/market/20261228080430-17-797577/usai-natal-cari-cuan-lagi-simak-5-pilihan-saham-hari-ini",
+      "outlets": [
+        "CNBC Indonesia"
+      ],
+      "tickers": [
+        "FLMC",
+        "RISE"
+      ]
+    },
+    "extraordinary|falmaco|flmc|futura|general|hold|industri|investama|living|meeting|nonwoven|placement|private": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "PT Falmaco Nonwoven Industri Tbk (FLMC) to Hold Extraordinary General Meeting on Private Placement to PT Futura Living Investama",
+      "url": "https://investor.id/market/467372/investor-baru-di-perusahaan-portofolio-andry-hakim",
+      "outlets": [
+        "Investor Daily"
+      ],
+      "tickers": [
+        "FLMC"
+      ]
+    },
+    "2027|abadi|billion|early|exchange|harum|indonesia|macbramindo|rp108|stock|targets|wang": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "PT Macbramindo Harum Abadi Tbk (WANG) Targets Rp108.30 Billion in IPO on Indonesia Stock Exchange in Early 2027",
+      "url": "https://market.bisnis.com/read/20261228/192/2032395/profil-maharum-group-wang-pemasok-bahan-baku-parfum-yang-siap-ipo-rp1083-miliar",
+      "outlets": [
+        "Bisnis"
+      ],
+      "tickers": [
+        "WANG"
+      ]
+    },
+    "2027|asymmetric|auto|bottom|bromo|expands|extends|flmc|into|june|plans|pmthmetd|rejection|rise|rule": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "IDX Extends Asymmetric Auto Rejection Bottom Rule to June 2027 as RISE Expands into Bromo and FLMC Plans PMTHMETD",
+      "url": "https://finance.detik.com/bursa-dan-valas/d-8816179/bei-perpanjang-aturan-arb-hingga-juni-2027-rise-ekspansi-ke-bromo",
+      "outlets": [
+        "Detik"
+      ],
+      "tickers": [
+        "FLMC",
+        "RISE"
+      ]
+    },
+    "2027|asuransi|billion|january|rain|rama|rp175|satria|targets|wibawa": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "PT Asuransi Rama Satria Wibawa Tbk (RAIN) Targets Rp175.5 Billion in IPO Set for January 2027",
+      "url": "https://market.bisnis.com/read/20261228/192/2032389/bedah-calon-emiten-rain-rapor-keuangan-pemilik-hingga-rencana-ipo-2027",
+      "outlets": [
+        "Bisnis"
+      ],
+      "tickers": [
+        "RAIN"
+      ]
+    },
+    "danareksa|recommends|sekuritas|stocks|three|upside|with": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "BRI Danareksa Sekuritas Recommends Three Buy Stocks with Up to 8.8% Upside",
+      "url": "https://investor.id/market/467362/tiga-saham-pilihan-bri-danareksa-potensi-cuan-hingga-88",
+      "outlets": [
+        "Investor Daily"
+      ],
+      "tickers": [
+        "AMRT",
+        "SIDO",
+        "SMIL",
+        "TPIA"
+      ]
+    },
+    "dividend|interim|lpin|multi|prima|sejahtera|sets|share|with|yield": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "PT Multi Prima Sejahtera Tbk (LPIN) Sets Interim Dividend of Rp 68 Per Share with 11.42% Yield",
+      "url": "https://investor.id/market/467361/pbv-07-dan-pe-6-yield-dividen-interim-11-kesempatan-terakhir",
+      "outlets": [
+        "Investor Daily"
+      ],
+      "tickers": [
+        "LPIN"
+      ]
+    },
+    "bank|bbri|before|bmri|dividends|from|hunt|indonesia|interim|investors|mandiri|persero|rakyat|year": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "Investors Hunt Interim Dividends from PT Bank Rakyat Indonesia (Persero) Tbk (BBRI) and PT Bank Mandiri (Persero) Tbk (BMRI) Before Year-End",
+      "url": "https://investor.id/market/467359/berburu-dividen-bbri-dan-bmri-sebelum-tutup-tahun",
+      "outlets": [
+        "Investor Daily"
+      ],
+      "tickers": [
+        "BBRI",
+        "BMRI"
+      ]
+    },
+    "asia|company|controlling|divest|expands|indonesia|industry|into|million|real|repower|shareholders|shares": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "Repower Asia Indonesia (REAL) Controlling Shareholders Divest 60 Million Shares as Company Expands into AI Industry",
+      "url": "https://emitennews.com/news/selami-industri-ai-duo-pengendali-real-lego-jutaan-lembar",
+      "outlets": [
+        "Emitennews"
+      ],
+      "tickers": [
+        "REAL"
+      ]
+    },
+    "2026|2027|analysts|conglomerate|indonesian|outline|picks|plunge|recovery|selective|stocks": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "Indonesian Conglomerate Stocks Plunge Up to 87% in 2026, Analysts Outline Selective Recovery Picks for 2027",
+      "url": "https://investasi.kontan.co.id/news/saham-orang-kaya-anjlok-hingga-87-pada-2026-ini-prospek-pilihan-saham-2027",
+      "outlets": [
+        "Kontan"
+      ],
+      "tickers": [
+        "AADI",
+        "ADRO",
+        "ASII",
+        "BBCA",
+        "BREN",
+        "BRPT",
+        "BYAN",
+        "CUAN",
+        "DSSA",
+        "ENRG",
+        "ICBP",
+        "INDF",
+        "JARR",
+        "PACK",
+        "PANI",
+        "PTRO",
+        "TAPG",
+        "TPIA",
+        "UNTR"
+      ]
+    },
+    "aadi|adro|analysts|coal|four|itmg|price|ptba|recommend|stocks|targets|with": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "Analysts Recommend Four Coal Stocks—AADI, ADRO, ITMG, and PTBA—with Price Targets",
+      "url": "https://investasi.kontan.co.id/news/rekomendasi-empat-saham-batubara-cek-target-harga-aadi-hingga-ptba",
+      "outlets": [
+        "Kontan"
+      ],
+      "tickers": [
+        "AADI",
+        "ADRO",
+        "ITMG",
+        "PTBA"
+      ]
+    },
+    "2026|adro|flood|foreign|funds|gold|news|outlook|popular|price|roundup|shares|toward": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "Popular News Roundup: Foreign Funds Flood ADRO Shares, Gold Price Outlook Toward End of 2026",
+      "url": "https://investor.id/market/467348/berita-populer-saham-adro-diserbu-asing-hingga-arah-harga-emas-di-ujung-2026",
+      "outlets": [
+        "Investor Daily"
+      ],
+      "tickers": [
+        "ADRO",
+        "GGRM",
+        "INCO",
+        "MDKA",
+        "TINS",
+        "UNTR"
+      ]
+    },
+    "indonesia|msci|porsi|tinggal": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "Dari 18 Jadi 7 Emiten, Porsi Saham Indonesia di MSCI Tinggal 0,46%",
+      "url": "https://emitennews.com/news/dari-18-jadi-7-emiten-porsi-saham-indonesia-di-msci-tinggal-046",
+      "outlets": [
+        "Emitennews"
+      ],
+      "tickers": []
+    },
+    "optimistis|prabowo|pulih|rekor|segera|tembus|terlemah": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "Rupiah Tembus Rekor Terlemah, Prabowo Optimistis Segera Pulih",
+      "url": "https://nasional.kontan.co.id/news/rupiah-tembus-rekor-terlemah-prabowo-optimistis-segera-pulih?source=home_popular",
+      "outlets": [
+        "Kontan"
+      ],
+      "tickers": []
+    },
+    "2026|awali|dibuka|ihsg|level|pekan|positif|terakhir": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "Awali Pekan Terakhir 2026, IHSG Dibuka Positif 0,28% ke Level 5.200",
+      "url": "https://emitennews.com/news/awali-pekan-terakhir-2026-ihsg-dibuka-positif-028-ke-level-5200",
+      "outlets": [
+        "Emitennews",
+        "Kontan"
+      ],
+      "tickers": [
+        "ADRO",
+        "ESSA",
+        "ICBP"
+      ]
+    },
+    "cadangan|devisa|impor|kecukupan|kerentanan|meningkat|menurun|rasio|terus": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "Kerentanan Cadangan Devisa RI Meningkat, Rasio Kecukupan Impor Terus Menurun",
+      "url": "https://nasional.kontan.co.id/news/kerentanan-cadangan-devisa-ri-meningkat-rasio-kecukupan-impor-terus-menurun?source=home_popular",
+      "outlets": [
+        "Kontan"
+      ],
+      "tickers": []
+    },
+    "aturan|bakal|baru|dikenakan|menkeu|pnbp|tambahan|tambang|terbitkan": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "Menkeu Terbitkan Aturan Baru, Perusahaan Tambang Bakal Dikenakan PNBP Tambahan",
+      "url": "https://nasional.kontan.co.id/news/menkeu-terbitkan-aturan-baru-perusahaan-tambang-bakal-dikenakan-pnbp-tambahan?source=home_popular",
+      "outlets": [
+        "Kontan"
+      ],
+      "tickers": []
+    },
+    "baru|kongres|kuba|penolakan|perang|peringatkan|rencana|risiko|serangan|tuai": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "Rencana Serangan AS ke Kuba Tuai Penolakan, Kongres Peringatkan Risiko Perang Baru",
+      "url": "https://internasional.kontan.co.id/news/rencana-serangan-as-ke-kuba-tuai-penolakan-kongres-peringatkan-risiko-perang-baru?source=home_popular",
+      "outlets": [
+        "Kontan"
+      ],
+      "tickers": []
+    },
+    "2013|anjlok|catat|emas|kinerja|sejak|terancam|terburuk": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "Emas Terancam Catat Kinerja Terburuk Sejak 2013, Harga Anjlok Lebih dari 16%",
+      "url": "https://investasi.kontan.co.id/news/emas-terancam-catat-kinerja-terburuk-sejak-2013-harga-anjlok-lebih-dari-16?source=home_popular",
+      "outlets": [
+        "Kontan"
+      ],
+      "tickers": []
+    },
+    "apbi|arus|aturan|bantu|kelola|longgarkan|pemerintah": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "Pemerintah Longgarkan Aturan DHE SDA, APBI: Bantu Kelola Arus Kas Perusahaan",
+      "url": "https://nasional.kontan.co.id/news/pemerintah-longgarkan-aturan-dhe-sda-apbi-bantu-kelola-arus-kas-perusahaan?source=home_popular",
+      "outlets": [
+        "Kontan"
+      ],
+      "tickers": []
+    },
+    "2027|baru|jabodebek|jabodetabek|tahun|tarif|tetapkan": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "KAI Tetapkan Tarif KRL Jabodetabek dan LRT Jabodebek Rp 1 Saat Tahun Baru 2027",
+      "url": "https://industri.kontan.co.id/news/kai-tetapkan-tarif-krl-jabodetabek-dan-lrt-jabodebek-rp-1-saat-tahun-baru-2027?source=home_popular",
+      "outlets": [
+        "Kontan"
+      ],
+      "tickers": []
+    },
+    "2027|brent|global|melimpah|minyak|pasokan|proyeksi": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "Pasokan Minyak Global Melimpah, Simak Proyeksi Harga Brent dan WTI pada 2027",
+      "url": "https://investasi.kontan.co.id/news/pasokan-minyak-global-melimpah-simak-proyeksi-harga-brent-dan-wti-pada-2027?source=home_popular",
+      "outlets": [
+        "Kontan"
+      ],
+      "tickers": []
+    },
+    "dana|maybank|menyebabkan|serangan|siber|singapura|transfer": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "Maybank: Serangan Siber di Singapura Menyebabkan Transfer Dana Tidak Sah",
+      "url": "https://internasional.kontan.co.id/news/maybank-serangan-siber-di-singapura-menyebabkan-transfer-dan-tidak-sah?source=home_popular",
+      "outlets": [
+        "Kontan"
+      ],
+      "tickers": []
+    },
+    "dialog|dunia|harapan|iran|kekhawatiran|minyak|pasokan|redakan|turun": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "Harga Minyak Dunia Turun, Harapan Dialog AS-Iran Redakan Kekhawatiran Pasokan",
+      "url": "https://internasional.kontan.co.id/news/harga-minyak-dunia-turun-harapan-dialog-as-iran-redakan-kekhawatiran-pasokan?source=home_popular",
+      "outlets": [
+        "Emitennews",
+        "Kontan"
+      ],
+      "tickers": []
+    },
+    "inflasi|jepang|kian|menguat|pelemahan|tekanan|waspadai": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "BOJ Waspadai Pelemahan Yen, Tekanan Inflasi Jepang Kian Menguat",
+      "url": "https://internasional.kontan.co.id/news/boj-waspadai-pelemahan-yen-tekanan-inflasi-jepang-kian-menguat?source=home_popular",
+      "outlets": [
+        "Kontan"
+      ],
+      "tickers": []
+    },
+    "arahkan|berlanjut|bumn|diminta|karya|padat|pemangkasan|pemerintah|sektor|swasta": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "Pemangkasan BUMN Berlanjut, Pemerintah Diminta Arahkan Swasta ke Sektor Padat Karya",
+      "url": "https://nasional.kontan.co.id/news/pemangkasan-bumn-berlanjut-pemerintah-diminta-arahkan-swasta-ke-sektor-padat-karya?source=home_popular",
+      "outlets": [
+        "Kontan"
+      ],
+      "tickers": []
+    },
+    "asal|boleh|dolar|insentif|pasokan|terjaga": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "Insentif Boleh, Asal Pasokan Dolar Terjaga",
+      "url": "https://insight.kontan.co.id/news/insentif-boleh-asal-pasokan-dolar-terjaga?source=home_popular",
+      "outlets": [
+        "Kontan"
+      ],
+      "tickers": []
+    },
+    "idaaa|listrik|permintaan|pertumbuhan|rating|topang": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "Pertumbuhan Permintaan Listrik Topang Rating PLN di idAAA",
+      "url": "https://emitennews.com/news/pertumbuhan-permintaan-listrik-topang-rating-pln-di-idaaa",
+      "outlets": [
+        "Emitennews"
+      ],
+      "tickers": []
+    },
+    "anak|indy|juta|pinjaman|rinciannya|skema|ubah|usaha|usd300": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "INDY Ubah Skema Pinjaman USD300 Juta ke Anak Usaha, ini Rinciannya",
+      "url": "https://emitennews.com/news/indy-ubah-skema-pinjaman-usd300-juta-ke-anak-usaha-ini-rinciannya",
+      "outlets": [
+        "Emitennews"
+      ],
+      "tickers": [
+        "INDY"
+      ]
+    },
+    "bank|etiqa|ikuti|jiran|miliar|modal|negeri|rp209|suntik": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "Ikuti OJK, Bank Negeri Jiran Suntik Modal Etiqa Rp209,86 Miliar",
+      "url": "https://emitennews.com/news/ikuti-ojk-bank-negeri-jiran-suntik-modal-etiqa-rp20986-miliar",
+      "outlets": [
+        "Emitennews"
+      ],
+      "tickers": []
+    },
+    "industri|peluang|prabowo|rampung|tahun|targetkan": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "Prabowo Targetkan 400 RS Rampung 2,5 Tahun, Ini Peluang Industri",
+      "url": "https://emitennews.com/news/prabowo-targetkan-400-rs-rampung-25-tahun-ini-peluang-industri",
+      "outlets": [
+        "Emitennews"
+      ],
+      "tickers": []
+    },
+    "9m26|bangun|baru|catat|depan|epac|pabrik|rugi|susut|tahun": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "EPAC Catat Rugi Susut 9M26, Tahun Depan Bangun Pabrik Baru",
+      "url": "https://emitennews.com/news/epac-catat-rugi-susut-di-9m26-tahun-depan-akan-bangun-pabrik-baru",
+      "outlets": [
+        "Emitennews"
+      ],
+      "tickers": [
+        "EPAC"
+      ]
+    },
+    "ditahan|korupsi|menteri|resmi|rp782": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "Eks Menteri Resmi Ditahan, Korupsi Rp782 M dari Saham",
+      "url": "https://www.cnbcindonesia.com/news/20261228113003-4-797662/eks-menteri-resmi-ditahan-korupsi-rp782-m-dari-saham",
+      "outlets": [
+        "CNBC Indonesia"
+      ],
+      "tickers": []
+    },
+    "bahas|iran|israel|istana|jokowi|kumpulkan|perang|prabowo": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "Prabowo Kumpulkan SBY-Jokowi di Istana, Bahas Perang AS-Israel Vs Iran",
+      "url": "https://www.cnbcindonesia.com/news/20261228102509-4-797636/prabowo-kumpulkan-sby-jokowi-di-istana-bahas-perang-as-israel-vs-iran",
+      "outlets": [
+        "CNBC Indonesia"
+      ],
+      "tickers": []
+    },
+    "gatot|mantan|presiden|rspad|soebroto|sutrisno|wafat|wakil": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "Mantan Wakil Presiden RI Try Sutrisno Wafat di RSPAD Gatot Soebroto",
+      "url": "https://www.cnbcindonesia.com/news/20261228092920-4-797614/mantan-wakil-presiden-ri-try-sutrisno-wafat-di-rspad-gatot-soebroto",
+      "outlets": [
+        "CNBC Indonesia"
+      ],
+      "tickers": []
+    },
+    "amerika|baru|bombardir|kuba|menegangkan|momen|pecah|perang": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "Momen Menegangkan AS Bombardir Kuba, Perang Baru Pecah di Amerika",
+      "url": "https://www.cnbcindonesia.com/news/20261228164021-7-797828/momen-menegangkan-as-bombardir-kuba-perang-baru-pecah-di-amerika",
+      "outlets": [
+        "CNBC Indonesia"
+      ],
+      "tickers": []
+    },
+    "anwar|ibrahim|malaysia|mata|memanas|politik|raja|situasi": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "Situasi Politik Memanas, Anwar Ibrahim 4 Mata dengan Raja Malaysia",
+      "url": "https://www.cnbcindonesia.com/news/20261228185230-7-797882/situasi-politik-memanas-anwar-ibrahim-4-mata-dengan-raja-malaysia",
+      "outlets": [
+        "Bloomberg Technoz",
+        "CNBC Indonesia"
+      ],
+      "tickers": []
+    },
+    "cianjur|gentur|lampu|mancanegara|menembus": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "Lampu Gentur Cianjur Menembus Pasar Mancanegara",
+      "url": "https://www.bloombergtechnoz.com/detail-news/131766/lampu-gentur-cianjur-menembus-pasar-mancanegara",
+      "outlets": [
+        "Bloomberg Technoz"
+      ],
+      "tickers": []
+    },
+    "berlaku|china|isyaratkan|pembatasan|segera|trump": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "Trump Isyaratkan UU Pembatasan Cip AI China Segera Berlaku",
+      "url": "https://www.bloombergtechnoz.com/detail-news/131713/trump-isyaratkan-uu-pembatasan-cip-ai-china-segera-berlaku",
+      "outlets": [
+        "Bloomberg Technoz"
+      ],
+      "tickers": []
+    },
+    "anak|beasiswa|buka|jalan|lewat|nasabah|pendidikan": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "PNM Buka Jalan Pendidikan Anak Nasabah Lewat Beasiswa",
+      "url": "https://www.bloombergtechnoz.com/detail-news/131749/pnm-buka-jalan-pendidikan-anak-nasabah-lewat-beasiswa",
+      "outlets": [
+        "Bloomberg Technoz"
+      ],
+      "tickers": []
+    },
+    "dorong|global|lewat|rajut|tembus|umkm": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "Lewat KMT, BRI Dorong UMKM Rajut Tembus Pasar Global",
+      "url": "https://www.bloombergtechnoz.com/detail-news/131767/lewat-kmt-bri-dorong-umkm-rajut-tembus-pasar-global",
+      "outlets": [
+        "Bloomberg Technoz"
+      ],
+      "tickers": [
+        "BBRI"
+      ]
+    },
+    "hormuz|kapal|minyak|pantau|selat|serangan|turun": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "Harga Minyak Turun, Pasar Pantau Serangan Kapal di Selat Hormuz",
+      "url": "https://www.bloombergtechnoz.com/detail-news/131718/harga-minyak-turun-pasar-pantau-serangan-kapal-di-selat-hormuz",
+      "outlets": [
+        "Bloomberg Technoz"
+      ],
+      "tickers": []
+    },
+    "2026|desember|rangkuman|rekomendasi": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "Rangkuman Rekomendasi Saham Hari Ini, 28 Desember 2026",
+      "url": "https://www.bloombergtechnoz.com/detail-news/131721/rangkuman-rekomendasi-saham-hari-ini-28-desember-2026",
+      "outlets": [
+        "Bloomberg Technoz"
+      ],
+      "tickers": []
+    },
+    "2026|buka|desember|kembali|normal": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "BNI, BRI, dan BSI Kembali Buka Normal pada 28-31 Desember 2026",
+      "url": "https://www.cnbcindonesia.com/market/20261228071145-17-797563/bni-bri-dan-bsi-kembali-buka-normal-pada-28-31-desember-2026",
+      "outlets": [
+        "CNBC Indonesia"
+      ],
+      "tickers": [
+        "BBRI"
+      ]
+    },
+    "intip|kekayaan|member|rp700|tembus": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "Intip Kekayaan 7 Member BTS, Ada yang Tembus Rp700 M",
+      "url": "https://www.cnbcindonesia.com/market/20261228063530-17-797559/intip-kekayaan-7-member-bts-ada-yang-tembus-rp700-m",
+      "outlets": [
+        "CNBC Indonesia"
+      ],
+      "tickers": []
+    },
+    "ilegal|maybank|picu|serangan|siber|singapura|transfer": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "Serangan Siber Maybank Singapura Picu Transfer Ilegal Rp3,2 M",
+      "url": "https://www.bloombergtechnoz.com/detail-news/131719/serangan-siber-maybank-singapura-picu-transfer-ilegal-rp3-2-m",
+      "outlets": [
+        "Bloomberg Technoz",
+        "CNBC Indonesia"
+      ],
+      "tickers": []
+    },
+    "apes|paling|prediksi|rp18": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "Prediksi Rupiah Hari Ini: Paling Apes Bisa ke Rp18.600/US$",
+      "url": "https://www.bloombergtechnoz.com/detail-news/131722/prediksi-rupiah-hari-ini-paling-apes-bisa-ke-rp18-600-us",
+      "outlets": [
+        "Bloomberg Technoz"
+      ],
+      "tickers": []
+    },
+    "berharap|dressing|ihsg|jelang|sentimen|tahun|tutup|window": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "IHSG Berharap Window Dressing, Cek Sentimen Jelang Tutup Tahun",
+      "url": "https://www.bloombergtechnoz.com/detail-news/131724/ihsg-berharap-window-dressing-cek-sentimen-jelang-tutup-tahun",
+      "outlets": [
+        "Bloomberg Technoz"
+      ],
+      "tickers": []
+    },
+    "jepang|ketidakpastian|naik|pabrik|produksi|tengah|tipis": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "Produksi Pabrik Jepang Naik Tipis di Tengah Ketidakpastian AI",
+      "url": "https://www.bloombergtechnoz.com/detail-news/131720/produksi-pabrik-jepang-naik-tipis-di-tengah-ketidakpastian-ai",
+      "outlets": [
+        "Bloomberg Technoz"
+      ],
+      "tickers": []
+    },
+    "dibuka|ihsg|level|libur|menguat|natal": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "IHSG Dibuka Menguat 0,13% ke Level 5.196,20 usai Libur Natal",
+      "url": "https://www.cnbcindonesia.com/market/20261228084441-17-797584/ihsg-dibuka-menguat-013-ke-level-519620-usai-libur-natal",
+      "outlets": [
+        "Bloomberg Technoz",
+        "CNBC Indonesia"
+      ],
+      "tickers": []
+    },
+    "auto|bank|collection|integrasikan|pelindo|pertama|snap": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "BNI Jadi Bank Pertama Integrasikan Auto Collection SNAP-Pelindo",
+      "url": "https://www.bloombergtechnoz.com/detail-news/131728/bni-jadi-bank-pertama-integrasikan-auto-collection-snap-pelindo",
+      "outlets": [
+        "Bloomberg Technoz"
+      ],
+      "tickers": []
+    },
+    "indef|kawasan|naik|rate|terlemah|tetap": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "INDEF: BI Rate Naik 150 Bps, Rupiah Tetap Terlemah di Kawasan",
+      "url": "https://www.bloombergtechnoz.com/detail-news/131725/indef-bi-rate-naik-150-bps-rupiah-tetap-terlemah-di-kawasan",
+      "outlets": [
+        "Bloomberg Technoz"
+      ],
+      "tickers": []
+    },
+    "2026|enam|gibran|kaleidoskop|mundur|politik|reshuffle": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "Kaleidoskop Politik 2026: Enam Reshuffle Hingga Gibran Mundur",
+      "url": "https://www.bloombergtechnoz.com/detail-news/131730/kaleidoskop-politik-2026-enam-reshuffle-hingga-gibran-mundur",
+      "outlets": [
+        "Bloomberg Technoz"
+      ],
+      "tickers": []
+    },
+    "besar|calon|siap": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "5 Calon Emiten Siap IPO di BEI, Ada 2 Perusahaan Besar",
+      "url": "https://www.cnbcindonesia.com/market/20261228091008-17-797605/5-calon-emiten-siap-ipo-di-bei-ada-2-perusahaan-besar",
+      "outlets": [
+        "CNBC Indonesia"
+      ],
+      "tickers": []
+    },
+    "2027|beli|daya|ekonomi|lesu|nataru|pasca|pnbp|tantangan|target": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "Tantangan Ekonomi 2027: Target PNBP & Daya Beli Lesu Pasca-Nataru",
+      "url": "https://www.bloombergtechnoz.com/detail-news/131727/tantangan-ekonomi-2027-target-pnbp-daya-beli-lesu-pasca-nataru",
+      "outlets": [
+        "Bloomberg Technoz"
+      ],
+      "tickers": []
+    },
+    "antm|baru|melesat|target": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "Target Baru Saham ANTM, Bisa Melesat 61%",
+      "url": "https://www.bloombergtechnoz.com/detail-news/131731/target-baru-saham-antm-bisa-melesat-61",
+      "outlets": [
+        "Bloomberg Technoz"
+      ],
+      "tickers": [
+        "ANTM"
+      ]
+    },
+    "2026|hasilnya|selidiki|transaksi": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "BEI Selidiki Transaksi Saham 4 Emiten di 2026, Begini Hasilnya",
+      "url": "https://www.cnbcindonesia.com/market/20261228095604-17-797624/bei-selidiki-transaksi-saham-4-emiten-di-2026-begini-hasilnya",
+      "outlets": [
+        "CNBC Indonesia"
+      ],
+      "tickers": []
+    },
+    "itam|kartel|narkoba|polri|ungkap": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "Polri Ungkap Kartel Narkoba Air Itam",
+      "url": "https://www.bloombergtechnoz.com/detail-news/131732/polri-ungkap-kartel-narkoba-air-itam",
+      "outlets": [
+        "Bloomberg Technoz"
+      ],
+      "tickers": []
+    },
+    "baru|jelang|kurang|obligasi|seru|tahun": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "Jelang Tahun Baru, Pasar Obligasi Kurang Seru",
+      "url": "https://www.bloombergtechnoz.com/detail-news/131734/jelang-tahun-baru-pasar-obligasi-kurang-seru",
+      "outlets": [
+        "Bloomberg Technoz"
+      ],
+      "tickers": []
+    },
+    "akhir|jelang|korporasi|loyo|malah|mulai|ngebut|simpanan|tahun|warga": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "Jelang Akhir Tahun, Simpanan Warga Mulai Loyo, Korporasi Malah Ngebut",
+      "url": "https://www.cnbcindonesia.com/market/20261228113926-17-797670/jelang-akhir-tahun-simpanan-warga-mulai-loyo-korporasi-malah-ngebut",
+      "outlets": [
+        "CNBC Indonesia"
+      ],
+      "tickers": []
+    },
+    "akhir|ihsg|lesu|perdagangan|tahun|tertahan|video": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "Video: Perdagangan Lesu di Akhir Tahun, IHSG Tertahan di 5.100-an",
+      "url": "https://www.cnbcindonesia.com/market/20261228113730-19-797667/video-perdagangan-lesu-di-akhir-tahun-ihsg-tertahan-di-5100-an",
+      "outlets": [
+        "Bloomberg Technoz",
+        "CNBC Indonesia"
+      ],
+      "tickers": []
+    },
+    "2026|jelang|tahun|terjebak|tutup|video": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "Video; Jelang Tutup Tahun 2026, Rupiah Masih Terjebak di Rp 18.400/USD",
+      "url": "https://www.cnbcindonesia.com/market/20261228113721-19-797666/video-jelang-tutup-tahun-2026-rupiah-masih-terjebak-di-rp-18400-usd",
+      "outlets": [
+        "CNBC Indonesia"
+      ],
+      "tickers": []
+    },
+    "baru|gunakan|institusi|lagi|mitra|polri|yayasan": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "Polri Tak Lagi Gunakan Yayasan Institusi untuk Mitra Baru MBG",
+      "url": "https://www.bloombergtechnoz.com/detail-news/131735/polri-tak-lagi-gunakan-yayasan-institusi-untuk-mitra-baru-mbg",
+      "outlets": [
+        "Bloomberg Technoz"
+      ],
+      "tickers": []
+    },
+    "buka|indonesia|maybank|serangan|siber|singapura|suara": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "Maybank Indonesia Buka Suara soal Serangan Siber di Singapura",
+      "url": "https://www.cnbcindonesia.com/market/20261228122709-17-797695/maybank-indonesia-buka-suara-soal-serangan-siber-di-singapura",
+      "outlets": [
+        "CNBC Indonesia"
+      ],
+      "tickers": [
+        "BNII"
+      ]
+    },
+    "penipuan|polda|tersangka|tetapkan|tiket": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "Polda Tetapkan 4 Tersangka Penipuan Tiket BTS",
+      "url": "https://www.bloombergtechnoz.com/detail-news/131737/polda-tetapkan-4-tersangka-penipuan-tiket-bts",
+      "outlets": [
+        "Bloomberg Technoz"
+      ],
+      "tickers": []
+    },
+    "chip|megaspeed|seludupkan|server|singapura|tuntut": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "Seludupkan Server Chip AI, Singapura Tuntut Megaspeed",
+      "url": "https://www.bloombergtechnoz.com/detail-news/131741/seludupkan-server-chip-ai-singapura-tuntut-megaspeed",
+      "outlets": [
+        "Bloomberg Technoz"
+      ],
+      "tickers": []
+    },
+    "asia|atas|chip|investor|menjalar|mulai|risau|skeptis": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "Risau Atas Chip AS Menjalar ke Asia, Investor Mulai Skeptis",
+      "url": "https://www.bloombergtechnoz.com/detail-news/131742/risau-atas-chip-as-menjalar-ke-asia-investor-mulai-skeptis",
+      "outlets": [
+        "Bloomberg Technoz"
+      ],
+      "tickers": []
+    },
+    "bali|net89|polisi|rp50|sita|villa": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "Polisi Sita Dua Villa Bos NET89 di Bali; Capai Rp50 M",
+      "url": "https://www.bloombergtechnoz.com/detail-news/131738/polisi-sita-dua-villa-bos-net89-di-bali-capai-rp50-m",
+      "outlets": [
+        "Bloomberg Technoz"
+      ],
+      "tickers": []
+    },
+    "bara|batu|bayangi|konflik|minyak|pasokan|video": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "Video: Konflik Bayangi Pasokan Minyak- Harga Batu Bara di USD 157/ton",
+      "url": "https://www.cnbcindonesia.com/market/20261228130855-19-797725/video-konflik-bayangi-pasokan-minyak-harga-batu-bara-di-usd-157-ton",
+      "outlets": [
+        "CNBC Indonesia"
+      ],
+      "tickers": []
+    },
+    "asal|mistral|prancis|sasaran|serangan|siber": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "Mistral AI Asal Prancis Jadi Sasaran Serangan Siber",
+      "url": "https://www.bloombergtechnoz.com/detail-news/131746/mistral-ai-asal-prancis-jadi-sasaran-serangan-siber",
+      "outlets": [
+        "Bloomberg Technoz"
+      ],
+      "tickers": []
+    },
+    "ekonomi|indef|kredit|lesu|ritel|tecermin|tekanan|umkm": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "INDEF: Tekanan Ekonomi Tecermin dari Ritel & Kredit UMKM Lesu",
+      "url": "https://www.bloombergtechnoz.com/detail-news/131739/indef-tekanan-ekonomi-tecermin-dari-ritel-kredit-umkm-lesu",
+      "outlets": [
+        "Bloomberg Technoz"
+      ],
+      "tickers": []
+    },
+    "dana|dplk|gandeng|group|pensiun|perkuat|persiapan|sequis": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "DPLK BRI Gandeng Sequis Group Perkuat Persiapan Dana Pensiun",
+      "url": "https://www.bloombergtechnoz.com/detail-news/131748/dplk-bri-gandeng-sequis-group-perkuat-persiapan-dana-pensiun",
+      "outlets": [
+        "Bloomberg Technoz"
+      ],
+      "tickers": [
+        "BBRI"
+      ]
+    },
+    "jepang|kecemasan|pabrik|tengah|terkait|tumbuh": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "Pabrik di Jepang Masih Tumbuh di Tengah Kecemasan Terkait AI",
+      "url": "https://www.bloombergtechnoz.com/detail-news/131747/pabrik-di-jepang-masih-tumbuh-di-tengah-kecemasan-terkait-ai",
+      "outlets": [
+        "Bloomberg Technoz"
+      ],
+      "tickers": []
+    },
+    "airlangga|danantara|kantor|kumpul|suahasil": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "Airlangga, AHY-Suahasil Kumpul di Kantor Danantara, Ada Apa?",
+      "url": "https://www.cnbcindonesia.com/market/20261228143228-17-797748/airlangga-ahy-suahasil-kumpul-di-kantor-danantara-ada-apa",
+      "outlets": [
+        "CNBC Indonesia"
+      ],
+      "tickers": []
+    },
+    "dulu|hbm4e|hynix|memori|panas|produksi|rivalitas": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "SK Hynix Produksi HBM4E Lebih Dulu, Rivalitas Memori AI ‘Panas’",
+      "url": "https://www.bloombergtechnoz.com/detail-news/131756/sk-hynix-produksi-hbm4e-lebih-dulu-rivalitas-memori-ai-panas",
+      "outlets": [
+        "Bloomberg Technoz"
+      ],
+      "tickers": []
+    },
+    "2027|airlangga|anggaran|ramal|sebesar|subsidi|tahun": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "Airlangga Ramal Anggaran BBM Subsidi 2027 Tak Sebesar Tahun Ini",
+      "url": "https://www.cnbcindonesia.com/market/20261228143919-17-797764/airlangga-ramal-anggaran-bbm-subsidi-2027-tak-sebesar-tahun-ini",
+      "outlets": [
+        "CNBC Indonesia"
+      ],
+      "tickers": []
+    },
+    "anak|bnpt|ekstremisme|kasus|peningkatan|soroti|usia": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "BNPT Soroti Peningkatan Kasus Ekstremisme Usia Anak",
+      "url": "https://www.bloombergtechnoz.com/detail-news/131751/bnpt-soroti-peningkatan-kasus-ekstremisme-usia-anak",
+      "outlets": [
+        "Bloomberg Technoz"
+      ],
+      "tickers": []
+    },
+    "dibawa|hoaks|jenazah|polisi|singapura|stefanus|steven": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "Polisi Soal Jenazah Steven Stefanus Dibawa ke Singapura: Hoaks",
+      "url": "https://www.bloombergtechnoz.com/detail-news/131745/polisi-soal-jenazah-steven-stefanus-dibawa-ke-singapura-hoaks",
+      "outlets": [
+        "Bloomberg Technoz"
+      ],
+      "tickers": []
+    },
+    "bentuk|cdia|danantara|joint|proyek|psel|venture": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "CDIA & Danantara Bentuk Joint Venture untuk Proyek PSEL",
+      "url": "https://www.bloombergtechnoz.com/detail-news/131764/cdia-danantara-bentuk-joint-venture-untuk-proyek-psel",
+      "outlets": [
+        "Bloomberg Technoz"
+      ],
+      "tickers": [
+        "CDIA"
+      ]
+    },
+    "bank|digital|limit|maksimal|nataru|sejumlah|selama|transaksi|turunkan": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "Sejumlah Bank Turunkan Maksimal Limit Transaksi Digital Selama Nataru",
+      "url": "https://www.cnbcindonesia.com/market/20261228125331-19-797706/sejumlah-bank-turunkan-maksimal-limit-transaksi-digital-selama-nataru",
+      "outlets": [
+        "CNBC Indonesia"
+      ],
+      "tickers": []
+    },
+    "diguyur|hujan|konser|pawang": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "Konser BTS Tak Diguyur Hujan: Pawang atau OMC?",
+      "url": "https://www.bloombergtechnoz.com/detail-news/131755/konser-bts-tak-diguyur-hujan-pawang-atau-omc",
+      "outlets": [
+        "Bloomberg Technoz"
+      ],
+      "tickers": []
+    },
+    "jakarta|kembali|kendaraan|naik|natal|ribu": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "376 Ribu Kendaraan Kembali ke Jakarta Usai Natal, Naik 13,3%",
+      "url": "https://www.bloombergtechnoz.com/detail-news/131758/376-ribu-kendaraan-kembali-ke-jakarta-usai-natal-naik-13-3",
+      "outlets": [
+        "Bloomberg Technoz"
+      ],
+      "tickers": []
+    },
+    "berobat|luar|menkes|papua|perlu|pulau|pusat|warga": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "Menkes: RSU Pusat Papua, Warga Tak Perlu Berobat ke Luar Pulau",
+      "url": "https://www.bloombergtechnoz.com/detail-news/131770/menkes-rsu-pusat-papua-warga-tak-perlu-berobat-ke-luar-pulau",
+      "outlets": [
+        "Bloomberg Technoz"
+      ],
+      "tickers": []
+    },
+    "danantara|disatukan|lapkeu|lkpp|menkeu|suahasil|transparan": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "LKPP dan Lapkeu Danantara Disatukan, Menkeu Suahasil: Lebih Transparan",
+      "url": "https://www.cnbcindonesia.com/market/20261228162417-17-797815/lkpp-lapkeu-danantara-disatukan-menkeu-suahasil-lebih-transparan",
+      "outlets": [
+        "CNBC Indonesia"
+      ],
+      "tickers": []
+    },
+    "alasan|desa|kerahkan|polri|prabowo": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "Alasan Prabowo Kerahkan TNI dan Polri Hingga ke Desa",
+      "url": "https://www.bloombergtechnoz.com/detail-news/131773/alasan-prabowo-kerahkan-tni-dan-polri-hingga-ke-desa",
+      "outlets": [
+        "Bloomberg Technoz"
+      ],
+      "tickers": []
+    },
+    "beri|izin|jelang|reasuransi|syariah|tahun|tutup|usaha": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "OJK Beri Izin Usaha 2 Reasuransi Syariah jelang Tutup Tahun",
+      "url": "https://www.cnbcindonesia.com/market/20261228164815-17-797839/ojk-beri-izin-usaha-2-reasuransi-syariah-jelang-tutup-tahun",
+      "outlets": [
+        "CNBC Indonesia"
+      ],
+      "tickers": []
+    },
+    "asia|ihsg|ketegangan|kuba|merah|serang": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "Ketegangan AS Serang Kuba, IHSG dan Bursa Asia Merah",
+      "url": "https://www.bloombergtechnoz.com/detail-news/131777/ketegangan-as-serang-kuba-ihsg-dan-bursa-asia-merah",
+      "outlets": [
+        "Bloomberg Technoz"
+      ],
+      "tickers": []
+    },
+    "2027|airlangga|belum|kenaikan|keputusan|subsidi|update": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "Airlangga Update Kenaikan BBM Subsidi 2027: Belum Ada Keputusan",
+      "url": "https://www.bloombergtechnoz.com/detail-news/131771/airlangga-update-kenaikan-bbm-subsidi-2027-belum-ada-keputusan",
+      "outlets": [
+        "Bloomberg Technoz"
+      ],
+      "tickers": []
+    },
+    "fokus|kerja|komunikasi|lemahnya|pemerintah|prabowo": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "Prabowo Soal Lemahnya Komunikasi Pemerintah: Fokus Kerja",
+      "url": "https://www.bloombergtechnoz.com/detail-news/131772/prabowo-soal-lemahnya-komunikasi-pemerintah-fokus-kerja",
+      "outlets": [
+        "Bloomberg Technoz"
+      ],
+      "tickers": []
+    },
+    "ganjil|genap|hapus|konser|penutup": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "DKI Hapus Ganjil Genap di Hari Konser Penutup BTS",
+      "url": "https://www.bloombergtechnoz.com/detail-news/131765/dki-hapus-ganjil-genap-di-hari-konser-penutup-bts",
+      "outlets": [
+        "Bloomberg Technoz"
+      ],
+      "tickers": []
+    },
+    "china|hacker|keuangan|layanan|menyerang|perketat|transaksi": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "China Perketat Layanan Transaksi Keuangan Usai Hacker Menyerang",
+      "url": "https://www.bloombergtechnoz.com/detail-news/131780/china-perketat-layanan-transaksi-keuangan-usai-hacker-menyerang",
+      "outlets": [
+        "Bloomberg Technoz"
+      ],
+      "tickers": []
+    },
+    "alat|berat|dipangkas|incar|industri|perkebunan|rkab|tambang|video": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "Video: RKAB Tambang Dipangkas, Industri Alat Berat Incar Perkebunan",
+      "url": "https://www.cnbcindonesia.com/market/20261228170303-19-797847/video-rkab-tambang-dipangkas-industri-alat-berat-incar-perkebunan",
+      "outlets": [
+        "CNBC Indonesia"
+      ],
+      "tickers": []
+    },
+    "prabowo|puskesmas|rampung|tahun|target": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "Target Prabowo, 10.000 Puskesmas Rampung 2,5 Tahun",
+      "url": "https://www.bloombergtechnoz.com/detail-news/131774/target-prabowo-10-000-puskesmas-rampung-2-5-tahun",
+      "outlets": [
+        "Bloomberg Technoz"
+      ],
+      "tickers": []
+    },
+    "adhi|direksi|jajaran|karya|komisaris|rombak|terbarunya": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "Adhi Karya Rombak Direksi dan Komisaris, Ini Jajaran Terbarunya",
+      "url": "https://www.cnbcindonesia.com/market/20261228174419-17-797863/adhi-karya-rombak-direksi-dan-komisaris-ini-jajaran-terbarunya",
+      "outlets": [
+        "CNBC Indonesia"
+      ],
+      "tickers": [
+        "ADHI"
+      ]
+    },
+    "2027|awal|bahas|daerah|januari|kepala|kumpulkan|prabowo|sampah": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "Prabowo Kumpulkan Kepala Daerah Awal Januari 2027, Bahas Sampah",
+      "url": "https://www.bloombergtechnoz.com/detail-news/131775/prabowo-kumpulkan-kepala-daerah-awal-januari-2027-bahas-sampah",
+      "outlets": [
+        "Bloomberg Technoz"
+      ],
+      "tickers": []
+    },
+    "2027|dibayangi|diramal|jatuh|penerbitan|rp170|surat|tempo|utang": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "Dibayangi Jatuh Tempo, Penerbitan Surat Utang 2027 Diramal Rp170 T",
+      "url": "https://www.cnbcindonesia.com/market/20261228165340-17-797841/dibayangi-jatuh-tempo-penerbitan-surat-utang-2027-diramal-rp170-t",
+      "outlets": [
+        "CNBC Indonesia"
+      ],
+      "tickers": []
+    },
+    "airlangga|konser|libur|nataru|perputaran|rp102|uang": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "Airlangga: Perputaran Uang Konser BTS & Libur Nataru Rp102 T",
+      "url": "https://www.bloombergtechnoz.com/detail-news/131776/airlangga-perputaran-uang-konser-bts-libur-nataru-rp102-t",
+      "outlets": [
+        "Bloomberg Technoz"
+      ],
+      "tickers": []
+    },
+    "indef|kian|kredit|macet|mengintai|pembiayaan|pinjol|soroti": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "INDEF Soroti Kredit Macet Pinjol Kian Mengintai Pembiayaan RI",
+      "url": "https://www.bloombergtechnoz.com/detail-news/131778/indef-soroti-kredit-macet-pinjol-kian-mengintai-pembiayaan-ri",
+      "outlets": [
+        "Bloomberg Technoz"
+      ],
+      "tickers": []
+    },
+    "daftar|organisasi|peretasan|sasaran": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "Daftar Organisasi Hingga Perusahaan yang Jadi Sasaran Peretasan",
+      "url": "https://www.bloombergtechnoz.com/detail-news/131769/daftar-organisasi-hingga-perusahaan-yang-jadi-sasaran-peretasan",
+      "outlets": [
+        "Bloomberg Technoz"
+      ],
+      "tickers": []
+    },
+    "blbi|float|free|kasus|kias|pemenuhan|terkendala|upaya": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "Upaya Pemenuhan Free Float KIAS Terkendala Kasus BLBI",
+      "url": "https://www.bloombergtechnoz.com/detail-news/131781/upaya-pemenuhan-free-float-kias-terkendala-kasus-blbi",
+      "outlets": [
+        "Bloomberg Technoz"
+      ],
+      "tickers": [
+        "KIAS"
+      ]
+    },
+    "alasan|amerika|kuba|menjelaskan|menyerang|serikat": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "Amerika Serikat Menjelaskan Alasan Menyerang Kuba",
+      "url": "https://www.bloombergtechnoz.com/detail-news/131783/amerika-serikat-menjelaskan-alasan-menyerang-kuba",
+      "outlets": [
+        "Bloomberg Technoz"
+      ],
+      "tickers": []
+    },
+    "berbahaya|bukan|china|musuh|paling|rusia|sebut|tapi|trump": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "Trump Sebut Musuh Paling Berbahaya AS, Bukan China-Rusia Tapi The Fed",
+      "url": "https://www.cnbcindonesia.com/market/20261228162209-17-797814/trump-sebut-musuh-paling-berbahaya-as-bukan-china-rusia-tapi-the-fed",
+      "outlets": [
+        "CNBC Indonesia"
+      ],
+      "tickers": []
+    },
+    "banking|internet|maybank|nonaktifkan|serangan|singapura": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "Serangan di Singapura, MayBank RI Nonaktifkan Internet Banking?",
+      "url": "https://www.bloombergtechnoz.com/detail-news/131785/serangan-di-singapura-maybank-ri-nonaktifkan-internet-banking",
+      "outlets": [
+        "Bloomberg Technoz"
+      ],
+      "tickers": []
+    },
+    "berdesakan|imbas|liburan|nigeria|orang|puluhan|selama|tewas": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "Puluhan Orang Tewas di Nigeria, Imbas Berdesakan Selama Liburan",
+      "url": "https://www.bloombergtechnoz.com/detail-news/131787/puluhan-orang-tewas-di-nigeria-imbas-berdesakan-selama-liburan",
+      "outlets": [
+        "Bloomberg Technoz"
+      ],
+      "tickers": []
+    },
+    "brent|dampak|kuba|minyak|serang|tipis|turun": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "Dampak AS Serang Kuba ke Pasar Minyak, Brent Turun Tipis ke US$90",
+      "url": "https://www.bloombergtechnoz.com/detail-news/131788/dampak-as-serang-kuba-ke-pasar-minyak-brent-turun-tipis-ke-us-90",
+      "outlets": [
+        "Bloomberg Technoz"
+      ],
+      "tickers": []
+    },
+    "asing|borong|diam|investor|jelang|tahun|tutup": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "Jelang Tutup Tahun, Investor Asing Diam-diam Borong Saham RI",
+      "url": "https://www.bloombergtechnoz.com/detail-news/131789/jelang-tutup-tahun-investor-asing-diam-diam-borong-saham-ri",
+      "outlets": [
+        "Bloomberg Technoz"
+      ],
+      "tickers": []
+    },
+    "2026|desember|ihsg|selasa|target": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "Target IHSG Hari Ini, Selasa 29 Desember 2026",
+      "url": "https://www.bloombergtechnoz.com/detail-news/131794/target-ihsg-hari-ini-selasa-29-desember-2026",
+      "outlets": [
+        "Bloomberg Technoz"
+      ],
+      "tickers": []
+    },
+    "akhir|bank|cabut|izin|nasabah|nasib|simpanan|tahun": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "OJK Cabut Izin 2 Bank di Akhir Tahun, Begini Nasib Simpanan Nasabah",
+      "url": "https://www.cnbcindonesia.com/market/20261228225510-17-797904/ojk-cabut-izin-2-bank-di-akhir-tahun-begini-nasib-simpanan-nasabah",
+      "outlets": [
+        "CNBC Indonesia"
+      ],
+      "tickers": []
+    },
+    "barang|defisit|melebar|perdagangan|rekor|tembus": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "Defisit Perdagangan Barang AS Melebar Hingga Tembus Rekor",
+      "url": "https://www.bloombergtechnoz.com/detail-news/131791/defisit-perdagangan-barang-as-melebar-hingga-tembus-rekor",
+      "outlets": [
+        "Bloomberg Technoz"
+      ],
+      "tickers": []
+    },
+    "antam|dunia|emas|ikut|melorot|merosot": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "Harga Emas Dunia Melorot, Emas Antam Ikut Merosot",
+      "url": "https://www.bloombergtechnoz.com/detail-news/131797/harga-emas-dunia-melorot-emas-antam-ikut-merosot",
+      "outlets": [
+        "Bloomberg Technoz"
+      ],
+      "tickers": []
+    },
+    "aturan|berlaku|biarkan|china|pembatasan|trump": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "Trump Biarkan Aturan Pembatasan Cip AI China Berlaku",
+      "url": "https://www.bloombergtechnoz.com/detail-news/131798/trump-biarkan-aturan-pembatasan-cip-ai-china-berlaku",
+      "outlets": [
+        "Bloomberg Technoz"
+      ],
+      "tickers": []
+    },
+    "asing|duit|justru|keluar|rebutan|triliun": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "seen_dates": [
+        "2026-12-29"
+      ],
+      "title": "Duit Asing Keluar Rp1,42 Triliun, 10 Saham Ini Justru Jadi Rebutan",
+      "url": "https://www.cnbcindonesia.com/market/20261229063838-17-797913/duit-asing-keluar-rp142-triliun-10-saham-ini-justru-jadi-rebutan",
       "outlets": [
         "CNBC Indonesia"
       ],
