@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-30",
+    "date_display": "Wednesday, 30 December 2026",
+    "generated_at": "07:50 WIB",
+    "top_headline": "IHSG falls to 5,120.6 as new mining levy hits resource stocks",
+    "counts": {
+      "top": 10,
+      "corporate": 8,
+      "bank_indonesia": 5,
+      "global": 4,
+      "merged": 62,
+      "cross_outlet_max": 9
+    }
+  },
+  {
     "date": "2026-12-29",
     "date_display": "Tuesday, 29 December 2026",
     "generated_at": "07:55 WIB",
