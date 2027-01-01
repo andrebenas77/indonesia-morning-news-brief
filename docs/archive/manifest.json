@@ -1,5 +1,19 @@
 [
   {
+    "date": "2027-01-01",
+    "date_display": "Friday, 1 January 2027",
+    "generated_at": "08:00 WIB",
+    "top_headline": "IHSG ends 2026 down 40.42%, ranked 35th of 36 world exchanges",
+    "counts": {
+      "top": 10,
+      "corporate": 8,
+      "bank_indonesia": 5,
+      "global": 6,
+      "merged": 26,
+      "cross_outlet_max": 4
+    }
+  },
+  {
     "date": "2026-12-31",
     "date_display": "Thursday, 31 December 2026",
     "generated_at": "07:47 WIB",
